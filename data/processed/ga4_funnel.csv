@@ -1,0 +1,2682 @@
+session_date,device_category,channel,user_type,sessions,view_item,add_to_cart,checkout,purchases,revenue_usd
+2020-11-01,desktop,Obfuscated,new,187,29,0,6,0,0.0
+2020-11-01,tablet,Paid Search,new,1,1,0,0,0,0.0
+2020-11-01,tablet,Organic Search,new,12,5,0,0,0,0.0
+2020-11-01,mobile,Direct,new,202,42,0,8,2,160.0
+2020-11-01,mobile,Paid Search,returning,4,1,0,0,0,0.0
+2020-11-01,tablet,Organic Search,returning,3,1,0,0,0,0.0
+2020-11-01,tablet,Referral,new,7,2,0,0,0,0.0
+2020-11-01,desktop,Direct,returning,75,11,0,4,1,72.0
+2020-11-01,desktop,Paid Search,returning,6,2,0,1,0,0.0
+2020-11-01,desktop,Referral,returning,100,21,0,9,2,179.0
+2020-11-01,desktop,Paid Search,new,62,10,0,1,0,0.0
+2020-11-01,desktop,Direct,new,272,58,0,8,1,87.0
+2020-11-01,desktop,Organic Search,new,445,91,0,13,0,0.0
+2020-11-01,mobile,Obfuscated,new,142,31,0,7,1,34.0
+2020-11-01,mobile,Organic Search,new,299,67,0,9,0,0.0
+2020-11-01,desktop,Referral,new,190,46,0,9,2,73.0
+2020-11-01,tablet,Direct,returning,1,0,0,0,0,0.0
+2020-11-01,tablet,Obfuscated,new,12,0,0,0,0,0.0
+2020-11-01,desktop,Obfuscated,returning,90,17,0,4,1,60.0
+2020-11-01,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2020-11-01,mobile,Referral,returning,74,10,1,3,0,0.0
+2020-11-01,desktop,Organic Search,returning,101,18,0,3,2,95.0
+2020-11-01,tablet,Obfuscated,returning,3,1,0,0,0,0.0
+2020-11-01,mobile,Paid Search,new,34,7,0,2,0,0.0
+2020-11-01,mobile,Referral,new,102,17,0,3,0,0.0
+2020-11-01,tablet,Referral,returning,5,1,0,0,0,0.0
+2020-11-01,mobile,Direct,returning,63,20,0,3,1,13.0
+2020-11-01,tablet,Direct,new,5,1,0,0,0,0.0
+2020-11-01,mobile,Organic Search,returning,58,10,0,0,0,0.0
+2020-11-01,mobile,Obfuscated,returning,69,17,0,2,0,0.0
+2020-11-02,mobile,Direct,new,238,50,0,3,1,157.0
+2020-11-02,tablet,Obfuscated,returning,6,0,0,0,0,0.0
+2020-11-02,desktop,Direct,returning,154,36,0,4,2,210.0
+2020-11-02,desktop,Paid Search,returning,5,0,0,0,0,0.0
+2020-11-02,desktop,Organic Search,returning,154,34,0,8,5,271.0
+2020-11-02,tablet,Referral,new,6,2,0,0,0,0.0
+2020-11-02,tablet,Organic Search,new,22,5,0,0,0,0.0
+2020-11-02,tablet,Referral,returning,4,2,0,0,0,0.0
+2020-11-02,mobile,Obfuscated,new,166,32,0,2,0,0.0
+2020-11-02,desktop,Referral,returning,182,41,0,8,5,550.0
+2020-11-02,tablet,Paid Search,new,5,2,0,0,0,0.0
+2020-11-02,tablet,Direct,returning,3,2,0,0,0,0.0
+2020-11-02,desktop,Organic Search,new,525,121,0,27,2,121.0
+2020-11-02,desktop,Obfuscated,returning,197,41,0,9,5,1902.0
+2020-11-02,mobile,Paid Search,returning,5,2,0,1,0,0.0
+2020-11-02,mobile,Organic Search,new,384,67,0,12,1,58.0
+2020-11-02,desktop,Referral,new,236,54,0,7,0,0.0
+2020-11-02,mobile,Obfuscated,returning,146,29,0,6,2,294.0
+2020-11-02,tablet,Paid Search,returning,1,1,0,1,0,0.0
+2020-11-02,desktop,Obfuscated,new,286,57,0,10,2,134.0
+2020-11-02,desktop,Direct,new,328,76,0,8,2,89.0
+2020-11-02,tablet,Obfuscated,new,10,4,0,1,1,56.0
+2020-11-02,mobile,Organic Search,returning,126,37,0,6,2,210.0
+2020-11-02,mobile,Referral,new,147,33,0,4,1,24.0
+2020-11-02,mobile,Paid Search,new,72,17,0,3,1,28.0
+2020-11-02,mobile,Direct,returning,100,26,0,4,2,176.0
+2020-11-02,tablet,Organic Search,returning,5,2,0,0,0,0.0
+2020-11-02,tablet,Direct,new,9,1,0,0,0,0.0
+2020-11-02,desktop,Paid Search,new,88,23,0,1,1,51.0
+2020-11-02,mobile,Referral,returning,116,24,0,5,5,458.0
+2020-11-03,mobile,Direct,new,346,52,0,8,2,120.0
+2020-11-03,mobile,Paid Search,returning,7,2,0,0,0,0.0
+2020-11-03,mobile,Referral,new,215,31,0,1,0,0.0
+2020-11-03,tablet,Direct,new,22,4,0,1,0,0.0
+2020-11-03,desktop,Referral,new,284,48,0,6,2,67.0
+2020-11-03,tablet,Organic Search,returning,5,0,0,0,0,0.0
+2020-11-03,tablet,Referral,returning,7,4,0,0,0,0.0
+2020-11-03,tablet,Obfuscated,returning,5,1,0,0,0,0.0
+2020-11-03,tablet,Paid Search,new,3,0,0,0,0,0.0
+2020-11-03,tablet,Direct,returning,3,0,0,0,0,0.0
+2020-11-03,mobile,Referral,returning,164,32,0,5,3,455.0
+2020-11-03,desktop,Obfuscated,new,403,75,0,9,4,283.0
+2020-11-03,mobile,Paid Search,new,94,14,0,0,0,0.0
+2020-11-03,desktop,Paid Search,returning,22,10,0,3,1,50.0
+2020-11-03,mobile,Direct,returning,151,35,0,7,4,227.0
+2020-11-03,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2020-11-03,desktop,Direct,new,506,77,0,12,2,60.0
+2020-11-03,desktop,Organic Search,new,847,156,0,19,3,222.0
+2020-11-03,mobile,Obfuscated,returning,198,48,0,8,6,291.0
+2020-11-03,desktop,Referral,returning,245,64,0,10,4,166.0
+2020-11-03,desktop,Organic Search,returning,222,49,0,4,2,54.0
+2020-11-03,desktop,Obfuscated,returning,232,53,0,7,6,629.0
+2020-11-03,mobile,Obfuscated,new,239,42,0,6,1,11.0
+2020-11-03,mobile,Organic Search,returning,157,38,0,8,2,131.0
+2020-11-03,tablet,Obfuscated,new,18,2,0,0,0,0.0
+2020-11-03,tablet,Referral,new,13,4,0,1,0,0.0
+2020-11-03,desktop,Paid Search,new,111,19,0,6,1,87.0
+2020-11-03,tablet,Organic Search,new,33,6,0,1,0,0.0
+2020-11-03,mobile,Organic Search,new,571,106,0,15,1,183.0
+2020-11-03,desktop,Direct,returning,223,38,0,7,4,461.0
+2020-11-04,desktop,Referral,new,222,38,0,5,0,0.0
+2020-11-04,mobile,Organic Search,returning,145,35,0,4,2,251.0
+2020-11-04,tablet,Direct,new,13,1,0,0,0,0.0
+2020-11-04,desktop,Direct,returning,177,36,0,6,4,180.0
+2020-11-04,tablet,Direct,returning,5,2,0,0,0,0.0
+2020-11-04,tablet,Paid Search,new,5,2,0,0,0,0.0
+2020-11-04,tablet,Obfuscated,new,11,2,0,0,0,0.0
+2020-11-04,desktop,Obfuscated,returning,229,52,0,13,5,365.0
+2020-11-04,mobile,Referral,returning,156,42,0,5,3,84.0
+2020-11-04,mobile,Paid Search,returning,6,2,0,0,0,0.0
+2020-11-04,mobile,Direct,new,250,56,0,5,0,0.0
+2020-11-04,tablet,Organic Search,new,34,4,0,0,0,0.0
+2020-11-04,mobile,Paid Search,new,61,14,0,2,0,0.0
+2020-11-04,desktop,Paid Search,new,91,21,0,4,0,0.0
+2020-11-04,desktop,Paid Search,returning,7,0,0,0,0,0.0
+2020-11-04,mobile,Obfuscated,new,199,41,0,3,0,0.0
+2020-11-04,mobile,Referral,new,160,26,0,3,0,0.0
+2020-11-04,tablet,Organic Search,returning,9,1,0,0,0,0.0
+2020-11-04,tablet,Obfuscated,returning,12,2,0,0,0,0.0
+2020-11-04,mobile,Obfuscated,returning,160,35,0,5,1,37.0
+2020-11-04,desktop,Referral,returning,225,35,0,6,4,258.0
+2020-11-04,desktop,Organic Search,new,626,111,0,16,1,83.0
+2020-11-04,tablet,Referral,new,14,3,0,0,0,0.0
+2020-11-04,mobile,Organic Search,new,438,89,0,10,1,110.0
+2020-11-04,tablet,Referral,returning,13,5,0,2,1,22.0
+2020-11-04,mobile,Direct,returning,111,23,0,3,1,141.0
+2020-11-04,desktop,Organic Search,returning,193,44,0,5,4,248.0
+2020-11-04,desktop,Obfuscated,new,346,79,0,12,1,234.0
+2020-11-04,desktop,Direct,new,407,78,0,9,0,0.0
+2020-11-05,tablet,Direct,returning,8,1,0,0,0,0.0
+2020-11-05,desktop,Paid Search,returning,10,1,0,0,0,0.0
+2020-11-05,mobile,Direct,new,237,48,0,6,0,0.0
+2020-11-05,desktop,Direct,new,335,83,0,10,1,47.0
+2020-11-05,desktop,Organic Search,returning,176,38,0,2,0,0.0
+2020-11-05,mobile,Paid Search,new,56,15,0,3,0,0.0
+2020-11-05,desktop,Paid Search,new,74,18,0,3,1,87.0
+2020-11-05,tablet,Direct,new,14,5,0,1,1,120.0
+2020-11-05,desktop,Referral,new,208,53,0,8,0,0.0
+2020-11-05,desktop,Organic Search,new,541,124,0,18,1,18.0
+2020-11-05,mobile,Organic Search,returning,142,34,0,2,0,0.0
+2020-11-05,tablet,Obfuscated,returning,8,2,0,0,0,0.0
+2020-11-05,mobile,Referral,new,139,31,0,8,2,63.0
+2020-11-05,mobile,Paid Search,returning,13,4,0,1,0,0.0
+2020-11-05,mobile,Direct,returning,114,29,0,7,3,160.0
+2020-11-05,desktop,Obfuscated,new,234,51,0,8,3,319.0
+2020-11-05,tablet,Organic Search,returning,8,0,0,0,0,0.0
+2020-11-05,desktop,Obfuscated,returning,248,59,0,8,4,122.0
+2020-11-05,tablet,Organic Search,new,21,8,0,1,0,0.0
+2020-11-05,desktop,Referral,returning,197,41,0,7,5,329.0
+2020-11-05,tablet,Paid Search,new,2,1,0,1,0,0.0
+2020-11-05,desktop,Direct,returning,154,38,0,2,1,53.0
+2020-11-05,tablet,Referral,returning,7,1,0,0,0,0.0
+2020-11-05,tablet,Referral,new,11,4,0,1,0,0.0
+2020-11-05,mobile,Organic Search,new,386,83,0,10,0,0.0
+2020-11-05,mobile,Obfuscated,new,178,36,0,8,0,0.0
+2020-11-05,mobile,Referral,returning,147,30,0,6,1,92.0
+2020-11-05,tablet,Obfuscated,new,12,5,0,1,0,0.0
+2020-11-05,mobile,Obfuscated,returning,160,35,0,5,3,382.0
+2020-11-06,desktop,Direct,returning,161,48,0,8,4,542.0
+2020-11-06,desktop,Referral,new,178,54,0,9,3,151.0
+2020-11-06,desktop,Obfuscated,returning,194,47,0,10,2,35.0
+2020-11-06,mobile,Obfuscated,new,150,50,0,11,1,11.0
+2020-11-06,desktop,Paid Search,new,84,17,0,2,0,0.0
+2020-11-06,desktop,Organic Search,new,469,121,0,21,4,188.0
+2020-11-06,desktop,Paid Search,returning,7,2,0,1,1,24.0
+2020-11-06,tablet,Referral,new,4,1,0,0,0,0.0
+2020-11-06,tablet,Obfuscated,new,12,2,0,1,0,0.0
+2020-11-06,mobile,Direct,returning,118,35,0,7,3,188.0
+2020-11-06,tablet,Direct,returning,9,1,0,0,0,0.0
+2020-11-06,tablet,Organic Search,new,19,7,0,0,0,0.0
+2020-11-06,desktop,Referral,returning,191,41,0,6,5,344.0
+2020-11-06,mobile,Referral,new,123,35,0,8,2,170.0
+2020-11-06,tablet,Referral,returning,5,1,0,0,0,0.0
+2020-11-06,mobile,Referral,returning,121,29,0,5,2,87.0
+2020-11-06,mobile,Paid Search,returning,9,2,0,0,0,0.0
+2020-11-06,mobile,Organic Search,returning,107,28,0,8,5,592.0
+2020-11-06,mobile,Paid Search,new,35,8,0,0,0,0.0
+2020-11-06,tablet,Direct,new,11,1,0,0,0,0.0
+2020-11-06,mobile,Organic Search,new,326,84,0,18,3,199.0
+2020-11-06,mobile,Obfuscated,returning,140,26,0,3,1,49.0
+2020-11-06,desktop,Obfuscated,new,195,52,0,11,1,110.0
+2020-11-06,mobile,Direct,new,195,49,0,7,1,43.0
+2020-11-06,desktop,Direct,new,266,62,0,8,3,165.0
+2020-11-06,tablet,Obfuscated,returning,8,2,0,2,2,64.0
+2020-11-06,tablet,Organic Search,returning,9,4,0,1,1,199.0
+2020-11-06,desktop,Organic Search,returning,173,43,0,7,4,277.0
+2020-11-07,mobile,Paid Search,new,39,12,0,1,0,0.0
+2020-11-07,tablet,Organic Search,new,13,4,0,0,0,0.0
+2020-11-07,desktop,Organic Search,returning,85,12,0,1,1,11.0
+2020-11-07,tablet,Obfuscated,new,2,0,0,0,0,0.0
+2020-11-07,desktop,Referral,returning,106,24,0,3,2,283.0
+2020-11-07,tablet,Referral,returning,7,2,0,0,0,0.0
+2020-11-07,mobile,Direct,new,156,40,0,6,0,0.0
+2020-11-07,tablet,Direct,returning,3,1,0,0,0,0.0
+2020-11-07,mobile,Organic Search,returning,61,15,0,3,3,162.0
+2020-11-07,desktop,Direct,new,228,55,0,12,3,110.0
+2020-11-07,tablet,Organic Search,returning,6,4,0,1,0,0.0
+2020-11-07,mobile,Referral,returning,82,18,0,4,2,32.0
+2020-11-07,mobile,Organic Search,new,232,71,0,13,3,985.0
+2020-11-07,desktop,Referral,new,133,42,0,11,1,56.0
+2020-11-07,mobile,Referral,new,83,22,0,1,0,0.0
+2020-11-07,desktop,Organic Search,new,345,87,0,26,4,204.0
+2020-11-07,mobile,Obfuscated,new,131,33,0,5,2,145.0
+2020-11-07,tablet,Obfuscated,returning,6,1,0,1,0,0.0
+2020-11-07,desktop,Paid Search,new,51,14,0,2,2,139.0
+2020-11-07,mobile,Paid Search,returning,5,0,0,0,0,0.0
+2020-11-07,desktop,Direct,returning,78,16,0,5,1,93.0
+2020-11-07,mobile,Direct,returning,82,22,0,4,2,144.0
+2020-11-07,tablet,Referral,new,4,0,0,0,0,0.0
+2020-11-07,mobile,Obfuscated,returning,73,19,0,3,0,0.0
+2020-11-07,desktop,Obfuscated,new,145,44,0,6,1,88.0
+2020-11-07,tablet,Direct,new,6,3,0,1,0,0.0
+2020-11-07,desktop,Obfuscated,returning,98,24,0,2,1,79.0
+2020-11-07,tablet,Paid Search,new,2,1,0,0,0,0.0
+2020-11-07,desktop,Paid Search,returning,9,3,0,0,0,0.0
+2020-11-08,mobile,Direct,returning,54,9,0,2,2,67.0
+2020-11-08,tablet,Referral,new,6,1,0,0,0,0.0
+2020-11-08,tablet,Obfuscated,new,9,1,0,1,0,0.0
+2020-11-08,desktop,Referral,new,146,30,0,8,2,166.0
+2020-11-08,tablet,Obfuscated,returning,5,3,0,2,2,184.0
+2020-11-08,desktop,Paid Search,returning,9,2,0,0,0,0.0
+2020-11-08,mobile,Direct,new,145,35,0,6,1,100.0
+2020-11-08,tablet,Organic Search,new,6,2,0,0,0,0.0
+2020-11-08,desktop,Direct,new,196,48,0,8,0,0.0
+2020-11-08,mobile,Obfuscated,new,110,28,0,6,3,91.0
+2020-11-08,mobile,Obfuscated,returning,66,12,0,0,0,0.0
+2020-11-08,mobile,Organic Search,new,216,54,0,14,4,126.0
+2020-11-08,tablet,Referral,returning,3,0,0,0,0,0.0
+2020-11-08,desktop,Obfuscated,new,171,44,0,12,2,100.0
+2020-11-08,tablet,Direct,new,7,3,0,0,0,0.0
+2020-11-08,desktop,Paid Search,new,48,10,0,0,0,0.0
+2020-11-08,tablet,Organic Search,returning,4,0,0,0,0,0.0
+2020-11-08,desktop,Direct,returning,75,9,0,2,2,321.0
+2020-11-08,desktop,Obfuscated,returning,97,20,0,6,3,696.0
+2020-11-08,desktop,Referral,returning,94,14,0,1,1,718.0
+2020-11-08,mobile,Organic Search,returning,52,10,0,2,1,26.0
+2020-11-08,mobile,Paid Search,returning,2,1,0,0,0,0.0
+2020-11-08,mobile,Referral,returning,73,16,0,5,4,482.0
+2020-11-08,mobile,Paid Search,new,30,12,0,0,0,0.0
+2020-11-08,desktop,Organic Search,returning,80,12,0,4,3,534.0
+2020-11-08,tablet,Direct,returning,3,0,0,0,0,0.0
+2020-11-08,mobile,Referral,new,95,35,0,6,0,0.0
+2020-11-08,desktop,Organic Search,new,361,87,0,15,1,149.0
+2020-11-09,tablet,Direct,new,13,3,0,0,0,0.0
+2020-11-09,desktop,Organic Search,returning,154,35,0,5,1,66.0
+2020-11-09,mobile,Organic Search,new,310,80,0,14,2,118.0
+2020-11-09,mobile,Obfuscated,new,168,41,0,3,1,34.0
+2020-11-09,desktop,Obfuscated,returning,185,38,0,10,5,205.0
+2020-11-09,mobile,Referral,new,113,32,0,7,0,0.0
+2020-11-09,mobile,Direct,new,189,49,0,10,0,0.0
+2020-11-09,desktop,Organic Search,new,461,109,0,15,5,298.0
+2020-11-09,desktop,Direct,new,317,76,0,16,2,71.0
+2020-11-09,tablet,Referral,new,5,0,0,0,0,0.0
+2020-11-09,mobile,Paid Search,new,38,7,0,0,0,0.0
+2020-11-09,tablet,Referral,returning,9,1,0,0,0,0.0
+2020-11-09,desktop,Referral,new,168,37,0,5,1,46.0
+2020-11-09,mobile,Obfuscated,returning,109,22,0,6,5,235.0
+2020-11-09,mobile,Paid Search,returning,4,1,0,0,0,0.0
+2020-11-09,mobile,Referral,returning,115,34,0,3,3,156.0
+2020-11-09,desktop,Paid Search,new,73,16,0,4,0,0.0
+2020-11-09,tablet,Organic Search,new,34,5,0,0,0,0.0
+2020-11-09,desktop,Paid Search,returning,6,3,0,0,0,0.0
+2020-11-09,tablet,Paid Search,new,2,0,0,0,0,0.0
+2020-11-09,desktop,Referral,returning,160,40,0,7,4,322.0
+2020-11-09,tablet,Obfuscated,new,6,1,0,0,0,0.0
+2020-11-09,mobile,Direct,returning,116,32,0,8,5,168.0
+2020-11-09,tablet,Obfuscated,returning,13,2,0,0,0,0.0
+2020-11-09,mobile,Organic Search,returning,112,23,0,4,3,291.0
+2020-11-09,tablet,Direct,returning,5,1,0,0,0,0.0
+2020-11-09,desktop,Direct,returning,157,40,0,8,4,112.0
+2020-11-09,tablet,Organic Search,returning,6,0,0,0,0,0.0
+2020-11-09,desktop,Obfuscated,new,223,61,0,10,2,59.0
+2020-11-10,tablet,Organic Search,new,15,7,0,0,0,0.0
+2020-11-10,tablet,Obfuscated,new,13,3,0,1,0,0.0
+2020-11-10,desktop,Obfuscated,new,263,70,0,10,3,219.0
+2020-11-10,tablet,Referral,new,7,2,0,0,0,0.0
+2020-11-10,tablet,Direct,new,6,0,0,0,0,0.0
+2020-11-10,desktop,Paid Search,new,76,23,0,4,0,0.0
+2020-11-10,desktop,Direct,new,346,82,0,16,4,478.0
+2020-11-10,desktop,Referral,new,205,53,0,9,1,32.0
+2020-11-10,desktop,Obfuscated,returning,198,51,0,11,4,270.0
+2020-11-10,desktop,Organic Search,returning,178,40,0,7,5,338.0
+2020-11-10,desktop,Referral,returning,209,56,0,10,4,172.0
+2020-11-10,mobile,Paid Search,new,62,16,0,5,2,92.0
+2020-11-10,tablet,Organic Search,returning,6,2,0,0,0,0.0
+2020-11-10,tablet,Obfuscated,returning,11,2,0,0,0,0.0
+2020-11-10,tablet,Referral,returning,6,3,0,0,0,0.0
+2020-11-10,mobile,Obfuscated,returning,137,34,0,14,8,373.0
+2020-11-10,mobile,Direct,new,221,45,0,10,3,73.0
+2020-11-10,mobile,Organic Search,new,387,102,0,16,3,178.0
+2020-11-10,mobile,Referral,returning,158,39,0,8,5,555.0
+2020-11-10,mobile,Referral,new,160,34,0,7,1,72.0
+2020-11-10,desktop,Paid Search,returning,11,3,0,0,0,0.0
+2020-11-10,mobile,Paid Search,returning,8,1,0,0,0,0.0
+2020-11-10,desktop,Organic Search,new,540,124,0,15,4,199.0
+2020-11-10,desktop,Direct,returning,171,49,0,13,9,622.0
+2020-11-10,mobile,Obfuscated,new,185,37,0,6,2,75.0
+2020-11-10,tablet,Paid Search,new,2,0,0,0,0,0.0
+2020-11-10,mobile,Organic Search,returning,129,33,0,5,5,266.0
+2020-11-10,tablet,Direct,returning,3,1,0,0,0,0.0
+2020-11-10,mobile,Direct,returning,111,39,0,6,0,0.0
+2020-11-11,tablet,Obfuscated,new,13,1,0,0,0,0.0
+2020-11-11,desktop,Direct,returning,167,36,0,5,2,72.0
+2020-11-11,mobile,Organic Search,new,377,92,0,21,6,294.0
+2020-11-11,mobile,Direct,returning,109,45,0,7,6,277.0
+2020-11-11,tablet,Organic Search,new,27,5,0,1,0,0.0
+2020-11-11,desktop,Paid Search,new,94,21,0,3,2,49.0
+2020-11-11,mobile,Obfuscated,new,177,48,0,9,1,1.0
+2020-11-11,tablet,Obfuscated,returning,6,1,0,0,0,0.0
+2020-11-11,desktop,Paid Search,returning,5,2,0,0,0,0.0
+2020-11-11,mobile,Obfuscated,returning,137,39,0,7,5,1202.0
+2020-11-11,tablet,Direct,new,12,5,0,2,1,10.0
+2020-11-11,tablet,Paid Search,new,4,1,0,0,0,0.0
+2020-11-11,tablet,Referral,returning,5,0,0,0,0,0.0
+2020-11-11,tablet,Referral,new,10,3,0,0,0,0.0
+2020-11-11,mobile,Direct,new,228,46,0,7,2,284.0
+2020-11-11,mobile,Referral,returning,120,23,0,2,1,309.0
+2020-11-11,desktop,Organic Search,returning,205,39,0,6,4,204.0
+2020-11-11,tablet,Organic Search,returning,8,2,0,0,0,0.0
+2020-11-11,desktop,Referral,returning,207,61,0,21,12,643.0
+2020-11-11,desktop,Referral,new,182,45,0,5,1,40.0
+2020-11-11,tablet,Direct,returning,9,1,0,0,0,0.0
+2020-11-11,desktop,Direct,new,315,84,0,8,3,206.0
+2020-11-11,mobile,Organic Search,returning,122,34,0,6,3,93.0
+2020-11-11,mobile,Paid Search,returning,5,1,0,0,0,0.0
+2020-11-11,desktop,Obfuscated,new,279,67,0,7,4,130.0
+2020-11-11,mobile,Referral,new,141,38,0,5,0,0.0
+2020-11-11,desktop,Obfuscated,returning,220,58,0,14,6,433.0
+2020-11-11,desktop,Organic Search,new,553,130,0,22,3,107.0
+2020-11-11,mobile,Paid Search,new,72,15,0,5,1,74.0
+2020-11-12,tablet,Organic Search,returning,6,1,0,0,0,0.0
+2020-11-12,mobile,Referral,returning,164,50,0,13,8,462.0
+2020-11-12,mobile,Referral,new,129,33,0,6,1,21.0
+2020-11-12,mobile,Obfuscated,new,150,45,0,5,1,16.0
+2020-11-12,mobile,Paid Search,returning,7,2,0,1,1,162.0
+2020-11-12,tablet,Referral,returning,3,1,0,0,0,0.0
+2020-11-12,tablet,Direct,returning,4,1,0,0,0,0.0
+2020-11-12,tablet,Direct,new,12,1,0,0,0,0.0
+2020-11-12,desktop,Organic Search,new,511,129,0,22,4,227.0
+2020-11-12,tablet,Paid Search,new,3,0,0,0,0,0.0
+2020-11-12,desktop,Paid Search,returning,13,3,0,0,0,0.0
+2020-11-12,mobile,Organic Search,new,365,86,0,18,2,61.0
+2020-11-12,desktop,Referral,new,191,54,0,7,2,87.0
+2020-11-12,tablet,Obfuscated,new,7,2,0,0,0,0.0
+2020-11-12,desktop,Paid Search,new,71,16,0,3,0,0.0
+2020-11-12,desktop,Direct,new,335,82,0,14,3,219.0
+2020-11-12,mobile,Direct,new,224,55,0,7,2,181.0
+2020-11-12,mobile,Organic Search,returning,119,33,0,6,2,126.0
+2020-11-12,tablet,Obfuscated,returning,3,3,0,0,0,0.0
+2020-11-12,desktop,Organic Search,returning,173,57,0,12,3,216.0
+2020-11-12,desktop,Obfuscated,returning,205,43,0,8,4,278.0
+2020-11-12,mobile,Direct,returning,111,30,0,6,2,192.0
+2020-11-12,desktop,Obfuscated,new,258,56,0,12,1,16.0
+2020-11-12,mobile,Paid Search,new,38,6,0,1,0,0.0
+2020-11-12,desktop,Direct,returning,196,52,0,6,3,170.0
+2020-11-12,tablet,Organic Search,new,13,2,0,0,0,0.0
+2020-11-12,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2020-11-12,desktop,Referral,returning,209,53,0,13,9,581.0
+2020-11-12,mobile,Obfuscated,returning,161,47,0,9,3,334.0
+2020-11-12,tablet,Referral,new,11,4,0,0,0,0.0
+2020-11-13,desktop,Obfuscated,returning,177,43,0,16,9,609.0
+2020-11-13,tablet,Organic Search,returning,6,1,0,1,0,0.0
+2020-11-13,desktop,Paid Search,returning,6,0,0,0,0,0.0
+2020-11-13,mobile,Referral,new,130,27,0,3,0,0.0
+2020-11-13,desktop,Obfuscated,new,225,59,0,17,6,565.0
+2020-11-13,tablet,Paid Search,new,5,0,0,0,0,0.0
+2020-11-13,desktop,Referral,new,173,35,0,9,0,0.0
+2020-11-13,mobile,Paid Search,new,38,6,0,1,0,0.0
+2020-11-13,tablet,Direct,new,10,3,0,2,0,0.0
+2020-11-13,tablet,Obfuscated,returning,8,2,0,0,0,0.0
+2020-11-13,desktop,Paid Search,new,61,11,0,1,0,0.0
+2020-11-13,mobile,Organic Search,returning,100,32,0,8,5,1288.0
+2020-11-13,mobile,Direct,returning,100,30,0,4,2,183.0
+2020-11-13,mobile,Obfuscated,new,154,32,0,7,1,42.0
+2020-11-13,desktop,Organic Search,new,469,138,0,25,5,204.0
+2020-11-13,mobile,Organic Search,new,334,76,0,20,3,264.0
+2020-11-13,desktop,Direct,returning,169,46,0,8,6,305.0
+2020-11-13,tablet,Referral,new,8,2,0,0,0,0.0
+2020-11-13,tablet,Obfuscated,new,10,4,0,0,0,0.0
+2020-11-13,desktop,Referral,returning,177,49,0,15,11,752.0
+2020-11-13,desktop,Organic Search,returning,156,37,0,5,3,230.0
+2020-11-13,desktop,Direct,new,335,90,0,19,5,538.0
+2020-11-13,tablet,Paid Search,returning,1,1,0,0,0,0.0
+2020-11-13,tablet,Organic Search,new,27,10,0,2,0,0.0
+2020-11-13,tablet,Referral,returning,8,2,0,1,0,0.0
+2020-11-13,mobile,Referral,returning,101,24,0,3,1,38.0
+2020-11-13,mobile,Obfuscated,returning,136,45,0,14,11,773.0
+2020-11-13,mobile,Paid Search,returning,5,1,0,0,0,0.0
+2020-11-13,tablet,Direct,returning,4,1,0,0,0,0.0
+2020-11-13,mobile,Direct,new,205,47,0,5,1,40.0
+2020-11-14,desktop,Referral,new,148,40,0,8,1,67.0
+2020-11-14,mobile,Paid Search,new,44,8,0,1,0,0.0
+2020-11-14,mobile,Organic Search,returning,71,11,0,3,1,146.0
+2020-11-14,desktop,Obfuscated,returning,123,33,0,7,4,406.0
+2020-11-14,desktop,Direct,new,214,59,0,8,1,97.0
+2020-11-14,tablet,Paid Search,new,3,0,0,0,0,0.0
+2020-11-14,desktop,Organic Search,returning,80,21,0,2,2,111.0
+2020-11-14,desktop,Organic Search,new,347,95,0,16,1,64.0
+2020-11-14,mobile,Paid Search,returning,4,1,0,0,0,0.0
+2020-11-14,desktop,Direct,returning,87,21,0,3,1,35.0
+2020-11-14,mobile,Direct,returning,58,16,0,3,2,122.0
+2020-11-14,desktop,Referral,returning,111,29,0,8,4,524.0
+2020-11-14,tablet,Direct,new,9,4,0,1,0,0.0
+2020-11-14,tablet,Referral,returning,1,0,0,0,0,0.0
+2020-11-14,desktop,Paid Search,new,48,8,0,2,0,0.0
+2020-11-14,mobile,Referral,returning,92,24,0,4,4,239.0
+2020-11-14,mobile,Referral,new,87,23,0,3,0,0.0
+2020-11-14,mobile,Obfuscated,returning,71,15,0,5,3,208.0
+2020-11-14,tablet,Referral,new,5,1,0,1,0,0.0
+2020-11-14,tablet,Organic Search,new,18,0,0,0,0,0.0
+2020-11-14,mobile,Direct,new,135,36,0,4,1,44.0
+2020-11-14,mobile,Obfuscated,new,132,26,0,7,1,97.0
+2020-11-14,tablet,Obfuscated,returning,5,0,0,0,0,0.0
+2020-11-14,mobile,Organic Search,new,256,62,0,10,0,0.0
+2020-11-14,desktop,Paid Search,returning,6,2,0,0,0,0.0
+2020-11-14,desktop,Obfuscated,new,191,45,0,10,3,178.0
+2020-11-14,tablet,Direct,returning,7,1,0,0,0,0.0
+2020-11-14,tablet,Obfuscated,new,5,2,0,0,0,0.0
+2020-11-14,tablet,Organic Search,returning,2,2,0,0,0,0.0
+2020-11-15,tablet,Referral,returning,4,2,0,1,1,174.0
+2020-11-15,mobile,Obfuscated,returning,66,13,0,3,1,25.0
+2020-11-15,desktop,Referral,returning,100,23,0,8,3,110.0
+2020-11-15,desktop,Paid Search,returning,3,1,0,0,0,0.0
+2020-11-15,mobile,Paid Search,new,38,8,0,0,0,0.0
+2020-11-15,desktop,Obfuscated,new,162,28,0,7,0,0.0
+2020-11-15,desktop,Obfuscated,returning,97,18,0,6,2,140.0
+2020-11-15,desktop,Direct,new,224,55,0,13,0,0.0
+2020-11-15,desktop,Organic Search,returning,83,11,0,3,1,74.0
+2020-11-15,mobile,Obfuscated,new,131,37,0,6,1,42.0
+2020-11-15,mobile,Organic Search,returning,52,12,0,1,1,90.0
+2020-11-15,desktop,Paid Search,new,45,9,0,1,1,129.0
+2020-11-15,desktop,Referral,new,143,32,0,5,1,46.0
+2020-11-15,mobile,Referral,returning,79,17,0,2,2,82.0
+2020-11-15,tablet,Direct,new,10,3,0,0,0,0.0
+2020-11-15,tablet,Obfuscated,new,6,1,0,0,0,0.0
+2020-11-15,mobile,Direct,new,167,42,0,4,0,0.0
+2020-11-15,mobile,Direct,returning,48,7,0,1,1,48.0
+2020-11-15,mobile,Organic Search,new,239,57,0,23,2,64.0
+2020-11-15,tablet,Direct,returning,4,1,0,0,0,0.0
+2020-11-15,desktop,Organic Search,new,332,85,0,19,3,156.0
+2020-11-15,tablet,Referral,new,3,0,0,0,0,0.0
+2020-11-15,tablet,Obfuscated,returning,5,1,0,0,0,0.0
+2020-11-15,desktop,Direct,returning,84,18,0,5,3,373.0
+2020-11-15,tablet,Organic Search,new,12,0,0,0,0,0.0
+2020-11-15,tablet,Organic Search,returning,2,0,0,0,0,0.0
+2020-11-15,mobile,Paid Search,returning,4,1,0,0,0,0.0
+2020-11-15,mobile,Referral,new,70,15,0,2,0,0.0
+2020-11-16,mobile,Paid Search,new,51,14,0,2,1,38.0
+2020-11-16,mobile,Organic Search,returning,105,33,1,8,6,541.0
+2020-11-16,desktop,Paid Search,new,69,17,0,2,0,0.0
+2020-11-16,mobile,Organic Search,new,335,74,2,15,5,618.0
+2020-11-16,mobile,Paid Search,returning,8,4,0,1,0,0.0
+2020-11-16,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2020-11-16,desktop,Direct,new,308,88,6,16,5,366.0
+2020-11-16,desktop,Organic Search,returning,142,31,1,6,3,161.0
+2020-11-16,tablet,Direct,returning,5,2,0,1,1,40.0
+2020-11-16,tablet,Obfuscated,new,8,3,0,2,1,22.0
+2020-11-16,desktop,Referral,new,218,50,4,9,1,6.0
+2020-11-16,desktop,Referral,returning,173,42,1,8,2,109.0
+2020-11-16,tablet,Paid Search,new,3,2,0,0,0,0.0
+2020-11-16,mobile,Referral,new,125,28,0,9,3,381.0
+2020-11-16,mobile,Direct,returning,116,32,1,5,3,330.0
+2020-11-16,tablet,Organic Search,new,18,3,1,1,0,0.0
+2020-11-16,desktop,Direct,returning,125,35,1,13,8,470.0
+2020-11-16,mobile,Direct,new,230,58,2,8,3,174.0
+2020-11-16,desktop,Paid Search,returning,6,2,0,2,2,54.0
+2020-11-16,mobile,Referral,returning,125,30,0,9,3,201.0
+2020-11-16,mobile,Obfuscated,new,191,47,2,8,1,25.0
+2020-11-16,tablet,Obfuscated,returning,9,2,0,0,0,0.0
+2020-11-16,desktop,Organic Search,new,527,132,7,14,5,198.0
+2020-11-16,mobile,Obfuscated,returning,129,33,0,7,3,210.0
+2020-11-16,desktop,Obfuscated,returning,214,51,5,9,7,474.0
+2020-11-16,tablet,Referral,returning,8,2,0,0,0,0.0
+2020-11-16,tablet,Direct,new,12,2,0,1,1,34.0
+2020-11-16,desktop,Obfuscated,new,261,57,1,9,3,524.0
+2020-11-16,tablet,Organic Search,returning,4,0,0,0,0,0.0
+2020-11-16,tablet,Referral,new,6,1,0,0,0,0.0
+2020-11-17,tablet,Direct,returning,3,0,0,0,0,0.0
+2020-11-17,mobile,Paid Search,new,46,13,1,1,0,0.0
+2020-11-17,desktop,Referral,returning,209,56,13,18,12,780.0
+2020-11-17,tablet,Organic Search,returning,4,0,0,0,0,0.0
+2020-11-17,desktop,Referral,new,211,47,14,13,3,150.0
+2020-11-17,tablet,Obfuscated,returning,12,4,1,1,0,0.0
+2020-11-17,mobile,Paid Search,returning,7,2,0,0,0,0.0
+2020-11-17,tablet,Referral,returning,10,2,1,0,0,0.0
+2020-11-17,mobile,Direct,new,256,57,10,9,0,0.0
+2020-11-17,tablet,Obfuscated,new,7,1,1,0,0,0.0
+2020-11-17,tablet,Direct,new,15,3,0,2,0,0.0
+2020-11-17,mobile,Referral,new,170,43,14,10,1,27.0
+2020-11-17,tablet,Referral,new,7,1,0,0,0,0.0
+2020-11-17,desktop,Direct,returning,163,41,3,5,4,442.0
+2020-11-17,mobile,Organic Search,returning,149,42,11,15,7,470.0
+2020-11-17,desktop,Paid Search,returning,11,5,0,1,0,0.0
+2020-11-17,desktop,Obfuscated,new,265,73,15,10,2,129.0
+2020-11-17,mobile,Obfuscated,new,189,44,14,8,3,401.0
+2020-11-17,desktop,Obfuscated,returning,247,68,15,17,11,720.0
+2020-11-17,mobile,Obfuscated,returning,182,53,14,14,11,430.0
+2020-11-17,mobile,Organic Search,new,382,93,21,18,4,308.0
+2020-11-17,mobile,Direct,returning,137,40,6,9,7,702.0
+2020-11-17,tablet,Organic Search,new,19,7,3,1,0,0.0
+2020-11-17,tablet,Paid Search,new,4,2,0,0,0,0.0
+2020-11-17,desktop,Direct,new,350,102,29,18,9,888.0
+2020-11-17,desktop,Paid Search,new,73,22,4,1,0,0.0
+2020-11-17,desktop,Organic Search,returning,169,48,7,5,4,192.0
+2020-11-17,mobile,Referral,returning,168,45,17,6,2,62.0
+2020-11-17,desktop,Organic Search,new,598,164,33,18,5,526.0
+2020-11-18,tablet,Organic Search,new,24,4,0,0,0,0.0
+2020-11-18,tablet,Organic Search,returning,10,1,0,0,0,0.0
+2020-11-18,mobile,Direct,new,266,62,17,16,4,148.0
+2020-11-18,mobile,Organic Search,returning,131,36,9,7,3,749.0
+2020-11-18,mobile,Obfuscated,returning,154,34,7,5,2,288.0
+2020-11-18,tablet,Direct,returning,6,1,0,0,0,0.0
+2020-11-18,mobile,Referral,new,167,46,12,5,0,0.0
+2020-11-18,tablet,Direct,new,15,1,0,0,0,0.0
+2020-11-18,desktop,Direct,new,373,96,17,10,4,289.0
+2020-11-18,desktop,Direct,returning,193,48,11,13,5,697.0
+2020-11-18,mobile,Referral,returning,145,38,6,4,4,185.0
+2020-11-18,mobile,Organic Search,new,430,104,19,16,5,331.0
+2020-11-18,desktop,Organic Search,returning,196,41,7,4,2,156.0
+2020-11-18,desktop,Paid Search,returning,13,2,1,2,1,48.0
+2020-11-18,desktop,Obfuscated,returning,228,66,16,18,6,418.0
+2020-11-18,desktop,Referral,returning,234,53,10,10,2,49.0
+2020-11-18,mobile,Paid Search,returning,7,2,2,1,0,0.0
+2020-11-18,mobile,Direct,returning,123,31,8,6,3,210.0
+2020-11-18,tablet,Paid Search,new,1,0,0,0,0,0.0
+2020-11-18,desktop,Paid Search,new,69,17,1,3,1,19.0
+2020-11-18,tablet,Obfuscated,returning,12,2,0,0,0,0.0
+2020-11-18,tablet,Paid Search,returning,2,0,0,0,0,0.0
+2020-11-18,tablet,Referral,returning,11,2,0,0,0,0.0
+2020-11-18,desktop,Organic Search,new,597,156,27,11,1,71.0
+2020-11-18,desktop,Obfuscated,new,258,65,14,6,1,48.0
+2020-11-18,mobile,Obfuscated,new,180,42,5,5,2,21.0
+2020-11-18,desktop,Referral,new,202,54,12,11,3,704.0
+2020-11-18,tablet,Obfuscated,new,8,3,0,0,0,0.0
+2020-11-18,mobile,Paid Search,new,62,16,4,3,1,144.0
+2020-11-18,tablet,Referral,new,9,5,2,3,0,0.0
+2020-11-19,desktop,Referral,returning,257,74,2,13,9,816.0
+2020-11-19,mobile,Paid Search,new,55,19,0,0,0,0.0
+2020-11-19,desktop,Paid Search,new,89,25,0,2,0,0.0
+2020-11-19,tablet,Obfuscated,returning,8,1,0,0,0,0.0
+2020-11-19,tablet,Direct,new,17,3,0,1,0,0.0
+2020-11-19,tablet,Organic Search,new,20,8,0,2,0,0.0
+2020-11-19,mobile,Paid Search,returning,8,0,0,0,0,0.0
+2020-11-19,desktop,Direct,new,412,100,3,7,3,220.0
+2020-11-19,mobile,Obfuscated,returning,163,45,2,7,3,658.0
+2020-11-19,tablet,Organic Search,returning,7,1,0,0,0,0.0
+2020-11-19,desktop,Paid Search,returning,20,6,0,2,1,0.0
+2020-11-19,mobile,Direct,new,252,61,0,8,3,1054.0
+2020-11-19,desktop,Referral,new,217,52,3,7,1,678.0
+2020-11-19,desktop,Obfuscated,returning,228,60,6,11,4,264.0
+2020-11-19,mobile,Organic Search,new,392,107,5,11,2,150.0
+2020-11-19,desktop,Direct,returning,185,48,2,7,2,220.0
+2020-11-19,tablet,Paid Search,new,6,1,0,0,0,0.0
+2020-11-19,desktop,Obfuscated,new,289,71,3,7,2,168.0
+2020-11-19,mobile,Referral,new,156,36,0,3,1,124.0
+2020-11-19,mobile,Referral,returning,151,32,1,4,3,480.0
+2020-11-19,mobile,Obfuscated,new,183,39,3,4,2,525.0
+2020-11-19,mobile,Organic Search,returning,107,33,4,5,3,462.0
+2020-11-19,mobile,Direct,returning,113,23,1,5,2,48.0
+2020-11-19,tablet,Direct,returning,6,1,0,0,0,0.0
+2020-11-19,desktop,Organic Search,returning,213,44,1,2,1,208.0
+2020-11-19,tablet,Referral,new,12,8,0,1,0,0.0
+2020-11-19,tablet,Referral,returning,5,1,0,0,0,0.0
+2020-11-19,desktop,Organic Search,new,603,158,3,18,5,593.0
+2020-11-19,tablet,Obfuscated,new,15,6,0,0,0,0.0
+2020-11-20,tablet,Direct,returning,7,2,0,0,0,0.0
+2020-11-20,desktop,Referral,returning,230,61,1,5,2,370.0
+2020-11-20,desktop,Obfuscated,returning,238,64,0,12,8,624.0
+2020-11-20,mobile,Organic Search,new,412,114,0,17,3,156.0
+2020-11-20,mobile,Referral,returning,141,35,0,9,6,1250.0
+2020-11-20,mobile,Paid Search,new,61,18,0,3,1,0.0
+2020-11-20,mobile,Direct,returning,124,26,0,8,3,218.0
+2020-11-20,desktop,Direct,returning,194,49,0,10,6,1204.0
+2020-11-20,tablet,Referral,returning,5,2,0,0,0,0.0
+2020-11-20,tablet,Obfuscated,returning,5,1,0,0,0,0.0
+2020-11-20,tablet,Obfuscated,new,7,1,0,0,0,0.0
+2020-11-20,desktop,Obfuscated,new,251,59,0,7,1,110.0
+2020-11-20,desktop,Direct,new,368,102,0,6,1,60.0
+2020-11-20,mobile,Obfuscated,new,191,50,0,5,1,46.0
+2020-11-20,desktop,Organic Search,new,581,145,0,14,0,0.0
+2020-11-20,mobile,Direct,new,279,73,1,13,3,344.0
+2020-11-20,mobile,Referral,new,173,48,0,6,2,354.0
+2020-11-20,mobile,Organic Search,returning,156,41,1,12,8,1068.0
+2020-11-20,mobile,Obfuscated,returning,151,48,0,11,5,874.0
+2020-11-20,mobile,Paid Search,returning,7,2,0,0,0,0.0
+2020-11-20,tablet,Organic Search,returning,7,1,0,0,0,0.0
+2020-11-20,tablet,Direct,new,13,5,0,2,0,0.0
+2020-11-20,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2020-11-20,desktop,Paid Search,returning,10,5,0,0,0,0.0
+2020-11-20,desktop,Paid Search,new,85,28,0,3,2,268.0
+2020-11-20,tablet,Organic Search,new,26,3,0,0,0,0.0
+2020-11-20,desktop,Referral,new,203,50,0,6,2,72.0
+2020-11-20,tablet,Referral,new,8,2,0,0,0,0.0
+2020-11-20,desktop,Organic Search,returning,193,59,0,12,8,1156.0
+2020-11-21,desktop,Referral,new,183,58,0,11,5,1350.0
+2020-11-21,tablet,Organic Search,new,23,9,0,0,0,0.0
+2020-11-21,tablet,Referral,returning,6,2,0,0,0,0.0
+2020-11-21,mobile,Paid Search,returning,5,1,0,1,1,92.0
+2020-11-21,mobile,Referral,returning,90,28,0,5,3,152.0
+2020-11-21,mobile,Direct,new,196,52,0,8,1,100.0
+2020-11-21,desktop,Direct,new,304,67,0,9,0,0.0
+2020-11-21,mobile,Obfuscated,new,159,33,0,3,0,0.0
+2020-11-21,tablet,Direct,returning,5,2,0,0,0,0.0
+2020-11-21,desktop,Paid Search,new,78,27,0,5,0,0.0
+2020-11-21,tablet,Obfuscated,new,11,2,0,1,0,0.0
+2020-11-21,mobile,Referral,new,113,31,0,5,0,0.0
+2020-11-21,desktop,Referral,returning,146,34,0,4,2,188.0
+2020-11-21,mobile,Direct,returning,77,13,0,2,2,190.0
+2020-11-21,tablet,Direct,new,11,3,0,2,1,44.0
+2020-11-21,mobile,Organic Search,new,349,99,0,10,0,0.0
+2020-11-21,tablet,Paid Search,new,3,0,0,0,0,0.0
+2020-11-21,mobile,Organic Search,returning,95,30,0,6,2,116.0
+2020-11-21,desktop,Obfuscated,returning,162,38,0,5,5,436.0
+2020-11-21,desktop,Direct,returning,132,23,0,3,2,98.0
+2020-11-21,desktop,Organic Search,new,473,117,0,19,1,370.0
+2020-11-21,mobile,Paid Search,new,54,20,0,4,3,210.0
+2020-11-21,desktop,Paid Search,returning,6,1,0,0,0,0.0
+2020-11-21,mobile,Obfuscated,returning,115,32,0,4,2,116.0
+2020-11-21,tablet,Referral,new,5,1,0,0,0,0.0
+2020-11-21,tablet,Organic Search,returning,5,1,0,1,1,322.0
+2020-11-21,desktop,Organic Search,returning,141,27,0,6,3,254.0
+2020-11-21,desktop,Obfuscated,new,234,60,0,11,0,0.0
+2020-11-21,tablet,Obfuscated,returning,9,3,0,0,0,0.0
+2020-11-22,tablet,Referral,new,10,0,0,0,0,0.0
+2020-11-22,mobile,Direct,new,190,47,0,9,2,262.0
+2020-11-22,desktop,Paid Search,returning,7,1,0,0,0,0.0
+2020-11-22,desktop,Organic Search,returning,111,22,0,1,1,32.0
+2020-11-22,desktop,Obfuscated,returning,109,35,0,6,4,690.0
+2020-11-22,desktop,Organic Search,new,456,109,0,23,2,198.0
+2020-11-22,tablet,Organic Search,new,19,4,0,0,0,0.0
+2020-11-22,tablet,Referral,returning,4,2,0,0,0,0.0
+2020-11-22,desktop,Paid Search,new,60,14,0,2,0,0.0
+2020-11-22,tablet,Obfuscated,returning,4,1,0,1,0,0.0
+2020-11-22,tablet,Direct,new,7,0,0,0,0,0.0
+2020-11-22,mobile,Paid Search,new,30,8,0,1,0,0.0
+2020-11-22,mobile,Obfuscated,returning,83,23,0,3,2,352.0
+2020-11-22,mobile,Organic Search,new,254,71,0,11,4,212.0
+2020-11-22,desktop,Direct,returning,97,26,0,2,0,0.0
+2020-11-22,mobile,Referral,returning,66,12,0,1,1,36.0
+2020-11-22,tablet,Paid Search,new,2,0,0,0,0,0.0
+2020-11-22,mobile,Organic Search,returning,68,19,0,9,4,312.0
+2020-11-22,tablet,Direct,returning,6,0,0,0,0,0.0
+2020-11-22,desktop,Obfuscated,new,220,50,0,5,0,0.0
+2020-11-22,desktop,Direct,new,267,68,0,11,3,516.0
+2020-11-22,tablet,Obfuscated,new,7,2,0,0,0,0.0
+2020-11-22,desktop,Referral,new,167,45,0,6,1,352.0
+2020-11-22,mobile,Paid Search,returning,7,1,0,0,0,0.0
+2020-11-22,mobile,Obfuscated,new,118,38,0,5,2,290.0
+2020-11-22,mobile,Direct,returning,65,17,0,3,0,0.0
+2020-11-22,mobile,Referral,new,109,29,0,4,0,0.0
+2020-11-22,desktop,Referral,returning,142,25,0,6,3,176.0
+2020-11-22,tablet,Organic Search,returning,2,1,0,0,0,0.0
+2020-11-23,mobile,Referral,returning,142,27,0,6,4,410.0
+2020-11-23,desktop,Obfuscated,returning,190,46,0,11,6,858.0
+2020-11-23,tablet,Direct,new,18,2,0,0,0,0.0
+2020-11-23,tablet,Direct,returning,4,0,0,0,0,0.0
+2020-11-23,desktop,Direct,returning,165,39,0,7,5,342.0
+2020-11-23,mobile,Paid Search,new,52,17,0,3,0,0.0
+2020-11-23,desktop,Paid Search,returning,13,2,0,1,1,26.0
+2020-11-23,desktop,Direct,new,392,81,0,13,2,240.0
+2020-11-23,mobile,Direct,returning,110,19,0,3,3,676.0
+2020-11-23,tablet,Organic Search,new,24,9,0,3,1,0.0
+2020-11-23,tablet,Referral,new,8,4,0,0,0,0.0
+2020-11-23,mobile,Organic Search,returning,121,25,0,6,4,464.0
+2020-11-23,desktop,Paid Search,new,81,17,0,1,0,0.0
+2020-11-23,tablet,Referral,returning,9,6,0,3,2,434.0
+2020-11-23,mobile,Paid Search,returning,8,5,0,2,2,242.0
+2020-11-23,tablet,Organic Search,returning,9,2,0,1,1,344.0
+2020-11-23,desktop,Obfuscated,new,278,68,0,10,2,60.0
+2020-11-23,mobile,Obfuscated,returning,161,41,0,6,4,702.0
+2020-11-23,mobile,Direct,new,263,58,0,10,3,1008.0
+2020-11-23,desktop,Referral,new,203,49,0,15,2,432.0
+2020-11-23,mobile,Obfuscated,new,201,54,0,12,4,304.0
+2020-11-23,desktop,Referral,returning,171,48,0,10,6,986.0
+2020-11-23,mobile,Organic Search,new,394,94,0,10,2,132.0
+2020-11-23,tablet,Obfuscated,returning,2,1,0,0,0,0.0
+2020-11-23,desktop,Organic Search,returning,174,42,0,9,5,366.0
+2020-11-23,desktop,Organic Search,new,610,162,0,23,4,764.0
+2020-11-23,tablet,Paid Search,returning,2,1,0,1,0,0.0
+2020-11-23,tablet,Obfuscated,new,11,2,0,0,0,0.0
+2020-11-23,mobile,Referral,new,144,31,0,6,1,74.0
+2020-11-24,tablet,Obfuscated,returning,8,3,0,1,1,60.0
+2020-11-24,tablet,Paid Search,new,2,1,0,0,0,0.0
+2020-11-24,tablet,Organic Search,returning,8,2,0,0,0,0.0
+2020-11-24,desktop,Paid Search,returning,9,3,0,1,1,16.0
+2020-11-24,tablet,Paid Search,returning,1,1,0,0,0,0.0
+2020-11-24,desktop,Direct,returning,178,44,0,12,6,800.0
+2020-11-24,tablet,Obfuscated,new,6,1,0,0,0,0.0
+2020-11-24,desktop,Paid Search,new,91,21,0,5,1,22.0
+2020-11-24,desktop,Obfuscated,returning,216,58,0,14,9,625.0
+2020-11-24,mobile,Direct,returning,152,39,0,12,8,802.0
+2020-11-24,desktop,Referral,new,274,74,0,6,2,174.0
+2020-11-24,mobile,Organic Search,returning,138,32,0,5,3,394.0
+2020-11-24,mobile,Referral,returning,163,42,0,11,7,395.0
+2020-11-24,mobile,Paid Search,new,55,14,0,3,0,0.0
+2020-11-24,desktop,Organic Search,new,668,158,0,30,13,2092.0
+2020-11-24,mobile,Referral,new,187,62,0,12,4,189.0
+2020-11-24,mobile,Obfuscated,returning,164,47,0,14,8,1280.0
+2020-11-24,tablet,Direct,returning,6,1,0,0,0,0.0
+2020-11-24,tablet,Referral,new,15,0,0,0,0,0.0
+2020-11-24,tablet,Direct,new,15,3,0,0,0,0.0
+2020-11-24,desktop,Referral,returning,227,55,0,7,3,358.0
+2020-11-24,mobile,Obfuscated,new,208,42,0,6,2,172.0
+2020-11-24,mobile,Direct,new,237,64,0,6,2,121.0
+2020-11-24,tablet,Referral,returning,9,2,0,0,0,0.0
+2020-11-24,desktop,Obfuscated,new,296,74,0,17,5,435.0
+2020-11-24,mobile,Organic Search,new,438,105,0,14,4,968.0
+2020-11-24,desktop,Organic Search,returning,225,59,0,11,9,530.0
+2020-11-24,mobile,Paid Search,returning,5,1,0,0,0,0.0
+2020-11-24,tablet,Organic Search,new,20,9,0,3,0,0.0
+2020-11-24,desktop,Direct,new,401,112,0,20,9,664.0
+2020-11-25,desktop,Organic Search,new,707,156,12,25,6,282.0
+2020-11-25,desktop,Direct,returning,184,55,2,11,7,1092.0
+2020-11-25,desktop,Organic Search,returning,190,50,3,9,7,680.0
+2020-11-25,mobile,Organic Search,returning,132,43,2,11,5,365.0
+2020-11-25,desktop,Paid Search,new,100,28,1,3,0,0.0
+2020-11-25,mobile,Obfuscated,returning,148,47,6,18,9,555.0
+2020-11-25,tablet,Organic Search,returning,11,5,1,1,0,0.0
+2020-11-25,desktop,Obfuscated,new,332,92,7,16,4,335.0
+2020-11-25,tablet,Paid Search,returning,1,1,0,0,0,0.0
+2020-11-25,mobile,Obfuscated,new,238,65,1,9,0,0.0
+2020-11-25,desktop,Direct,new,433,103,5,17,3,179.0
+2020-11-25,mobile,Referral,new,189,48,3,8,1,133.0
+2020-11-25,mobile,Organic Search,new,446,96,8,17,5,1035.0
+2020-11-25,desktop,Obfuscated,returning,261,75,8,20,11,1294.0
+2020-11-25,desktop,Referral,new,248,65,3,9,4,241.0
+2020-11-25,desktop,Referral,returning,222,56,4,11,7,414.0
+2020-11-25,desktop,Paid Search,returning,13,7,0,0,0,0.0
+2020-11-25,tablet,Organic Search,new,22,7,0,2,0,0.0
+2020-11-25,tablet,Referral,new,13,3,0,0,0,0.0
+2020-11-25,mobile,Referral,returning,183,49,5,15,9,858.0
+2020-11-25,mobile,Paid Search,returning,8,1,0,1,0,0.0
+2020-11-25,tablet,Obfuscated,new,13,3,1,0,0,0.0
+2020-11-25,mobile,Direct,new,277,71,3,8,1,24.0
+2020-11-25,tablet,Direct,returning,4,2,0,0,0,0.0
+2020-11-25,tablet,Obfuscated,returning,11,4,0,2,1,61.0
+2020-11-25,tablet,Referral,returning,7,3,0,0,0,0.0
+2020-11-25,mobile,Paid Search,new,65,15,1,3,1,26.0
+2020-11-25,tablet,Direct,new,10,0,0,0,0,0.0
+2020-11-25,tablet,Paid Search,new,3,0,0,0,0,0.0
+2020-11-25,mobile,Direct,returning,133,39,4,9,4,520.0
+2020-11-26,mobile,Paid Search,returning,5,1,0,0,0,0.0
+2020-11-26,desktop,Organic Search,new,641,124,43,26,8,416.0
+2020-11-26,desktop,Referral,new,249,44,12,13,4,364.0
+2020-11-26,desktop,Paid Search,returning,16,3,1,1,0,0.0
+2020-11-26,desktop,Organic Search,returning,149,36,15,13,4,246.0
+2020-11-26,tablet,Obfuscated,returning,13,4,2,1,0,0.0
+2020-11-26,desktop,Direct,returning,144,34,12,9,2,138.0
+2020-11-26,desktop,Obfuscated,new,329,71,24,9,0,0.0
+2020-11-26,tablet,Organic Search,new,25,7,2,0,0,0.0
+2020-11-26,mobile,Organic Search,new,455,96,24,19,8,1363.0
+2020-11-26,mobile,Referral,returning,122,38,14,11,3,125.0
+2020-11-26,tablet,Direct,returning,4,1,0,1,1,55.0
+2020-11-26,tablet,Paid Search,new,3,1,0,0,0,0.0
+2020-11-26,tablet,Organic Search,returning,9,3,2,0,0,0.0
+2020-11-26,mobile,Obfuscated,new,219,50,18,5,2,93.0
+2020-11-26,desktop,Referral,returning,178,46,12,12,2,323.0
+2020-11-26,tablet,Referral,returning,9,3,2,0,0,0.0
+2020-11-26,desktop,Obfuscated,returning,207,57,18,15,6,166.0
+2020-11-26,mobile,Direct,new,319,51,10,9,2,89.0
+2020-11-26,mobile,Organic Search,returning,122,28,10,5,3,182.0
+2020-11-26,desktop,Paid Search,new,76,20,6,5,1,12.0
+2020-11-26,tablet,Obfuscated,new,9,3,0,0,0,0.0
+2020-11-26,desktop,Direct,new,383,74,23,11,2,128.0
+2020-11-26,tablet,Direct,new,13,2,1,1,0,0.0
+2020-11-26,mobile,Paid Search,new,55,12,5,3,1,34.0
+2020-11-26,mobile,Obfuscated,returning,142,33,12,7,3,502.0
+2020-11-26,mobile,Direct,returning,128,29,12,11,3,168.0
+2020-11-26,tablet,Referral,new,12,2,1,0,0,0.0
+2020-11-26,mobile,Referral,new,141,23,6,4,1,45.0
+2020-11-27,tablet,Organic Search,new,25,4,3,3,0,0.0
+2020-11-27,mobile,Paid Search,returning,8,1,0,1,1,6.0
+2020-11-27,mobile,Referral,returning,118,27,11,9,7,373.0
+2020-11-27,desktop,Referral,returning,173,49,25,15,11,1044.0
+2020-11-27,desktop,Obfuscated,returning,189,42,20,18,15,1024.0
+2020-11-27,desktop,Referral,new,237,55,19,10,3,307.0
+2020-11-27,mobile,Organic Search,returning,111,27,14,3,2,157.0
+2020-11-27,mobile,Obfuscated,returning,102,20,7,7,4,170.0
+2020-11-27,tablet,Referral,new,6,2,0,0,0,0.0
+2020-11-27,mobile,Organic Search,new,416,85,33,12,4,495.0
+2020-11-27,mobile,Paid Search,new,74,19,8,3,2,70.0
+2020-11-27,tablet,Referral,returning,4,3,3,3,3,192.0
+2020-11-27,mobile,Obfuscated,new,213,54,20,7,1,34.0
+2020-11-27,desktop,Organic Search,new,606,132,47,25,4,172.0
+2020-11-27,tablet,Direct,returning,7,1,1,0,0,0.0
+2020-11-27,tablet,Obfuscated,new,15,5,1,0,0,0.0
+2020-11-27,tablet,Obfuscated,returning,7,4,2,1,1,76.0
+2020-11-27,desktop,Direct,new,374,79,23,18,5,256.0
+2020-11-27,mobile,Direct,returning,101,16,5,3,1,88.0
+2020-11-27,tablet,Paid Search,returning,1,1,0,0,0,0.0
+2020-11-27,tablet,Organic Search,returning,2,1,1,1,1,73.0
+2020-11-27,mobile,Referral,new,165,36,7,5,1,16.0
+2020-11-27,desktop,Paid Search,returning,9,2,2,1,1,75.0
+2020-11-27,desktop,Organic Search,returning,154,32,10,6,3,293.0
+2020-11-27,tablet,Paid Search,new,9,1,0,0,0,0.0
+2020-11-27,desktop,Direct,returning,145,35,12,5,4,288.0
+2020-11-27,tablet,Direct,new,16,5,0,0,0,0.0
+2020-11-27,desktop,Paid Search,new,87,25,11,6,1,111.0
+2020-11-27,desktop,Obfuscated,new,322,57,23,17,5,597.0
+2020-11-27,mobile,Direct,new,281,54,20,15,9,522.0
+2020-11-28,tablet,Obfuscated,new,8,3,1,2,1,14.0
+2020-11-28,mobile,Direct,returning,75,18,7,3,3,166.0
+2020-11-28,tablet,Referral,returning,9,2,0,1,1,0.0
+2020-11-28,desktop,Organic Search,new,527,115,47,24,7,549.0
+2020-11-28,desktop,Direct,returning,138,29,12,9,6,544.0
+2020-11-28,mobile,Organic Search,returning,86,21,9,6,4,726.0
+2020-11-28,tablet,Organic Search,returning,4,0,0,0,0,0.0
+2020-11-28,tablet,Direct,new,11,0,0,0,0,0.0
+2020-11-28,tablet,Referral,new,7,0,0,0,0,0.0
+2020-11-28,tablet,Direct,returning,2,0,0,0,0,0.0
+2020-11-28,mobile,Referral,new,147,40,11,7,4,193.0
+2020-11-28,desktop,Obfuscated,new,279,53,23,12,3,209.0
+2020-11-28,tablet,Organic Search,new,20,5,2,1,0,0.0
+2020-11-28,mobile,Paid Search,new,48,8,4,3,1,0.0
+2020-11-28,mobile,Obfuscated,returning,101,22,11,9,9,984.0
+2020-11-28,mobile,Referral,returning,105,17,8,7,5,226.0
+2020-11-28,desktop,Paid Search,new,69,27,7,4,1,63.0
+2020-11-28,desktop,Referral,returning,123,25,10,4,2,346.0
+2020-11-28,tablet,Obfuscated,returning,3,2,0,0,0,0.0
+2020-11-28,mobile,Organic Search,new,396,80,24,12,5,255.0
+2020-11-28,desktop,Direct,new,365,83,30,14,2,143.0
+2020-11-28,desktop,Referral,new,208,46,18,7,3,370.0
+2020-11-28,desktop,Organic Search,returning,116,28,11,7,6,369.0
+2020-11-28,mobile,Direct,new,231,52,15,11,5,441.0
+2020-11-28,desktop,Obfuscated,returning,130,34,16,12,5,440.0
+2020-11-28,mobile,Obfuscated,new,165,42,14,4,1,54.0
+2020-11-28,desktop,Paid Search,returning,8,3,1,0,0,0.0
+2020-11-28,tablet,Paid Search,new,3,0,0,0,0,0.0
+2020-11-28,mobile,Paid Search,returning,3,0,0,0,0,0.0
+2020-11-29,mobile,Referral,new,117,23,9,4,1,144.0
+2020-11-29,desktop,Referral,returning,144,30,12,8,4,528.0
+2020-11-29,tablet,Referral,new,7,1,0,0,0,0.0
+2020-11-29,mobile,Organic Search,returning,91,16,5,5,4,239.0
+2020-11-29,desktop,Obfuscated,new,242,64,22,10,4,217.0
+2020-11-29,mobile,Paid Search,new,40,4,1,0,0,0.0
+2020-11-29,mobile,Obfuscated,returning,105,24,11,7,4,154.0
+2020-11-29,tablet,Obfuscated,new,8,3,2,1,0,0.0
+2020-11-29,desktop,Paid Search,returning,5,0,0,0,0,0.0
+2020-11-29,tablet,Obfuscated,returning,7,2,0,1,0,0.0
+2020-11-29,tablet,Direct,returning,6,1,1,1,1,34.0
+2020-11-29,desktop,Paid Search,new,74,17,5,2,1,233.0
+2020-11-29,tablet,Referral,returning,4,2,2,1,1,243.0
+2020-11-29,mobile,Direct,returning,78,18,10,4,2,70.0
+2020-11-29,mobile,Obfuscated,new,191,33,11,6,1,150.0
+2020-11-29,desktop,Direct,returning,109,20,5,3,3,463.0
+2020-11-29,tablet,Paid Search,new,3,1,1,0,0,0.0
+2020-11-29,mobile,Direct,new,233,51,21,8,1,54.0
+2020-11-29,tablet,Direct,new,10,2,1,1,0,0.0
+2020-11-29,desktop,Organic Search,new,506,112,41,19,5,310.0
+2020-11-29,desktop,Referral,new,212,54,18,4,2,37.0
+2020-11-29,mobile,Organic Search,new,376,83,31,16,6,601.0
+2020-11-29,tablet,Organic Search,returning,3,0,0,0,0,0.0
+2020-11-29,desktop,Obfuscated,returning,153,34,16,10,6,261.0
+2020-11-29,desktop,Organic Search,returning,102,21,7,3,2,79.0
+2020-11-29,tablet,Organic Search,new,17,3,0,0,0,0.0
+2020-11-29,mobile,Referral,returning,85,19,7,2,1,61.0
+2020-11-29,desktop,Direct,new,317,70,28,11,1,60.0
+2020-11-29,mobile,Paid Search,returning,8,0,0,0,0,0.0
+2020-11-30,tablet,Referral,returning,8,2,1,0,0,0.0
+2020-11-30,desktop,Organic Search,new,709,181,57,26,11,1184.0
+2020-11-30,desktop,Organic Search,returning,206,52,21,16,9,1394.0
+2020-11-30,tablet,Organic Search,returning,9,2,0,1,0,0.0
+2020-11-30,mobile,Referral,new,177,44,18,11,5,479.0
+2020-11-30,tablet,Obfuscated,returning,7,4,2,1,1,7.0
+2020-11-30,mobile,Direct,new,270,66,24,16,7,470.0
+2020-11-30,tablet,Paid Search,new,5,1,0,0,0,0.0
+2020-11-30,tablet,Direct,returning,7,2,0,0,0,0.0
+2020-11-30,mobile,Paid Search,new,85,16,7,1,0,0.0
+2020-11-30,desktop,Obfuscated,new,349,97,26,17,4,190.0
+2020-11-30,desktop,Direct,returning,191,47,18,10,6,815.0
+2020-11-30,mobile,Obfuscated,returning,172,50,25,12,8,1383.0
+2020-11-30,desktop,Referral,new,264,70,26,11,4,230.0
+2020-11-30,tablet,Referral,new,7,3,2,0,0,0.0
+2020-11-30,tablet,Obfuscated,new,10,0,0,0,0,0.0
+2020-11-30,desktop,Direct,new,387,105,41,23,7,565.0
+2020-11-30,tablet,Organic Search,new,40,5,1,0,0,0.0
+2020-11-30,mobile,Referral,returning,141,46,20,14,9,771.0
+2020-11-30,desktop,Obfuscated,returning,232,49,22,11,9,523.0
+2020-11-30,tablet,Direct,new,13,2,0,1,0,0.0
+2020-11-30,desktop,Paid Search,new,111,30,11,5,4,255.0
+2020-11-30,mobile,Direct,returning,121,28,9,4,3,514.0
+2020-11-30,mobile,Organic Search,returning,126,42,15,11,7,577.0
+2020-11-30,desktop,Referral,returning,228,68,26,20,14,1367.0
+2020-11-30,mobile,Paid Search,returning,9,2,1,1,1,71.0
+2020-11-30,desktop,Paid Search,returning,16,9,4,2,2,130.0
+2020-11-30,mobile,Organic Search,new,470,109,32,18,10,787.0
+2020-11-30,mobile,Obfuscated,new,213,59,18,9,5,232.0
+2020-12-01,mobile,Obfuscated,new,251,53,17,9,4,807.0
+2020-12-01,desktop,Obfuscated,returning,239,69,27,17,13,792.0
+2020-12-01,tablet,Paid Search,new,1,1,0,0,0,0.0
+2020-12-01,mobile,Paid Search,new,87,23,10,3,1,11.0
+2020-12-01,desktop,Paid Search,new,99,22,6,5,1,123.0
+2020-12-01,desktop,Obfuscated,new,343,72,34,16,8,312.0
+2020-12-01,tablet,Obfuscated,new,16,4,2,1,0,0.0
+2020-12-01,tablet,Organic Search,returning,13,2,2,1,0,0.0
+2020-12-01,desktop,Referral,new,298,66,25,14,4,198.0
+2020-12-01,mobile,Direct,new,310,85,30,11,2,60.0
+2020-12-01,mobile,Obfuscated,returning,182,49,22,11,6,327.0
+2020-12-01,tablet,Referral,new,16,5,1,0,0,0.0
+2020-12-01,desktop,Direct,returning,187,46,16,12,8,511.0
+2020-12-01,tablet,Direct,new,15,5,2,1,1,62.0
+2020-12-01,desktop,Paid Search,returning,9,1,1,1,1,112.0
+2020-12-01,mobile,Direct,returning,139,43,17,13,10,478.0
+2020-12-01,desktop,Organic Search,returning,231,73,30,16,7,678.0
+2020-12-01,mobile,Paid Search,returning,7,3,2,0,0,0.0
+2020-12-01,tablet,Direct,returning,9,2,0,0,0,0.0
+2020-12-01,mobile,Referral,new,183,38,12,7,2,36.0
+2020-12-01,desktop,Organic Search,new,738,183,57,29,6,151.0
+2020-12-01,desktop,Direct,new,468,117,41,19,2,97.0
+2020-12-01,desktop,Referral,returning,290,72,29,14,8,301.0
+2020-12-01,mobile,Organic Search,new,507,127,41,12,3,170.0
+2020-12-01,mobile,Organic Search,returning,160,49,19,7,5,267.0
+2020-12-01,tablet,Referral,returning,8,1,0,0,0,0.0
+2020-12-01,tablet,Obfuscated,returning,8,2,0,0,0,0.0
+2020-12-01,mobile,Referral,returning,148,43,14,10,7,735.0
+2020-12-01,tablet,Organic Search,new,21,7,4,2,0,0.0
+2020-12-02,desktop,Referral,returning,252,61,24,18,9,382.0
+2020-12-02,tablet,Obfuscated,returning,11,3,1,2,2,81.0
+2020-12-02,tablet,Direct,new,16,6,2,1,0,0.0
+2020-12-02,desktop,Referral,new,245,63,15,6,0,0.0
+2020-12-02,mobile,Obfuscated,returning,149,42,19,10,6,750.0
+2020-12-02,desktop,Obfuscated,new,345,81,26,14,3,107.0
+2020-12-02,tablet,Referral,returning,9,1,1,1,1,114.0
+2020-12-02,tablet,Paid Search,new,4,0,0,0,0,0.0
+2020-12-02,desktop,Paid Search,new,123,35,9,3,2,121.0
+2020-12-02,tablet,Obfuscated,new,17,4,1,0,0,0.0
+2020-12-02,tablet,Direct,returning,9,3,0,0,0,0.0
+2020-12-02,tablet,Organic Search,new,39,9,2,0,0,0.0
+2020-12-02,tablet,Organic Search,returning,6,2,0,0,0,0.0
+2020-12-02,mobile,Obfuscated,new,210,53,21,15,4,149.0
+2020-12-02,mobile,Organic Search,new,506,106,38,22,2,632.0
+2020-12-02,mobile,Direct,new,296,68,16,8,1,41.0
+2020-12-02,mobile,Referral,returning,163,42,14,8,4,201.0
+2020-12-02,tablet,Referral,new,7,1,0,0,0,0.0
+2020-12-02,mobile,Referral,new,190,42,12,4,1,48.0
+2020-12-02,mobile,Paid Search,new,68,20,8,4,2,138.0
+2020-12-02,desktop,Direct,new,434,115,45,15,4,187.0
+2020-12-02,mobile,Organic Search,returning,173,44,16,9,6,521.0
+2020-12-02,desktop,Direct,returning,220,63,20,16,7,203.0
+2020-12-02,mobile,Paid Search,returning,7,1,1,1,0,0.0
+2020-12-02,mobile,Direct,returning,108,33,7,4,2,108.0
+2020-12-02,desktop,Obfuscated,returning,261,72,23,12,5,533.0
+2020-12-02,desktop,Paid Search,returning,12,2,1,1,1,49.0
+2020-12-02,desktop,Organic Search,returning,205,61,23,16,7,620.0
+2020-12-02,desktop,Organic Search,new,716,177,47,19,7,233.0
+2020-12-03,mobile,Organic Search,new,550,142,46,27,4,202.0
+2020-12-03,mobile,Paid Search,new,71,12,4,4,0,0.0
+2020-12-03,tablet,Referral,returning,12,3,1,0,0,0.0
+2020-12-03,mobile,Organic Search,returning,178,50,17,8,3,73.0
+2020-12-03,tablet,Direct,returning,6,1,0,0,0,0.0
+2020-12-03,tablet,Obfuscated,new,13,4,1,1,0,0.0
+2020-12-03,tablet,Obfuscated,returning,15,5,1,1,1,0.0
+2020-12-03,tablet,Referral,new,15,5,4,3,1,13.0
+2020-12-03,tablet,Paid Search,new,5,2,0,0,0,0.0
+2020-12-03,desktop,Paid Search,returning,19,2,1,0,0,0.0
+2020-12-03,tablet,Organic Search,returning,5,1,0,0,0,0.0
+2020-12-03,mobile,Obfuscated,returning,172,40,13,4,3,148.0
+2020-12-03,desktop,Obfuscated,new,360,94,27,12,5,174.0
+2020-12-03,desktop,Referral,returning,267,69,24,14,7,337.0
+2020-12-03,tablet,Organic Search,new,29,11,5,1,1,28.0
+2020-12-03,mobile,Paid Search,returning,9,3,2,2,0,0.0
+2020-12-03,tablet,Direct,new,19,3,1,0,0,0.0
+2020-12-03,mobile,Referral,returning,174,54,15,13,8,452.0
+2020-12-03,desktop,Direct,returning,198,53,16,13,9,501.0
+2020-12-03,desktop,Referral,new,305,82,19,6,1,149.0
+2020-12-03,desktop,Organic Search,new,841,204,52,27,8,337.0
+2020-12-03,mobile,Referral,new,168,48,8,6,2,86.0
+2020-12-03,desktop,Organic Search,returning,199,53,18,17,10,501.0
+2020-12-03,desktop,Obfuscated,returning,251,69,22,16,10,445.0
+2020-12-03,mobile,Obfuscated,new,230,66,21,10,1,258.0
+2020-12-03,desktop,Direct,new,507,133,37,21,6,250.0
+2020-12-03,mobile,Direct,returning,132,42,13,5,2,133.0
+2020-12-03,mobile,Direct,new,307,68,28,13,3,187.0
+2020-12-03,desktop,Paid Search,new,125,25,7,4,1,50.0
+2020-12-04,mobile,Obfuscated,new,214,55,21,9,1,79.0
+2020-12-04,desktop,Paid Search,returning,9,3,2,0,0,0.0
+2020-12-04,tablet,Direct,returning,8,2,2,1,1,76.0
+2020-12-04,mobile,Organic Search,returning,155,44,19,15,9,595.0
+2020-12-04,tablet,Obfuscated,new,16,3,0,0,0,0.0
+2020-12-04,tablet,Direct,new,20,5,1,0,0,0.0
+2020-12-04,mobile,Direct,new,333,74,16,9,3,116.0
+2020-12-04,tablet,Referral,returning,4,1,1,0,0,0.0
+2020-12-04,tablet,Referral,new,8,0,0,0,0,0.0
+2020-12-04,mobile,Referral,returning,162,42,21,15,11,927.0
+2020-12-04,mobile,Organic Search,new,469,106,33,16,7,293.0
+2020-12-04,mobile,Paid Search,new,62,14,5,2,1,40.0
+2020-12-04,desktop,Direct,new,456,111,26,13,4,237.0
+2020-12-04,tablet,Paid Search,new,5,2,2,0,0,0.0
+2020-12-04,tablet,Obfuscated,returning,7,2,1,1,1,32.0
+2020-12-04,mobile,Obfuscated,returning,187,58,26,9,5,192.0
+2020-12-04,tablet,Organic Search,new,30,6,0,0,0,0.0
+2020-12-04,desktop,Direct,returning,188,53,13,11,3,88.0
+2020-12-04,desktop,Obfuscated,returning,207,54,18,8,5,269.0
+2020-12-04,mobile,Paid Search,returning,11,5,2,0,0,0.0
+2020-12-04,tablet,Organic Search,returning,6,0,0,0,0,0.0
+2020-12-04,desktop,Paid Search,new,117,31,7,5,2,55.0
+2020-12-04,desktop,Organic Search,returning,191,60,22,17,10,954.0
+2020-12-04,desktop,Referral,returning,198,57,25,13,8,1510.0
+2020-12-04,mobile,Referral,new,181,43,15,6,0,0.0
+2020-12-04,desktop,Referral,new,283,63,19,9,3,247.0
+2020-12-04,desktop,Organic Search,new,767,183,51,25,9,448.0
+2020-12-04,desktop,Obfuscated,new,318,83,25,9,2,73.0
+2020-12-04,mobile,Direct,returning,102,26,10,5,1,278.0
+2020-12-05,desktop,Direct,new,373,82,28,13,2,214.0
+2020-12-05,mobile,Referral,new,138,40,19,8,3,231.0
+2020-12-05,tablet,Referral,new,6,1,0,0,0,0.0
+2020-12-05,tablet,Direct,returning,4,2,2,0,0,0.0
+2020-12-05,desktop,Direct,returning,123,32,15,10,8,507.0
+2020-12-05,tablet,Paid Search,new,6,2,1,0,0,0.0
+2020-12-05,desktop,Organic Search,new,515,117,41,19,5,226.0
+2020-12-05,desktop,Paid Search,returning,14,6,4,1,0,0.0
+2020-12-05,tablet,Organic Search,new,15,5,1,1,1,50.0
+2020-12-05,mobile,Referral,returning,102,27,9,7,5,317.0
+2020-12-05,mobile,Paid Search,new,55,8,2,1,0,0.0
+2020-12-05,desktop,Paid Search,new,94,21,6,3,1,307.0
+2020-12-05,tablet,Direct,new,12,3,2,1,0,0.0
+2020-12-05,desktop,Referral,new,198,40,13,7,2,467.0
+2020-12-05,desktop,Obfuscated,new,271,67,28,19,4,317.0
+2020-12-05,tablet,Obfuscated,returning,3,1,1,1,0,0.0
+2020-12-05,mobile,Organic Search,returning,107,17,4,2,1,61.0
+2020-12-05,mobile,Organic Search,new,400,91,24,12,7,827.0
+2020-12-05,mobile,Paid Search,returning,7,0,0,0,0,0.0
+2020-12-05,tablet,Organic Search,returning,7,2,2,2,1,71.0
+2020-12-05,tablet,Referral,returning,2,0,0,0,0,0.0
+2020-12-05,desktop,Organic Search,returning,130,29,13,10,8,736.0
+2020-12-05,mobile,Obfuscated,returning,100,27,7,6,5,428.0
+2020-12-05,mobile,Direct,new,242,53,16,14,3,107.0
+2020-12-05,mobile,Obfuscated,new,187,47,11,8,3,137.0
+2020-12-05,desktop,Obfuscated,returning,149,36,20,11,6,652.0
+2020-12-05,desktop,Referral,returning,138,44,19,11,6,271.0
+2020-12-05,mobile,Direct,returning,93,20,6,5,5,395.0
+2020-12-05,tablet,Obfuscated,new,7,2,1,0,0,0.0
+2020-12-06,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2020-12-06,mobile,Obfuscated,returning,108,29,13,6,2,183.0
+2020-12-06,tablet,Direct,new,13,4,1,0,0,0.0
+2020-12-06,tablet,Organic Search,returning,6,0,0,0,0,0.0
+2020-12-06,desktop,Paid Search,returning,9,1,1,0,0,0.0
+2020-12-06,mobile,Referral,returning,108,27,7,6,3,80.0
+2020-12-06,tablet,Referral,returning,5,0,0,0,0,0.0
+2020-12-06,tablet,Referral,new,11,2,1,0,0,0.0
+2020-12-06,desktop,Organic Search,returning,117,28,9,3,1,52.0
+2020-12-06,mobile,Referral,new,121,28,13,4,1,54.0
+2020-12-06,tablet,Paid Search,new,1,1,1,0,0,0.0
+2020-12-06,desktop,Obfuscated,returning,146,42,14,7,4,388.0
+2020-12-06,desktop,Direct,returning,100,19,6,7,4,303.0
+2020-12-06,desktop,Referral,returning,123,35,15,9,3,276.0
+2020-12-06,tablet,Direct,returning,4,2,0,0,0,0.0
+2020-12-06,mobile,Organic Search,new,374,95,31,15,1,20.0
+2020-12-06,mobile,Paid Search,new,60,6,1,0,0,0.0
+2020-12-06,mobile,Paid Search,returning,9,0,0,0,0,0.0
+2020-12-06,desktop,Paid Search,new,71,13,5,1,0,0.0
+2020-12-06,desktop,Referral,new,232,57,16,15,4,337.0
+2020-12-06,desktop,Obfuscated,new,254,50,16,7,1,39.0
+2020-12-06,tablet,Obfuscated,returning,5,1,1,1,1,20.0
+2020-12-06,tablet,Organic Search,new,21,4,1,0,0,0.0
+2020-12-06,mobile,Direct,returning,80,9,2,0,0,0.0
+2020-12-06,desktop,Organic Search,new,503,110,38,20,5,382.0
+2020-12-06,mobile,Obfuscated,new,182,40,11,7,2,161.0
+2020-12-06,mobile,Organic Search,returning,83,20,9,6,4,93.0
+2020-12-06,desktop,Direct,new,317,80,28,14,1,22.0
+2020-12-06,mobile,Direct,new,246,58,17,11,3,58.0
+2020-12-06,tablet,Obfuscated,new,17,5,1,1,1,30.0
+2020-12-07,tablet,Organic Search,returning,7,1,0,0,0,0.0
+2020-12-07,tablet,Organic Search,new,27,3,2,1,1,46.0
+2020-12-07,mobile,Obfuscated,new,258,59,20,9,3,134.0
+2020-12-07,mobile,Organic Search,returning,155,50,13,11,6,461.0
+2020-12-07,desktop,Obfuscated,returning,283,86,28,23,13,805.0
+2020-12-07,tablet,Paid Search,new,8,0,0,0,0,0.0
+2020-12-07,tablet,Obfuscated,new,16,4,2,1,0,0.0
+2020-12-07,desktop,Direct,returning,222,63,26,16,11,1092.0
+2020-12-07,tablet,Obfuscated,returning,3,0,0,0,0,0.0
+2020-12-07,tablet,Referral,returning,11,1,0,0,0,0.0
+2020-12-07,tablet,Direct,returning,3,1,1,1,0,0.0
+2020-12-07,mobile,Obfuscated,returning,185,38,12,10,6,331.0
+2020-12-07,desktop,Obfuscated,new,411,84,19,12,4,242.0
+2020-12-07,mobile,Paid Search,new,87,17,4,3,1,29.0
+2020-12-07,tablet,Referral,new,11,3,1,0,0,0.0
+2020-12-07,mobile,Direct,returning,138,41,15,6,4,290.0
+2020-12-07,mobile,Direct,new,365,66,21,10,1,17.0
+2020-12-07,desktop,Referral,returning,258,55,13,12,9,740.0
+2020-12-07,tablet,Direct,new,16,3,0,0,0,0.0
+2020-12-07,mobile,Organic Search,new,576,109,31,14,6,524.0
+2020-12-07,desktop,Organic Search,new,833,185,53,17,2,612.0
+2020-12-07,desktop,Direct,new,529,110,41,21,4,613.0
+2020-12-07,desktop,Referral,new,306,62,17,8,2,148.0
+2020-12-07,desktop,Paid Search,returning,28,7,3,2,2,197.0
+2020-12-07,desktop,Organic Search,returning,208,53,12,8,5,1874.0
+2020-12-07,desktop,Paid Search,new,108,21,6,5,3,144.0
+2020-12-07,mobile,Referral,returning,170,46,20,11,9,447.0
+2020-12-07,mobile,Referral,new,221,44,9,3,2,54.0
+2020-12-07,mobile,Paid Search,returning,8,4,2,0,0,0.0
+2020-12-08,tablet,Referral,returning,14,3,2,1,1,362.0
+2020-12-08,tablet,Organic Search,returning,8,3,2,2,0,0.0
+2020-12-08,mobile,Obfuscated,returning,235,61,24,17,8,575.0
+2020-12-08,desktop,Organic Search,new,1224,197,58,26,7,295.0
+2020-12-08,tablet,Organic Search,new,41,5,2,2,1,33.0
+2020-12-08,mobile,Referral,new,311,53,10,4,0,0.0
+2020-12-08,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2020-12-08,tablet,Direct,returning,12,2,0,0,0,0.0
+2020-12-08,mobile,Direct,new,511,89,28,14,5,136.0
+2020-12-08,tablet,Obfuscated,new,28,3,3,2,1,20.0
+2020-12-08,mobile,Paid Search,returning,13,1,1,0,0,0.0
+2020-12-08,desktop,Obfuscated,returning,323,91,34,22,10,750.0
+2020-12-08,mobile,Referral,returning,202,47,24,16,11,802.0
+2020-12-08,mobile,Organic Search,new,805,132,34,16,5,299.0
+2020-12-08,mobile,Obfuscated,new,395,63,19,9,0,0.0
+2020-12-08,desktop,Referral,returning,314,94,27,19,11,670.0
+2020-12-08,mobile,Organic Search,returning,187,41,16,10,4,326.0
+2020-12-08,desktop,Direct,returning,249,67,29,22,14,1507.0
+2020-12-08,desktop,Referral,new,477,85,26,15,5,375.0
+2020-12-08,desktop,Obfuscated,new,595,83,21,11,6,393.0
+2020-12-08,tablet,Obfuscated,returning,15,3,1,0,0,0.0
+2020-12-08,desktop,Paid Search,returning,21,6,3,1,0,0.0
+2020-12-08,mobile,Paid Search,new,129,22,4,2,1,16.0
+2020-12-08,desktop,Organic Search,returning,288,76,22,12,5,174.0
+2020-12-08,tablet,Direct,new,33,7,4,1,0,0.0
+2020-12-08,mobile,Direct,returning,165,42,20,14,7,1279.0
+2020-12-08,tablet,Referral,new,17,1,0,0,0,0.0
+2020-12-08,tablet,Paid Search,new,6,0,0,0,0,0.0
+2020-12-08,desktop,Paid Search,new,163,19,10,6,4,167.0
+2020-12-08,desktop,Direct,new,780,147,43,22,1,18.0
+2020-12-09,mobile,Paid Search,new,95,9,1,1,0,0.0
+2020-12-09,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2020-12-09,mobile,Direct,returning,134,31,14,10,3,366.0
+2020-12-09,desktop,Organic Search,returning,230,68,29,22,16,789.0
+2020-12-09,mobile,Obfuscated,new,315,40,12,5,3,451.0
+2020-12-09,desktop,Obfuscated,new,490,79,24,14,6,1019.0
+2020-12-09,desktop,Organic Search,new,1016,194,60,35,14,1568.0
+2020-12-09,mobile,Organic Search,new,695,130,43,21,9,686.0
+2020-12-09,desktop,Direct,new,617,116,35,15,6,483.0
+2020-12-09,tablet,Referral,returning,20,5,3,3,3,133.0
+2020-12-09,tablet,Direct,returning,14,2,2,2,1,134.0
+2020-12-09,tablet,Paid Search,new,8,1,0,0,0,0.0
+2020-12-09,desktop,Referral,returning,299,77,25,23,13,646.0
+2020-12-09,mobile,Obfuscated,returning,194,52,16,11,6,451.0
+2020-12-09,desktop,Paid Search,returning,14,7,3,2,1,58.0
+2020-12-09,mobile,Paid Search,returning,11,2,1,1,1,24.0
+2020-12-09,tablet,Obfuscated,returning,19,1,0,0,0,0.0
+2020-12-09,mobile,Direct,new,424,87,29,13,7,411.0
+2020-12-09,tablet,Referral,new,17,3,1,1,0,0.0
+2020-12-09,desktop,Paid Search,new,118,18,5,1,0,0.0
+2020-12-09,desktop,Obfuscated,returning,280,74,28,20,12,1179.0
+2020-12-09,desktop,Referral,new,384,71,20,10,4,105.0
+2020-12-09,tablet,Direct,new,26,5,2,0,0,0.0
+2020-12-09,tablet,Organic Search,returning,6,2,1,1,0,0.0
+2020-12-09,tablet,Obfuscated,new,16,4,3,1,0,0.0
+2020-12-09,desktop,Direct,returning,204,48,20,14,12,980.0
+2020-12-09,mobile,Referral,returning,214,49,22,16,7,764.0
+2020-12-09,mobile,Organic Search,returning,177,46,11,10,8,722.0
+2020-12-09,tablet,Organic Search,new,31,6,0,0,0,0.0
+2020-12-09,mobile,Referral,new,213,42,14,6,1,28.0
+2020-12-10,tablet,Direct,returning,11,0,0,0,0,0.0
+2020-12-10,mobile,Organic Search,new,608,128,44,23,6,318.0
+2020-12-10,desktop,Obfuscated,new,453,101,28,11,3,153.0
+2020-12-10,mobile,Direct,new,381,73,19,10,5,357.0
+2020-12-10,mobile,Obfuscated,returning,215,59,23,17,12,1235.0
+2020-12-10,mobile,Paid Search,returning,14,6,0,1,0,0.0
+2020-12-10,desktop,Organic Search,returning,224,59,21,16,13,904.0
+2020-12-10,mobile,Organic Search,returning,159,54,21,13,8,1566.0
+2020-12-10,desktop,Referral,returning,289,93,29,15,10,588.0
+2020-12-10,mobile,Paid Search,new,88,16,5,1,0,0.0
+2020-12-10,mobile,Obfuscated,new,302,79,20,11,3,257.0
+2020-12-10,desktop,Paid Search,returning,11,1,0,0,0,0.0
+2020-12-10,mobile,Direct,returning,140,30,7,8,5,721.0
+2020-12-10,tablet,Obfuscated,new,13,3,0,1,1,21.0
+2020-12-10,desktop,Organic Search,new,904,197,55,29,8,579.0
+2020-12-10,tablet,Paid Search,new,9,3,1,1,1,35.0
+2020-12-10,tablet,Referral,returning,10,3,1,0,0,0.0
+2020-12-10,tablet,Organic Search,returning,4,1,1,0,0,0.0
+2020-12-10,tablet,Referral,new,14,1,0,1,0,0.0
+2020-12-10,mobile,Referral,returning,182,56,17,14,11,767.0
+2020-12-10,tablet,Direct,new,21,2,0,0,0,0.0
+2020-12-10,tablet,Organic Search,new,35,5,0,0,0,0.0
+2020-12-10,desktop,Paid Search,new,149,29,7,4,1,18.0
+2020-12-10,desktop,Direct,new,604,112,42,24,8,649.0
+2020-12-10,mobile,Referral,new,247,46,18,10,2,77.0
+2020-12-10,desktop,Obfuscated,returning,306,94,36,22,16,1047.0
+2020-12-10,desktop,Referral,new,373,87,32,18,7,448.0
+2020-12-10,tablet,Obfuscated,returning,12,2,0,0,0,0.0
+2020-12-10,desktop,Direct,returning,215,73,29,17,10,1153.0
+2020-12-11,desktop,Referral,returning,240,77,25,14,11,1202.0
+2020-12-11,desktop,Paid Search,returning,15,5,3,3,2,82.0
+2020-12-11,mobile,Paid Search,returning,14,6,2,2,1,176.0
+2020-12-11,tablet,Obfuscated,new,18,4,2,0,0,0.0
+2020-12-11,tablet,Referral,returning,11,3,2,0,0,0.0
+2020-12-11,tablet,Obfuscated,returning,8,1,1,0,0,0.0
+2020-12-11,mobile,Paid Search,new,93,19,4,1,1,24.0
+2020-12-11,tablet,Referral,new,14,2,1,0,0,0.0
+2020-12-11,mobile,Direct,new,338,61,21,10,2,83.0
+2020-12-11,mobile,Obfuscated,new,312,62,20,8,0,0.0
+2020-12-11,tablet,Paid Search,new,6,0,0,0,0,0.0
+2020-12-11,desktop,Organic Search,new,863,162,37,24,11,640.0
+2020-12-11,tablet,Organic Search,returning,8,2,2,2,0,0.0
+2020-12-11,tablet,Direct,new,17,3,0,0,0,0.0
+2020-12-11,mobile,Obfuscated,returning,182,47,21,13,9,708.0
+2020-12-11,desktop,Referral,new,356,69,21,17,5,300.0
+2020-12-11,mobile,Referral,new,232,37,11,8,4,207.0
+2020-12-11,desktop,Direct,returning,220,80,36,22,12,1236.0
+2020-12-11,desktop,Obfuscated,returning,282,83,38,26,18,1046.0
+2020-12-11,desktop,Organic Search,returning,209,77,27,17,14,638.0
+2020-12-11,mobile,Direct,returning,125,49,27,16,11,648.0
+2020-12-11,mobile,Organic Search,new,597,126,35,20,8,780.0
+2020-12-11,mobile,Referral,returning,162,45,18,16,12,856.0
+2020-12-11,mobile,Organic Search,returning,150,40,16,13,11,926.0
+2020-12-11,tablet,Organic Search,new,33,7,1,1,0,0.0
+2020-12-11,desktop,Obfuscated,new,426,84,21,9,3,150.0
+2020-12-11,desktop,Direct,new,536,107,29,12,6,221.0
+2020-12-11,desktop,Paid Search,new,133,22,7,5,3,150.0
+2020-12-11,tablet,Direct,returning,7,1,1,1,1,56.0
+2020-12-12,tablet,Direct,returning,4,1,0,0,0,0.0
+2020-12-12,desktop,Obfuscated,returning,169,48,21,17,14,973.0
+2020-12-12,tablet,Organic Search,returning,8,3,1,1,1,0.0
+2020-12-12,desktop,Paid Search,returning,4,1,1,0,0,0.0
+2020-12-12,desktop,Paid Search,new,101,13,4,1,1,50.0
+2020-12-12,tablet,Organic Search,new,32,4,0,0,0,0.0
+2020-12-12,desktop,Organic Search,new,690,130,44,20,9,348.0
+2020-12-12,mobile,Paid Search,new,82,19,9,4,1,14.0
+2020-12-12,desktop,Referral,returning,172,48,14,10,7,441.0
+2020-12-12,desktop,Obfuscated,new,347,56,14,11,5,182.0
+2020-12-12,mobile,Obfuscated,returning,92,18,6,6,5,332.0
+2020-12-12,mobile,Organic Search,returning,91,25,13,7,4,213.0
+2020-12-12,tablet,Referral,returning,4,0,0,0,0,0.0
+2020-12-12,desktop,Organic Search,returning,126,37,15,16,10,697.0
+2020-12-12,desktop,Direct,new,443,99,38,21,9,802.0
+2020-12-12,mobile,Direct,returning,86,25,12,7,4,334.0
+2020-12-12,mobile,Referral,new,175,33,13,8,2,161.0
+2020-12-12,tablet,Referral,new,12,2,0,0,0,0.0
+2020-12-12,tablet,Paid Search,new,4,0,0,0,0,0.0
+2020-12-12,tablet,Obfuscated,new,8,2,0,0,0,0.0
+2020-12-12,desktop,Direct,returning,119,43,18,14,10,558.0
+2020-12-12,mobile,Obfuscated,new,243,41,16,10,4,318.0
+2020-12-12,mobile,Referral,returning,89,30,10,4,4,283.0
+2020-12-12,tablet,Direct,new,11,1,0,0,0,0.0
+2020-12-12,mobile,Direct,new,267,62,23,12,4,88.0
+2020-12-12,mobile,Paid Search,returning,4,3,3,2,0,0.0
+2020-12-12,mobile,Organic Search,new,460,83,24,11,4,178.0
+2020-12-12,desktop,Referral,new,286,52,14,10,2,312.0
+2020-12-12,tablet,Obfuscated,returning,6,1,0,0,0,0.0
+2020-12-13,tablet,Referral,returning,2,0,0,0,0,0.0
+2020-12-13,desktop,Paid Search,new,88,13,5,3,0,0.0
+2020-12-13,desktop,Referral,new,234,43,14,7,3,205.0
+2020-12-13,mobile,Paid Search,new,66,13,6,3,1,95.0
+2020-12-13,mobile,Referral,new,156,33,12,9,2,211.0
+2020-12-13,mobile,Obfuscated,returning,82,20,14,7,6,418.0
+2020-12-13,mobile,Direct,returning,63,15,6,3,2,76.0
+2020-12-13,desktop,Direct,returning,112,37,12,3,2,132.0
+2020-12-13,desktop,Obfuscated,new,278,53,17,9,2,96.0
+2020-12-13,mobile,Organic Search,new,473,89,23,11,3,221.0
+2020-12-13,tablet,Direct,new,12,2,0,0,0,0.0
+2020-12-13,desktop,Direct,new,402,64,23,9,3,136.0
+2020-12-13,mobile,Organic Search,returning,78,16,6,6,5,122.0
+2020-12-13,desktop,Organic Search,new,645,122,49,22,6,395.0
+2020-12-13,desktop,Referral,returning,111,27,8,5,4,319.0
+2020-12-13,mobile,Referral,returning,76,16,8,3,3,195.0
+2020-12-13,tablet,Organic Search,new,24,4,3,2,0,0.0
+2020-12-13,mobile,Obfuscated,new,211,42,14,10,3,53.0
+2020-12-13,mobile,Direct,new,277,46,15,7,3,147.0
+2020-12-13,desktop,Organic Search,returning,129,30,12,6,6,784.0
+2020-12-13,tablet,Direct,returning,6,2,0,0,0,0.0
+2020-12-13,desktop,Obfuscated,returning,133,30,9,10,9,816.0
+2020-12-13,tablet,Paid Search,new,3,0,0,0,0,0.0
+2020-12-13,tablet,Obfuscated,new,16,1,0,0,0,0.0
+2020-12-13,tablet,Referral,new,5,0,0,0,0,0.0
+2020-12-13,tablet,Obfuscated,returning,2,0,0,0,0,0.0
+2020-12-13,mobile,Paid Search,returning,2,0,0,0,0,0.0
+2020-12-13,desktop,Paid Search,returning,7,1,0,0,0,0.0
+2020-12-13,tablet,Organic Search,returning,6,0,0,0,0,0.0
+2020-12-14,desktop,Direct,new,525,101,31,17,4,262.0
+2020-12-14,mobile,Organic Search,new,569,98,34,13,4,241.0
+2020-12-14,tablet,Direct,returning,9,1,1,1,0,0.0
+2020-12-14,desktop,Obfuscated,new,346,55,23,10,4,735.0
+2020-12-14,desktop,Organic Search,returning,183,44,17,9,5,1727.0
+2020-12-14,mobile,Referral,new,237,33,11,5,2,107.0
+2020-12-14,desktop,Referral,new,305,55,15,6,2,13.0
+2020-12-14,desktop,Referral,returning,195,58,24,13,7,980.0
+2020-12-14,mobile,Paid Search,new,78,10,6,3,1,133.0
+2020-12-14,desktop,Organic Search,new,854,176,53,19,6,201.0
+2020-12-14,tablet,Organic Search,new,34,7,3,2,1,105.0
+2020-12-14,desktop,Obfuscated,returning,211,58,22,9,6,498.0
+2020-12-14,tablet,Obfuscated,new,21,1,0,0,0,0.0
+2020-12-14,tablet,Referral,returning,15,3,2,0,0,0.0
+2020-12-14,desktop,Direct,returning,194,48,11,7,4,254.0
+2020-12-14,tablet,Organic Search,returning,7,0,0,0,0,0.0
+2020-12-14,mobile,Direct,new,333,69,23,13,3,156.0
+2020-12-14,tablet,Direct,new,26,6,2,0,0,0.0
+2020-12-14,desktop,Paid Search,new,120,24,9,4,1,107.0
+2020-12-14,mobile,Obfuscated,new,270,56,20,8,5,327.0
+2020-12-14,tablet,Referral,new,8,2,0,0,0,0.0
+2020-12-14,mobile,Referral,returning,144,45,19,17,9,869.0
+2020-12-14,mobile,Paid Search,returning,6,3,0,1,0,0.0
+2020-12-14,mobile,Obfuscated,returning,144,41,20,13,10,604.0
+2020-12-14,desktop,Paid Search,returning,8,4,4,1,0,0.0
+2020-12-14,mobile,Direct,returning,114,35,14,7,4,633.0
+2020-12-14,mobile,Organic Search,returning,131,32,15,9,8,617.0
+2020-12-14,tablet,Paid Search,new,4,0,0,0,0,0.0
+2020-12-14,tablet,Obfuscated,returning,7,0,0,0,0,0.0
+2020-12-15,tablet,Direct,new,26,7,4,2,0,0.0
+2020-12-15,tablet,Paid Search,new,8,0,0,0,0,0.0
+2020-12-15,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2020-12-15,mobile,Obfuscated,new,299,51,15,6,4,188.0
+2020-12-15,desktop,Direct,new,558,91,19,3,1,13.0
+2020-12-15,tablet,Organic Search,returning,2,0,0,0,0,0.0
+2020-12-15,mobile,Organic Search,new,598,118,32,13,6,338.0
+2020-12-15,desktop,Organic Search,new,877,161,48,17,7,357.0
+2020-12-15,mobile,Paid Search,new,78,14,1,1,1,6.0
+2020-12-15,desktop,Direct,returning,231,70,27,16,13,1841.0
+2020-12-15,desktop,Obfuscated,new,425,79,24,9,4,282.0
+2020-12-15,mobile,Organic Search,returning,167,48,18,15,9,913.0
+2020-12-15,mobile,Referral,new,245,50,14,2,1,46.0
+2020-12-15,mobile,Direct,returning,125,34,16,13,9,842.0
+2020-12-15,desktop,Referral,new,363,76,14,6,4,234.0
+2020-12-15,desktop,Referral,returning,249,79,35,22,16,1082.0
+2020-12-15,mobile,Obfuscated,returning,192,54,29,13,10,632.0
+2020-12-15,mobile,Referral,returning,186,51,20,7,5,201.0
+2020-12-15,desktop,Organic Search,returning,233,67,27,20,15,2374.0
+2020-12-15,tablet,Organic Search,new,34,7,3,1,0,0.0
+2020-12-15,desktop,Paid Search,returning,18,4,2,2,2,135.0
+2020-12-15,tablet,Obfuscated,new,15,2,0,0,0,0.0
+2020-12-15,mobile,Direct,new,363,80,25,9,3,74.0
+2020-12-15,tablet,Referral,returning,7,3,1,0,0,0.0
+2020-12-15,desktop,Obfuscated,returning,259,64,22,12,7,601.0
+2020-12-15,tablet,Referral,new,9,1,0,0,0,0.0
+2020-12-15,tablet,Direct,returning,8,3,1,1,1,32.0
+2020-12-15,desktop,Paid Search,new,141,24,7,3,1,89.0
+2020-12-15,mobile,Paid Search,returning,10,2,1,0,0,0.0
+2020-12-15,tablet,Obfuscated,returning,14,4,2,0,0,0.0
+2020-12-16,desktop,Obfuscated,new,394,62,13,5,3,239.0
+2020-12-16,tablet,Referral,new,10,1,1,1,1,60.0
+2020-12-16,desktop,Referral,returning,272,89,34,25,14,1219.0
+2020-12-16,tablet,Referral,returning,14,5,1,0,0,0.0
+2020-12-16,tablet,Obfuscated,new,24,5,1,0,0,0.0
+2020-12-16,mobile,Direct,new,359,62,17,8,7,314.0
+2020-12-16,desktop,Direct,new,538,102,26,11,10,845.0
+2020-12-16,mobile,Obfuscated,returning,156,44,22,14,10,695.0
+2020-12-16,mobile,Referral,returning,149,45,19,10,8,835.0
+2020-12-16,desktop,Referral,new,347,68,14,3,2,203.0
+2020-12-16,tablet,Organic Search,new,26,1,0,0,0,0.0
+2020-12-16,mobile,Organic Search,returning,162,44,17,11,5,589.0
+2020-12-16,mobile,Obfuscated,new,285,40,11,5,2,227.0
+2020-12-16,mobile,Paid Search,returning,10,4,2,1,1,97.0
+2020-12-16,tablet,Paid Search,returning,3,1,1,1,0,0.0
+2020-12-16,tablet,Direct,returning,7,3,1,1,0,0.0
+2020-12-16,tablet,Direct,new,19,3,0,0,0,0.0
+2020-12-16,mobile,Referral,new,219,42,6,2,0,0.0
+2020-12-16,desktop,Obfuscated,returning,270,76,25,20,13,829.0
+2020-12-16,desktop,Paid Search,new,141,17,4,0,0,0.0
+2020-12-16,tablet,Organic Search,returning,5,2,0,0,0,0.0
+2020-12-16,mobile,Direct,returning,146,45,20,10,5,357.0
+2020-12-16,tablet,Paid Search,new,5,1,1,1,0,0.0
+2020-12-16,desktop,Organic Search,new,837,168,26,11,6,406.0
+2020-12-16,desktop,Direct,returning,209,56,24,14,10,1371.0
+2020-12-16,desktop,Paid Search,returning,14,6,3,2,2,313.0
+2020-12-16,desktop,Organic Search,returning,226,74,26,14,7,1721.0
+2020-12-16,tablet,Obfuscated,returning,4,3,1,1,1,100.0
+2020-12-16,mobile,Paid Search,new,70,8,0,0,0,0.0
+2020-12-16,mobile,Organic Search,new,607,106,18,12,8,457.0
+2020-12-17,desktop,Direct,new,529,107,26,9,4,109.0
+2020-12-17,tablet,Referral,returning,6,0,0,0,0,0.0
+2020-12-17,tablet,Obfuscated,returning,8,4,2,0,0,0.0
+2020-12-17,mobile,Referral,returning,140,46,17,10,8,1218.0
+2020-12-17,desktop,Organic Search,returning,200,70,21,13,9,629.0
+2020-12-17,tablet,Referral,new,7,1,1,0,0,0.0
+2020-12-17,mobile,Paid Search,returning,5,3,2,1,1,30.0
+2020-12-17,mobile,Direct,returning,128,44,12,8,7,845.0
+2020-12-17,desktop,Direct,returning,196,48,21,9,5,342.0
+2020-12-17,tablet,Direct,returning,6,3,1,0,0,0.0
+2020-12-17,desktop,Obfuscated,returning,238,83,31,21,14,779.0
+2020-12-17,mobile,Paid Search,new,93,18,1,0,0,0.0
+2020-12-17,mobile,Direct,new,362,78,17,7,4,407.0
+2020-12-17,mobile,Obfuscated,returning,167,49,12,6,3,370.0
+2020-12-17,mobile,Organic Search,new,593,128,35,12,6,333.0
+2020-12-17,tablet,Organic Search,returning,2,0,0,0,0,0.0
+2020-12-17,tablet,Paid Search,new,5,1,0,0,0,0.0
+2020-12-17,desktop,Obfuscated,new,411,69,17,2,0,0.0
+2020-12-17,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2020-12-17,desktop,Organic Search,new,833,169,40,15,8,266.0
+2020-12-17,tablet,Direct,new,25,3,1,1,1,15.0
+2020-12-17,mobile,Referral,new,233,42,10,1,1,24.0
+2020-12-17,mobile,Obfuscated,new,285,66,10,8,2,76.0
+2020-12-17,desktop,Referral,returning,227,76,21,13,8,649.0
+2020-12-17,mobile,Organic Search,returning,141,48,20,11,7,420.0
+2020-12-17,desktop,Referral,new,317,55,12,3,2,88.0
+2020-12-17,desktop,Paid Search,new,136,30,10,5,3,309.0
+2020-12-17,tablet,Obfuscated,new,14,0,0,0,0,0.0
+2020-12-17,desktop,Paid Search,returning,13,3,1,1,1,24.0
+2020-12-17,tablet,Organic Search,new,24,6,1,1,0,0.0
+2020-12-18,desktop,Direct,new,509,99,29,10,7,497.0
+2020-12-18,tablet,Paid Search,new,1,0,0,0,0,0.0
+2020-12-18,tablet,Referral,returning,6,0,0,0,0,0.0
+2020-12-18,desktop,Obfuscated,new,384,81,20,7,4,510.0
+2020-12-18,mobile,Direct,new,353,71,14,4,2,162.0
+2020-12-18,mobile,Referral,new,210,35,14,1,0,0.0
+2020-12-18,desktop,Paid Search,new,95,15,4,4,2,134.0
+2020-12-18,tablet,Obfuscated,returning,3,0,0,0,0,0.0
+2020-12-18,desktop,Direct,returning,167,37,17,9,7,1058.0
+2020-12-18,desktop,Organic Search,returning,161,48,13,12,8,696.0
+2020-12-18,tablet,Direct,returning,9,3,1,3,1,79.0
+2020-12-18,mobile,Organic Search,new,520,94,29,15,5,286.0
+2020-12-18,desktop,Organic Search,new,790,169,32,13,3,189.0
+2020-12-18,mobile,Paid Search,new,80,9,0,0,0,0.0
+2020-12-18,desktop,Paid Search,returning,7,3,0,0,0,0.0
+2020-12-18,tablet,Organic Search,returning,7,2,0,0,0,0.0
+2020-12-18,mobile,Obfuscated,new,261,61,12,8,3,201.0
+2020-12-18,tablet,Obfuscated,new,19,6,3,1,0,0.0
+2020-12-18,desktop,Referral,new,295,64,14,3,2,33.0
+2020-12-18,desktop,Obfuscated,returning,158,48,24,15,10,604.0
+2020-12-18,mobile,Obfuscated,returning,147,45,23,12,6,309.0
+2020-12-18,mobile,Direct,returning,99,25,12,7,4,220.0
+2020-12-18,mobile,Referral,returning,128,34,16,7,4,779.0
+2020-12-18,tablet,Direct,new,20,3,1,0,0,0.0
+2020-12-18,mobile,Organic Search,returning,152,43,16,8,5,544.0
+2020-12-18,tablet,Organic Search,new,35,3,0,0,0,0.0
+2020-12-18,mobile,Paid Search,returning,4,0,0,0,0,0.0
+2020-12-18,tablet,Referral,new,10,0,0,0,0,0.0
+2020-12-18,desktop,Referral,returning,194,59,26,14,5,458.0
+2020-12-19,mobile,Obfuscated,new,194,35,6,0,0,0.0
+2020-12-19,tablet,Organic Search,returning,3,1,0,0,0,0.0
+2020-12-19,desktop,Organic Search,returning,89,26,8,5,4,191.0
+2020-12-19,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2020-12-19,tablet,Referral,returning,8,2,0,0,0,0.0
+2020-12-19,desktop,Obfuscated,new,290,51,14,6,1,88.0
+2020-12-19,mobile,Organic Search,new,399,76,16,9,2,68.0
+2020-12-19,desktop,Paid Search,new,95,24,5,2,0,0.0
+2020-12-19,mobile,Organic Search,returning,84,24,11,4,2,242.0
+2020-12-19,mobile,Referral,new,174,34,6,3,2,72.0
+2020-12-19,desktop,Direct,new,407,71,15,6,1,16.0
+2020-12-19,desktop,Referral,new,222,39,4,2,0,0.0
+2020-12-19,desktop,Paid Search,returning,5,2,2,2,2,83.0
+2020-12-19,mobile,Paid Search,returning,8,4,0,0,0,0.0
+2020-12-19,tablet,Direct,new,17,3,1,1,0,0.0
+2020-12-19,tablet,Referral,new,5,0,0,0,0,0.0
+2020-12-19,tablet,Obfuscated,returning,3,1,0,0,0,0.0
+2020-12-19,tablet,Paid Search,new,3,1,0,0,0,0.0
+2020-12-19,desktop,Organic Search,new,603,113,25,10,5,247.0
+2020-12-19,mobile,Paid Search,new,65,6,4,1,0,0.0
+2020-12-19,mobile,Obfuscated,returning,98,26,15,7,4,392.0
+2020-12-19,desktop,Referral,returning,98,16,3,3,1,22.0
+2020-12-19,mobile,Direct,new,289,60,14,4,2,76.0
+2020-12-19,tablet,Obfuscated,new,10,3,0,0,0,0.0
+2020-12-19,desktop,Direct,returning,99,27,9,9,5,338.0
+2020-12-19,tablet,Direct,returning,3,0,0,0,0,0.0
+2020-12-19,tablet,Organic Search,new,19,1,0,0,0,0.0
+2020-12-19,mobile,Direct,returning,77,24,8,5,3,240.0
+2020-12-19,mobile,Referral,returning,96,22,8,5,2,272.0
+2020-12-19,desktop,Obfuscated,returning,123,32,10,6,3,112.0
+2020-12-20,tablet,Direct,returning,5,0,0,0,0,0.0
+2020-12-20,tablet,Referral,new,8,1,0,0,0,0.0
+2020-12-20,tablet,Organic Search,new,15,1,0,0,0,0.0
+2020-12-20,desktop,Referral,new,212,36,7,4,2,98.0
+2020-12-20,desktop,Obfuscated,new,277,49,10,5,1,81.0
+2020-12-20,mobile,Paid Search,returning,7,0,0,0,0,0.0
+2020-12-20,desktop,Referral,returning,121,25,6,4,1,45.0
+2020-12-20,mobile,Obfuscated,new,186,30,5,1,0,0.0
+2020-12-20,mobile,Direct,new,250,35,3,2,1,22.0
+2020-12-20,tablet,Organic Search,returning,3,0,0,0,0,0.0
+2020-12-20,mobile,Paid Search,new,54,8,0,0,0,0.0
+2020-12-20,desktop,Organic Search,new,626,97,17,3,2,346.0
+2020-12-20,tablet,Paid Search,new,3,0,0,0,0,0.0
+2020-12-20,desktop,Paid Search,returning,4,1,1,0,0,0.0
+2020-12-20,mobile,Organic Search,new,380,58,15,8,3,127.0
+2020-12-20,desktop,Obfuscated,returning,116,23,6,5,0,0.0
+2020-12-20,tablet,Obfuscated,returning,4,2,1,0,0,0.0
+2020-12-20,mobile,Referral,new,133,19,7,2,1,91.0
+2020-12-20,mobile,Organic Search,returning,61,11,1,1,0,0.0
+2020-12-20,desktop,Paid Search,new,72,5,1,0,0,0.0
+2020-12-20,mobile,Obfuscated,returning,83,20,4,2,2,130.0
+2020-12-20,desktop,Organic Search,returning,79,21,11,6,3,388.0
+2020-12-20,mobile,Referral,returning,65,16,6,2,1,16.0
+2020-12-20,mobile,Direct,returning,56,12,3,0,0,0.0
+2020-12-20,desktop,Direct,returning,87,18,7,3,0,0.0
+2020-12-20,tablet,Referral,returning,2,0,0,0,0,0.0
+2020-12-20,tablet,Obfuscated,new,12,3,1,0,0,0.0
+2020-12-20,desktop,Direct,new,355,63,15,4,1,55.0
+2020-12-20,tablet,Direct,new,12,2,0,0,0,0.0
+2020-12-21,mobile,Obfuscated,returning,114,28,11,2,1,58.0
+2020-12-21,tablet,Direct,returning,2,1,1,1,1,71.0
+2020-12-21,tablet,Obfuscated,returning,6,0,0,0,0,0.0
+2020-12-21,desktop,Paid Search,returning,12,1,0,0,0,0.0
+2020-12-21,mobile,Paid Search,new,51,6,1,1,1,14.0
+2020-12-21,mobile,Organic Search,returning,89,20,7,3,2,56.0
+2020-12-21,tablet,Paid Search,new,2,0,0,0,0,0.0
+2020-12-21,desktop,Paid Search,new,93,14,2,1,1,61.0
+2020-12-21,mobile,Obfuscated,new,223,36,7,4,2,71.0
+2020-12-21,tablet,Obfuscated,new,11,2,0,0,0,0.0
+2020-12-21,mobile,Referral,returning,106,23,10,3,2,98.0
+2020-12-21,desktop,Organic Search,new,659,125,26,8,5,100.0
+2020-12-21,mobile,Referral,new,177,35,8,4,1,30.0
+2020-12-21,tablet,Paid Search,returning,1,1,0,0,0,0.0
+2020-12-21,tablet,Referral,new,13,1,0,0,0,0.0
+2020-12-21,tablet,Organic Search,returning,6,4,1,2,2,116.0
+2020-12-21,tablet,Referral,returning,6,2,2,2,1,16.0
+2020-12-21,tablet,Direct,new,20,4,1,1,0,0.0
+2020-12-21,desktop,Referral,new,261,40,8,1,0,0.0
+2020-12-21,mobile,Direct,new,288,61,11,7,5,400.0
+2020-12-21,mobile,Organic Search,new,443,93,17,6,2,118.0
+2020-12-21,mobile,Paid Search,returning,3,0,0,0,0,0.0
+2020-12-21,desktop,Obfuscated,new,318,58,6,2,2,122.0
+2020-12-21,mobile,Direct,returning,97,23,7,2,1,28.0
+2020-12-21,desktop,Obfuscated,returning,169,46,16,8,2,19.0
+2020-12-21,desktop,Direct,returning,111,35,10,9,6,294.0
+2020-12-21,tablet,Organic Search,new,33,5,1,0,0,0.0
+2020-12-21,desktop,Direct,new,393,74,19,8,5,302.0
+2020-12-21,desktop,Referral,returning,171,45,15,7,4,1126.0
+2020-12-21,desktop,Organic Search,returning,128,37,14,7,4,452.0
+2020-12-22,mobile,Organic Search,new,433,94,19,4,1,8.0
+2020-12-22,mobile,Paid Search,returning,4,3,2,0,0,0.0
+2020-12-22,tablet,Referral,new,13,5,1,2,0,0.0
+2020-12-22,desktop,Organic Search,returning,145,46,10,8,4,143.0
+2020-12-22,mobile,Obfuscated,returning,129,48,14,7,5,247.0
+2020-12-22,desktop,Paid Search,new,89,20,3,1,0,0.0
+2020-12-22,mobile,Referral,new,158,35,9,1,1,40.0
+2020-12-22,tablet,Organic Search,returning,8,3,1,0,0,0.0
+2020-12-22,mobile,Direct,new,260,51,13,7,3,66.0
+2020-12-22,desktop,Referral,returning,150,34,10,6,6,374.0
+2020-12-22,desktop,Obfuscated,new,291,74,20,7,3,216.0
+2020-12-22,tablet,Direct,returning,6,2,0,0,0,0.0
+2020-12-22,tablet,Referral,returning,11,2,1,0,0,0.0
+2020-12-22,tablet,Organic Search,new,21,8,1,1,0,0.0
+2020-12-22,mobile,Obfuscated,new,212,51,14,3,2,100.0
+2020-12-22,tablet,Obfuscated,new,10,2,0,0,0,0.0
+2020-12-22,desktop,Organic Search,new,607,123,23,9,3,91.0
+2020-12-22,tablet,Direct,new,10,0,0,0,0,0.0
+2020-12-22,tablet,Obfuscated,returning,4,1,1,1,1,42.0
+2020-12-22,desktop,Obfuscated,returning,185,49,13,7,6,407.0
+2020-12-22,desktop,Paid Search,returning,11,5,1,1,0,0.0
+2020-12-22,desktop,Referral,new,223,45,7,4,2,402.0
+2020-12-22,mobile,Referral,returning,122,36,11,5,5,231.0
+2020-12-22,mobile,Organic Search,returning,111,32,10,5,3,252.0
+2020-12-22,mobile,Paid Search,new,52,12,0,0,0,0.0
+2020-12-22,tablet,Paid Search,new,2,1,0,0,0,0.0
+2020-12-22,desktop,Direct,returning,106,28,11,7,7,329.0
+2020-12-22,desktop,Direct,new,372,77,17,6,1,48.0
+2020-12-22,mobile,Direct,returning,93,23,7,4,2,111.0
+2020-12-23,mobile,Obfuscated,returning,108,23,13,10,8,421.0
+2020-12-23,mobile,Organic Search,new,410,69,15,10,6,250.0
+2020-12-23,tablet,Referral,new,7,2,0,0,0,0.0
+2020-12-23,mobile,Organic Search,returning,80,19,9,4,2,122.0
+2020-12-23,mobile,Paid Search,returning,8,2,2,1,0,0.0
+2020-12-23,desktop,Direct,new,331,72,16,3,1,35.0
+2020-12-23,mobile,Direct,returning,85,21,9,6,4,523.0
+2020-12-23,desktop,Direct,returning,114,33,13,6,3,711.0
+2020-12-23,tablet,Organic Search,new,20,2,0,0,0,0.0
+2020-12-23,tablet,Organic Search,returning,5,2,1,0,0,0.0
+2020-12-23,desktop,Obfuscated,returning,140,51,29,11,6,914.0
+2020-12-23,tablet,Obfuscated,returning,1,0,0,0,0,0.0
+2020-12-23,desktop,Organic Search,returning,109,31,12,6,5,319.0
+2020-12-23,tablet,Direct,new,15,6,1,0,0,0.0
+2020-12-23,tablet,Paid Search,new,2,0,0,0,0,0.0
+2020-12-23,desktop,Paid Search,new,64,9,0,0,0,0.0
+2020-12-23,tablet,Obfuscated,new,12,2,0,0,0,0.0
+2020-12-23,tablet,Direct,returning,4,1,0,0,0,0.0
+2020-12-23,mobile,Referral,new,154,30,9,3,2,115.0
+2020-12-23,desktop,Paid Search,returning,8,2,1,1,1,17.0
+2020-12-23,tablet,Referral,returning,3,0,0,0,0,0.0
+2020-12-23,desktop,Referral,returning,129,30,11,6,4,369.0
+2020-12-23,desktop,Organic Search,new,563,104,24,9,4,307.0
+2020-12-23,desktop,Obfuscated,new,289,56,15,3,1,30.0
+2020-12-23,mobile,Paid Search,new,62,16,4,2,0,0.0
+2020-12-23,mobile,Obfuscated,new,181,27,1,2,1,39.0
+2020-12-23,mobile,Direct,new,237,46,9,5,2,104.0
+2020-12-23,mobile,Referral,returning,95,29,9,4,3,142.0
+2020-12-23,desktop,Referral,new,207,41,6,0,0,0.0
+2020-12-24,desktop,Referral,new,180,32,5,0,0,0.0
+2020-12-24,tablet,Direct,new,13,2,0,0,0,0.0
+2020-12-24,desktop,Direct,new,297,54,8,2,0,0.0
+2020-12-24,mobile,Referral,returning,60,13,4,3,2,139.0
+2020-12-24,desktop,Direct,returning,67,17,7,2,1,0.0
+2020-12-24,desktop,Organic Search,returning,61,9,2,0,0,0.0
+2020-12-24,tablet,Organic Search,new,17,5,1,0,0,0.0
+2020-12-24,mobile,Paid Search,new,61,5,2,0,0,0.0
+2020-12-24,desktop,Referral,returning,88,33,9,3,1,153.0
+2020-12-24,mobile,Obfuscated,returning,69,13,4,4,2,71.0
+2020-12-24,desktop,Obfuscated,new,246,29,3,0,0,0.0
+2020-12-24,tablet,Direct,returning,2,0,0,0,0,0.0
+2020-12-24,tablet,Obfuscated,returning,7,1,1,1,1,25.0
+2020-12-24,mobile,Organic Search,returning,47,14,2,0,0,0.0
+2020-12-24,desktop,Obfuscated,returning,76,19,7,5,5,403.0
+2020-12-24,mobile,Direct,returning,42,9,1,2,2,64.0
+2020-12-24,tablet,Organic Search,returning,1,1,0,1,1,76.0
+2020-12-24,tablet,Paid Search,new,5,2,1,0,0,0.0
+2020-12-24,tablet,Obfuscated,new,13,1,0,0,0,0.0
+2020-12-24,mobile,Referral,new,133,19,5,1,0,0.0
+2020-12-24,mobile,Paid Search,returning,4,2,1,0,0,0.0
+2020-12-24,mobile,Direct,new,213,33,5,2,0,0.0
+2020-12-24,tablet,Referral,returning,3,0,0,0,0,0.0
+2020-12-24,desktop,Paid Search,new,68,9,2,0,0,0.0
+2020-12-24,tablet,Referral,new,3,0,0,0,0,0.0
+2020-12-24,desktop,Paid Search,returning,8,5,3,2,2,68.0
+2020-12-24,mobile,Organic Search,new,352,59,16,5,1,26.0
+2020-12-24,desktop,Organic Search,new,493,66,8,2,1,99.0
+2020-12-24,mobile,Obfuscated,new,169,25,4,4,3,68.0
+2020-12-25,mobile,Direct,new,200,24,3,2,2,11.0
+2020-12-25,desktop,Organic Search,new,499,67,9,6,3,155.0
+2020-12-25,mobile,Obfuscated,new,150,19,4,2,0,0.0
+2020-12-25,desktop,Direct,returning,56,9,2,3,1,48.0
+2020-12-25,desktop,Paid Search,returning,4,1,0,0,0,0.0
+2020-12-25,tablet,Referral,new,6,1,1,0,0,0.0
+2020-12-25,tablet,Organic Search,new,17,2,0,0,0,0.0
+2020-12-25,mobile,Paid Search,returning,2,1,1,1,1,26.0
+2020-12-25,desktop,Organic Search,returning,46,11,4,1,1,44.0
+2020-12-25,tablet,Referral,returning,2,1,0,0,0,0.0
+2020-12-25,mobile,Paid Search,new,54,3,0,0,0,0.0
+2020-12-25,tablet,Paid Search,new,1,0,0,0,0,0.0
+2020-12-25,desktop,Obfuscated,returning,59,11,6,4,1,22.0
+2020-12-25,tablet,Direct,new,16,3,0,0,0,0.0
+2020-12-25,desktop,Referral,new,217,26,7,2,0,0.0
+2020-12-25,mobile,Direct,returning,37,8,2,1,1,58.0
+2020-12-25,mobile,Organic Search,returning,38,7,2,1,1,14.0
+2020-12-25,desktop,Obfuscated,new,235,29,7,1,0,0.0
+2020-12-25,tablet,Obfuscated,new,10,3,0,1,0,0.0
+2020-12-25,mobile,Organic Search,new,342,39,2,1,0,0.0
+2020-12-25,mobile,Referral,new,112,9,3,1,1,30.0
+2020-12-25,tablet,Organic Search,returning,2,1,1,0,0,0.0
+2020-12-25,desktop,Paid Search,new,83,11,1,0,0,0.0
+2020-12-25,desktop,Referral,returning,69,9,3,2,1,19.0
+2020-12-25,tablet,Obfuscated,returning,4,0,0,0,0,0.0
+2020-12-25,desktop,Direct,new,282,34,5,1,0,0.0
+2020-12-25,mobile,Referral,returning,51,14,7,2,2,71.0
+2020-12-25,mobile,Obfuscated,returning,51,18,11,4,2,54.0
+2020-12-26,tablet,Direct,new,13,2,0,0,0,0.0
+2020-12-26,mobile,Paid Search,returning,4,0,0,0,0,0.0
+2020-12-26,mobile,Direct,new,218,29,4,1,1,30.0
+2020-12-26,desktop,Referral,returning,54,9,2,2,1,0.0
+2020-12-26,desktop,Direct,returning,61,11,2,1,0,0.0
+2020-12-26,desktop,Organic Search,returning,62,13,3,0,0,0.0
+2020-12-26,tablet,Direct,returning,2,0,0,0,0,0.0
+2020-12-26,desktop,Obfuscated,returning,77,17,3,0,0,0.0
+2020-12-26,tablet,Referral,new,8,0,0,0,0,0.0
+2020-12-26,tablet,Paid Search,new,1,0,0,0,0,0.0
+2020-12-26,tablet,Obfuscated,new,11,0,0,0,0,0.0
+2020-12-26,mobile,Paid Search,new,44,2,0,0,0,0.0
+2020-12-26,desktop,Referral,new,180,31,4,0,0,0.0
+2020-12-26,tablet,Obfuscated,returning,1,1,0,0,0,0.0
+2020-12-26,mobile,Referral,returning,43,12,3,3,2,167.0
+2020-12-26,tablet,Organic Search,new,16,3,0,0,0,0.0
+2020-12-26,mobile,Direct,returning,47,12,3,1,1,39.0
+2020-12-26,desktop,Direct,new,306,49,9,1,1,21.0
+2020-12-26,mobile,Obfuscated,returning,43,8,3,3,2,25.0
+2020-12-26,tablet,Referral,returning,2,0,0,0,0,0.0
+2020-12-26,desktop,Organic Search,new,507,70,12,3,3,245.0
+2020-12-26,tablet,Organic Search,returning,2,1,0,0,0,0.0
+2020-12-26,desktop,Paid Search,returning,2,0,0,0,0,0.0
+2020-12-26,desktop,Obfuscated,new,230,32,9,1,0,0.0
+2020-12-26,mobile,Organic Search,returning,44,13,3,5,2,35.0
+2020-12-26,desktop,Paid Search,new,75,8,3,0,0,0.0
+2020-12-26,mobile,Obfuscated,new,166,22,3,1,1,120.0
+2020-12-26,mobile,Referral,new,122,19,3,1,0,0.0
+2020-12-26,mobile,Organic Search,new,335,45,6,2,2,52.0
+2020-12-27,mobile,Referral,new,122,11,1,2,0,0.0
+2020-12-27,tablet,Obfuscated,returning,2,0,0,0,0,0.0
+2020-12-27,tablet,Obfuscated,new,12,1,0,0,0,0.0
+2020-12-27,mobile,Obfuscated,new,160,25,4,1,0,0.0
+2020-12-27,tablet,Referral,returning,2,0,0,0,0,0.0
+2020-12-27,desktop,Paid Search,new,62,8,0,0,0,0.0
+2020-12-27,tablet,Organic Search,new,21,3,0,0,0,0.0
+2020-12-27,mobile,Referral,returning,54,13,4,3,3,153.0
+2020-12-27,desktop,Referral,returning,69,10,5,4,2,172.0
+2020-12-27,mobile,Obfuscated,returning,56,11,6,2,1,67.0
+2020-12-27,mobile,Organic Search,new,336,43,10,4,1,22.0
+2020-12-27,desktop,Direct,new,305,45,7,2,1,33.0
+2020-12-27,desktop,Direct,returning,61,12,5,1,1,10.0
+2020-12-27,desktop,Organic Search,returning,51,4,1,0,0,0.0
+2020-12-27,tablet,Paid Search,new,1,0,0,0,0,0.0
+2020-12-27,desktop,Referral,new,187,26,6,1,1,129.0
+2020-12-27,mobile,Paid Search,returning,4,2,1,0,0,0.0
+2020-12-27,tablet,Direct,returning,2,1,1,1,1,48.0
+2020-12-27,desktop,Organic Search,new,519,88,13,4,2,110.0
+2020-12-27,mobile,Direct,returning,44,14,7,5,1,196.0
+2020-12-27,mobile,Direct,new,189,22,4,0,0,0.0
+2020-12-27,desktop,Obfuscated,new,221,31,7,1,1,18.0
+2020-12-27,desktop,Obfuscated,returning,73,17,8,6,3,137.0
+2020-12-27,tablet,Referral,new,8,2,1,0,0,0.0
+2020-12-27,mobile,Organic Search,returning,48,17,8,2,2,66.0
+2020-12-27,tablet,Direct,new,11,2,0,0,0,0.0
+2020-12-27,mobile,Paid Search,new,53,4,0,0,0,0.0
+2020-12-27,desktop,Paid Search,returning,4,0,0,0,0,0.0
+2020-12-28,mobile,Paid Search,new,52,6,2,0,0,0.0
+2020-12-28,desktop,Organic Search,new,584,86,16,7,3,430.0
+2020-12-28,desktop,Referral,new,219,26,1,0,0,0.0
+2020-12-28,mobile,Organic Search,new,394,68,11,1,1,62.0
+2020-12-28,desktop,Direct,new,384,64,19,6,4,221.0
+2020-12-28,desktop,Paid Search,new,80,12,6,1,0,0.0
+2020-12-28,mobile,Direct,returning,70,12,2,1,1,166.0
+2020-12-28,tablet,Obfuscated,returning,5,0,0,0,0,0.0
+2020-12-28,tablet,Referral,returning,7,1,0,0,0,0.0
+2020-12-28,desktop,Paid Search,returning,13,3,0,1,1,22.0
+2020-12-28,mobile,Organic Search,returning,75,21,5,4,3,62.0
+2020-12-28,mobile,Referral,returning,77,13,7,3,3,142.0
+2020-12-28,mobile,Referral,new,158,28,5,0,0,0.0
+2020-12-28,tablet,Organic Search,new,27,3,0,0,0,0.0
+2020-12-28,mobile,Obfuscated,returning,91,20,6,3,3,91.0
+2020-12-28,desktop,Direct,returning,94,14,8,7,3,312.0
+2020-12-28,desktop,Referral,returning,104,20,5,0,0,0.0
+2020-12-28,desktop,Obfuscated,new,274,36,5,1,1,44.0
+2020-12-28,desktop,Obfuscated,returning,115,25,10,3,3,171.0
+2020-12-28,tablet,Referral,new,7,0,0,0,0,0.0
+2020-12-28,tablet,Paid Search,new,5,0,0,0,0,0.0
+2020-12-28,mobile,Paid Search,returning,2,0,0,0,0,0.0
+2020-12-28,tablet,Direct,returning,4,1,1,1,1,30.0
+2020-12-28,mobile,Obfuscated,new,168,25,3,1,1,24.0
+2020-12-28,mobile,Direct,new,226,28,5,2,0,0.0
+2020-12-28,tablet,Direct,new,9,0,0,0,0,0.0
+2020-12-28,tablet,Obfuscated,new,9,1,0,0,0,0.0
+2020-12-28,tablet,Organic Search,returning,5,0,0,0,0,0.0
+2020-12-28,desktop,Organic Search,returning,98,25,12,6,5,370.0
+2020-12-29,desktop,Direct,returning,93,25,13,5,3,282.0
+2020-12-29,mobile,Referral,returning,68,19,8,0,0,0.0
+2020-12-29,desktop,Referral,new,188,26,7,2,0,0.0
+2020-12-29,desktop,Paid Search,returning,5,2,0,0,0,0.0
+2020-12-29,mobile,Obfuscated,new,196,18,3,0,0,0.0
+2020-12-29,tablet,Paid Search,new,4,2,0,0,0,0.0
+2020-12-29,desktop,Referral,returning,124,26,11,6,3,430.0
+2020-12-29,mobile,Direct,new,269,32,5,2,1,13.0
+2020-12-29,desktop,Organic Search,new,589,70,11,1,1,30.0
+2020-12-29,desktop,Obfuscated,returning,126,29,5,4,2,86.0
+2020-12-29,tablet,Referral,returning,10,4,2,0,0,0.0
+2020-12-29,desktop,Direct,new,385,58,9,5,2,126.0
+2020-12-29,mobile,Organic Search,new,414,65,13,6,3,86.0
+2020-12-29,mobile,Obfuscated,returning,84,23,9,4,2,105.0
+2020-12-29,tablet,Direct,returning,7,1,0,0,0,0.0
+2020-12-29,mobile,Organic Search,returning,69,12,4,0,0,0.0
+2020-12-29,tablet,Direct,new,9,1,0,0,0,0.0
+2020-12-29,mobile,Paid Search,new,59,14,2,0,0,0.0
+2020-12-29,tablet,Obfuscated,new,10,1,1,0,0,0.0
+2020-12-29,desktop,Organic Search,returning,100,16,5,1,0,0.0
+2020-12-29,mobile,Referral,new,143,15,3,2,1,68.0
+2020-12-29,desktop,Paid Search,new,84,13,1,0,0,0.0
+2020-12-29,tablet,Organic Search,returning,6,2,0,0,0,0.0
+2020-12-29,mobile,Paid Search,returning,4,0,0,0,0,0.0
+2020-12-29,tablet,Obfuscated,returning,4,0,0,0,0,0.0
+2020-12-29,tablet,Referral,new,10,1,0,0,0,0.0
+2020-12-29,desktop,Obfuscated,new,282,37,11,3,2,126.0
+2020-12-29,tablet,Organic Search,new,28,9,2,1,1,16.0
+2020-12-29,mobile,Direct,returning,65,10,2,0,0,0.0
+2020-12-30,mobile,Obfuscated,returning,69,22,9,5,3,77.0
+2020-12-30,mobile,Referral,new,158,27,3,1,0,0.0
+2020-12-30,desktop,Referral,new,263,38,7,2,1,480.0
+2020-12-30,tablet,Paid Search,new,6,2,0,0,0,0.0
+2020-12-30,desktop,Organic Search,returning,79,20,5,3,2,82.0
+2020-12-30,desktop,Direct,new,346,40,6,1,0,0.0
+2020-12-30,mobile,Obfuscated,new,162,22,3,0,0,0.0
+2020-12-30,tablet,Obfuscated,new,13,4,1,0,0,0.0
+2020-12-30,tablet,Organic Search,new,29,3,1,1,1,50.0
+2020-12-30,mobile,Organic Search,new,387,56,16,3,2,27.0
+2020-12-30,mobile,Referral,returning,62,18,3,2,1,93.0
+2020-12-30,desktop,Direct,returning,92,14,3,1,1,6.0
+2020-12-30,mobile,Organic Search,returning,73,14,7,3,2,41.0
+2020-12-30,tablet,Referral,new,4,1,0,0,0,0.0
+2020-12-30,desktop,Organic Search,new,550,71,10,4,0,0.0
+2020-12-30,mobile,Direct,new,234,39,8,2,0,0.0
+2020-12-30,desktop,Obfuscated,new,254,42,6,1,0,0.0
+2020-12-30,tablet,Direct,new,10,1,0,0,0,0.0
+2020-12-30,tablet,Organic Search,returning,5,2,1,0,0,0.0
+2020-12-30,desktop,Paid Search,new,80,15,1,0,0,0.0
+2020-12-30,mobile,Paid Search,returning,2,1,1,0,0,0.0
+2020-12-30,desktop,Paid Search,returning,5,2,1,0,0,0.0
+2020-12-30,tablet,Referral,returning,3,1,0,0,0,0.0
+2020-12-30,desktop,Referral,returning,105,16,8,3,2,198.0
+2020-12-30,desktop,Obfuscated,returning,101,26,7,4,4,524.0
+2020-12-30,mobile,Paid Search,new,42,2,0,0,0,0.0
+2020-12-30,tablet,Obfuscated,returning,6,2,0,0,0,0.0
+2020-12-30,tablet,Direct,returning,4,0,0,0,0,0.0
+2020-12-30,mobile,Direct,returning,69,12,6,2,2,26.0
+2020-12-31,desktop,Paid Search,returning,3,0,0,0,0,0.0
+2020-12-31,mobile,Referral,returning,38,7,5,4,3,93.0
+2020-12-31,mobile,Organic Search,returning,50,15,3,2,1,16.0
+2020-12-31,tablet,Organic Search,new,24,5,2,0,0,0.0
+2020-12-31,mobile,Obfuscated,returning,66,15,4,1,1,18.0
+2020-12-31,mobile,Referral,new,109,16,2,0,0,0.0
+2020-12-31,tablet,Direct,returning,2,0,0,0,0,0.0
+2020-12-31,desktop,Direct,new,296,46,5,1,1,36.0
+2020-12-31,tablet,Referral,new,5,0,0,0,0,0.0
+2020-12-31,tablet,Obfuscated,new,12,2,0,0,0,0.0
+2020-12-31,mobile,Obfuscated,new,148,17,1,1,0,0.0
+2020-12-31,mobile,Direct,new,207,25,6,1,0,0.0
+2020-12-31,tablet,Obfuscated,returning,3,1,1,1,1,55.0
+2020-12-31,tablet,Organic Search,returning,5,0,0,0,0,0.0
+2020-12-31,desktop,Paid Search,new,67,12,4,2,1,27.0
+2020-12-31,tablet,Paid Search,new,6,0,0,0,0,0.0
+2020-12-31,desktop,Direct,returning,53,10,3,1,0,0.0
+2020-12-31,mobile,Paid Search,new,38,4,0,0,0,0.0
+2020-12-31,mobile,Organic Search,new,322,35,9,2,1,26.0
+2020-12-31,desktop,Obfuscated,new,218,28,6,3,1,79.0
+2020-12-31,tablet,Direct,new,17,3,0,0,0,0.0
+2020-12-31,desktop,Organic Search,new,483,64,8,5,1,75.0
+2020-12-31,mobile,Direct,returning,41,7,3,2,1,18.0
+2020-12-31,tablet,Referral,returning,7,1,0,0,0,0.0
+2020-12-31,desktop,Referral,new,182,20,6,2,1,89.0
+2020-12-31,desktop,Referral,returning,71,22,11,5,4,1697.0
+2020-12-31,mobile,Paid Search,returning,4,2,2,0,0,0.0
+2020-12-31,desktop,Obfuscated,returning,67,14,8,8,3,200.0
+2020-12-31,desktop,Organic Search,returning,75,12,5,2,2,166.0
+2021-01-01,mobile,Paid Search,new,34,1,0,0,0,0.0
+2021-01-01,mobile,Paid Search,returning,4,0,0,0,0,0.0
+2021-01-01,tablet,Obfuscated,new,12,2,0,0,0,0.0
+2021-01-01,desktop,Paid Search,returning,2,0,0,0,0,0.0
+2021-01-01,desktop,Referral,returning,59,14,3,0,0,0.0
+2021-01-01,tablet,Referral,new,13,2,0,0,0,0.0
+2021-01-01,mobile,Obfuscated,new,144,18,3,3,0,0.0
+2021-01-01,tablet,Paid Search,new,2,1,1,1,1,137.0
+2021-01-01,mobile,Organic Search,returning,35,5,1,0,0,0.0
+2021-01-01,desktop,Obfuscated,new,206,22,3,3,0,0.0
+2021-01-01,mobile,Organic Search,new,279,34,9,5,1,22.0
+2021-01-01,tablet,Referral,returning,1,0,0,0,0,0.0
+2021-01-01,desktop,Organic Search,new,440,53,7,1,0,0.0
+2021-01-01,mobile,Referral,returning,27,7,3,0,0,0.0
+2021-01-01,tablet,Organic Search,new,9,1,0,0,0,0.0
+2021-01-01,tablet,Direct,returning,1,0,0,0,0,0.0
+2021-01-01,desktop,Organic Search,returning,50,10,4,2,2,181.0
+2021-01-01,tablet,Obfuscated,returning,1,0,0,0,0,0.0
+2021-01-01,desktop,Direct,returning,52,13,4,2,0,0.0
+2021-01-01,tablet,Direct,new,12,2,0,0,0,0.0
+2021-01-01,mobile,Obfuscated,returning,46,10,5,1,1,34.0
+2021-01-01,desktop,Paid Search,new,62,6,1,0,0,0.0
+2021-01-01,mobile,Direct,new,185,27,5,3,2,72.0
+2021-01-01,mobile,Direct,returning,36,9,4,2,2,133.0
+2021-01-01,desktop,Obfuscated,returning,61,11,1,1,1,72.0
+2021-01-01,mobile,Referral,new,108,14,2,1,1,19.0
+2021-01-01,desktop,Referral,new,143,17,1,0,0,0.0
+2021-01-01,desktop,Direct,new,284,42,11,1,1,305.0
+2021-01-02,desktop,Obfuscated,new,247,41,9,3,0,0.0
+2021-01-02,mobile,Paid Search,new,42,6,1,0,0,0.0
+2021-01-02,desktop,Paid Search,new,90,8,0,0,0,0.0
+2021-01-02,tablet,Organic Search,returning,4,2,0,0,0,0.0
+2021-01-02,mobile,Paid Search,returning,1,0,0,0,0,0.0
+2021-01-02,desktop,Direct,returning,56,11,2,1,0,0.0
+2021-01-02,mobile,Obfuscated,returning,37,4,0,0,0,0.0
+2021-01-02,tablet,Referral,new,7,1,0,0,0,0.0
+2021-01-02,tablet,Organic Search,new,20,5,2,2,1,42.0
+2021-01-02,desktop,Referral,new,201,20,4,1,0,0.0
+2021-01-02,mobile,Organic Search,returning,36,8,4,2,1,13.0
+2021-01-02,mobile,Obfuscated,new,159,27,5,2,1,48.0
+2021-01-02,tablet,Referral,returning,2,1,0,0,0,0.0
+2021-01-02,tablet,Obfuscated,new,10,3,0,0,0,0.0
+2021-01-02,desktop,Direct,new,340,50,6,2,1,21.0
+2021-01-02,desktop,Obfuscated,returning,78,23,7,6,2,377.0
+2021-01-02,mobile,Organic Search,new,324,47,5,2,1,0.0
+2021-01-02,desktop,Referral,returning,55,9,2,0,0,0.0
+2021-01-02,desktop,Paid Search,returning,4,1,0,0,0,0.0
+2021-01-02,mobile,Referral,returning,42,3,1,2,2,19.0
+2021-01-02,desktop,Organic Search,new,524,73,6,4,1,11.0
+2021-01-02,mobile,Referral,new,130,16,2,1,1,183.0
+2021-01-02,tablet,Paid Search,new,10,0,0,0,0,0.0
+2021-01-02,tablet,Direct,new,11,1,0,0,0,0.0
+2021-01-02,mobile,Direct,new,205,28,7,2,1,87.0
+2021-01-02,desktop,Organic Search,returning,65,12,2,2,2,225.0
+2021-01-02,mobile,Direct,returning,28,5,0,0,0,0.0
+2021-01-03,mobile,Referral,new,136,17,2,0,0,0.0
+2021-01-03,mobile,Obfuscated,new,175,26,3,2,2,50.0
+2021-01-03,mobile,Organic Search,new,335,50,6,1,0,0.0
+2021-01-03,tablet,Organic Search,returning,1,0,0,0,0,0.0
+2021-01-03,desktop,Direct,new,320,37,5,1,0,0.0
+2021-01-03,mobile,Direct,new,200,33,2,1,0,0.0
+2021-01-03,desktop,Referral,returning,76,14,3,2,1,101.0
+2021-01-03,desktop,Organic Search,new,510,73,8,3,0,0.0
+2021-01-03,desktop,Referral,new,186,24,1,1,1,217.0
+2021-01-03,tablet,Direct,new,12,2,1,0,0,0.0
+2021-01-03,mobile,Referral,returning,55,12,3,3,2,114.0
+2021-01-03,mobile,Paid Search,new,45,6,0,0,0,0.0
+2021-01-03,tablet,Obfuscated,new,7,2,1,0,0,0.0
+2021-01-03,desktop,Direct,returning,65,13,3,2,1,41.0
+2021-01-03,tablet,Paid Search,new,1,0,0,0,0,0.0
+2021-01-03,mobile,Direct,returning,42,9,0,1,1,14.0
+2021-01-03,tablet,Organic Search,new,20,3,0,0,0,0.0
+2021-01-03,desktop,Obfuscated,new,279,48,9,5,2,26.0
+2021-01-03,tablet,Referral,new,3,0,0,0,0,0.0
+2021-01-03,desktop,Obfuscated,returning,78,10,6,3,2,47.0
+2021-01-03,tablet,Referral,returning,3,0,0,0,0,0.0
+2021-01-03,mobile,Paid Search,returning,3,2,1,0,0,0.0
+2021-01-03,desktop,Organic Search,returning,72,13,0,1,0,0.0
+2021-01-03,mobile,Organic Search,returning,54,7,3,2,1,0.0
+2021-01-03,desktop,Paid Search,returning,8,1,0,1,0,0.0
+2021-01-03,desktop,Paid Search,new,52,8,0,1,1,15.0
+2021-01-03,mobile,Obfuscated,returning,47,10,2,2,1,28.0
+2021-01-04,desktop,Organic Search,returning,90,17,4,3,1,32.0
+2021-01-04,mobile,Direct,returning,63,11,3,1,1,92.0
+2021-01-04,mobile,Obfuscated,returning,73,15,3,3,1,49.0
+2021-01-04,desktop,Obfuscated,returning,113,18,6,2,2,154.0
+2021-01-04,desktop,Referral,new,231,23,6,1,0,0.0
+2021-01-04,desktop,Direct,new,395,77,8,2,1,14.0
+2021-01-04,tablet,Obfuscated,returning,4,0,0,0,0,0.0
+2021-01-04,tablet,Obfuscated,new,14,4,0,0,0,0.0
+2021-01-04,mobile,Obfuscated,new,201,28,6,2,1,26.0
+2021-01-04,mobile,Referral,new,141,22,5,0,0,0.0
+2021-01-04,tablet,Referral,returning,3,1,0,0,0,0.0
+2021-01-04,desktop,Direct,returning,91,11,1,2,1,70.0
+2021-01-04,mobile,Paid Search,returning,5,1,0,0,0,0.0
+2021-01-04,mobile,Paid Search,new,58,10,1,1,1,13.0
+2021-01-04,tablet,Direct,returning,6,0,0,0,0,0.0
+2021-01-04,desktop,Organic Search,new,594,83,20,4,2,62.0
+2021-01-04,mobile,Direct,new,224,27,4,1,0,0.0
+2021-01-04,mobile,Referral,returning,82,20,4,0,0,0.0
+2021-01-04,tablet,Organic Search,new,23,5,1,0,0,0.0
+2021-01-04,desktop,Referral,returning,95,14,4,2,1,45.0
+2021-01-04,tablet,Paid Search,new,1,1,0,0,0,0.0
+2021-01-04,tablet,Referral,new,9,4,2,0,0,0.0
+2021-01-04,tablet,Organic Search,returning,3,1,0,0,0,0.0
+2021-01-04,tablet,Direct,new,17,3,1,1,1,42.0
+2021-01-04,desktop,Obfuscated,new,270,33,4,1,0,0.0
+2021-01-04,desktop,Paid Search,new,95,18,1,0,0,0.0
+2021-01-04,desktop,Paid Search,returning,5,1,0,0,0,0.0
+2021-01-04,mobile,Organic Search,returning,77,15,5,2,1,123.0
+2021-01-04,mobile,Organic Search,new,384,62,12,2,1,11.0
+2021-01-05,desktop,Organic Search,returning,129,32,9,8,6,264.0
+2021-01-05,desktop,Obfuscated,returning,138,25,7,2,2,13.0
+2021-01-05,mobile,Paid Search,new,68,10,4,1,1,27.0
+2021-01-05,mobile,Organic Search,returning,90,14,5,1,1,18.0
+2021-01-05,tablet,Referral,returning,7,0,0,0,0,0.0
+2021-01-05,desktop,Paid Search,new,104,17,1,0,0,0.0
+2021-01-05,tablet,Obfuscated,returning,4,1,0,0,0,0.0
+2021-01-05,desktop,Organic Search,new,782,119,21,6,3,140.0
+2021-01-05,tablet,Paid Search,new,5,0,0,0,0,0.0
+2021-01-05,tablet,Direct,returning,3,1,0,0,0,0.0
+2021-01-05,tablet,Direct,new,18,1,0,0,0,0.0
+2021-01-05,desktop,Direct,returning,124,32,6,3,2,32.0
+2021-01-05,mobile,Referral,returning,116,28,7,3,1,133.0
+2021-01-05,tablet,Organic Search,returning,3,1,0,0,0,0.0
+2021-01-05,mobile,Organic Search,new,595,78,15,5,3,234.0
+2021-01-05,mobile,Referral,new,199,26,4,1,0,0.0
+2021-01-05,mobile,Obfuscated,new,258,27,4,1,0,0.0
+2021-01-05,desktop,Paid Search,returning,12,4,3,0,0,0.0
+2021-01-05,desktop,Referral,returning,147,36,16,7,2,30.0
+2021-01-05,desktop,Referral,new,278,33,10,6,1,61.0
+2021-01-05,desktop,Direct,new,453,65,9,2,1,48.0
+2021-01-05,tablet,Organic Search,new,32,4,0,0,0,0.0
+2021-01-05,mobile,Direct,new,347,48,7,0,0,0.0
+2021-01-05,mobile,Direct,returning,90,15,6,2,1,24.0
+2021-01-05,mobile,Paid Search,returning,8,3,1,1,0,0.0
+2021-01-05,tablet,Obfuscated,new,18,2,1,0,0,0.0
+2021-01-05,tablet,Referral,new,13,7,0,0,0,0.0
+2021-01-05,mobile,Obfuscated,returning,78,20,4,3,3,122.0
+2021-01-05,desktop,Obfuscated,new,366,52,12,2,1,21.0
+2021-01-06,mobile,Direct,new,445,44,6,1,1,38.0
+2021-01-06,desktop,Organic Search,new,1088,131,26,9,1,59.0
+2021-01-06,desktop,Referral,new,420,47,14,3,2,103.0
+2021-01-06,desktop,Referral,returning,187,37,10,3,1,240.0
+2021-01-06,tablet,Direct,new,37,5,0,0,0,0.0
+2021-01-06,desktop,Paid Search,new,149,19,5,0,0,0.0
+2021-01-06,desktop,Direct,returning,157,26,7,1,1,13.0
+2021-01-06,tablet,Obfuscated,returning,6,2,1,1,1,63.0
+2021-01-06,mobile,Obfuscated,new,337,44,9,2,1,35.0
+2021-01-06,mobile,Organic Search,new,734,83,15,4,2,170.0
+2021-01-06,desktop,Obfuscated,returning,209,35,8,7,2,51.0
+2021-01-06,mobile,Referral,returning,145,25,6,3,2,57.0
+2021-01-06,desktop,Obfuscated,new,491,61,15,4,1,153.0
+2021-01-06,desktop,Direct,new,664,91,18,9,4,321.0
+2021-01-06,desktop,Organic Search,returning,163,34,14,5,2,332.0
+2021-01-06,mobile,Obfuscated,returning,122,28,9,2,1,82.0
+2021-01-06,tablet,Referral,new,9,0,0,0,0,0.0
+2021-01-06,tablet,Paid Search,returning,1,1,1,1,0,0.0
+2021-01-06,mobile,Organic Search,returning,106,19,4,2,0,0.0
+2021-01-06,mobile,Direct,returning,110,21,6,3,2,139.0
+2021-01-06,tablet,Referral,returning,4,1,0,1,0,0.0
+2021-01-06,tablet,Organic Search,new,35,3,1,0,0,0.0
+2021-01-06,mobile,Referral,new,235,28,3,3,2,76.0
+2021-01-06,mobile,Paid Search,new,92,13,2,0,0,0.0
+2021-01-06,tablet,Obfuscated,new,25,2,1,0,0,0.0
+2021-01-06,desktop,Paid Search,returning,8,2,2,1,1,44.0
+2021-01-06,mobile,Paid Search,returning,9,0,0,0,0,0.0
+2021-01-06,tablet,Direct,returning,3,0,0,0,0,0.0
+2021-01-06,tablet,Paid Search,new,2,0,0,0,0,0.0
+2021-01-06,tablet,Organic Search,returning,2,0,0,0,0,0.0
+2021-01-07,desktop,Organic Search,returning,175,48,17,9,4,488.0
+2021-01-07,tablet,Referral,new,12,3,0,0,0,0.0
+2021-01-07,tablet,Paid Search,new,6,4,0,1,0,0.0
+2021-01-07,mobile,Obfuscated,returning,113,22,6,5,1,50.0
+2021-01-07,desktop,Paid Search,returning,4,0,0,0,0,0.0
+2021-01-07,tablet,Organic Search,new,28,5,1,1,0,0.0
+2021-01-07,mobile,Referral,returning,117,19,9,3,0,0.0
+2021-01-07,mobile,Paid Search,returning,8,3,2,0,0,0.0
+2021-01-07,tablet,Organic Search,returning,8,0,0,0,0,0.0
+2021-01-07,desktop,Paid Search,new,114,13,1,0,0,0.0
+2021-01-07,tablet,Referral,returning,11,2,0,0,0,0.0
+2021-01-07,desktop,Obfuscated,new,367,42,16,3,1,31.0
+2021-01-07,mobile,Obfuscated,new,258,36,8,2,0,0.0
+2021-01-07,tablet,Direct,new,24,6,1,0,0,0.0
+2021-01-07,desktop,Direct,new,474,76,14,3,2,36.0
+2021-01-07,mobile,Paid Search,new,75,10,3,0,0,0.0
+2021-01-07,mobile,Referral,new,205,28,3,1,0,0.0
+2021-01-07,mobile,Organic Search,returning,110,26,6,5,3,194.0
+2021-01-07,desktop,Direct,returning,145,36,6,3,3,175.0
+2021-01-07,tablet,Obfuscated,returning,9,3,0,0,0,0.0
+2021-01-07,desktop,Organic Search,new,828,120,20,3,3,86.0
+2021-01-07,mobile,Direct,returning,87,18,7,1,0,0.0
+2021-01-07,mobile,Direct,new,331,48,14,6,2,170.0
+2021-01-07,desktop,Referral,returning,154,42,14,5,1,8.0
+2021-01-07,mobile,Organic Search,new,540,78,10,5,2,95.0
+2021-01-07,tablet,Obfuscated,new,16,4,1,0,0,0.0
+2021-01-07,desktop,Obfuscated,returning,179,44,10,6,4,147.0
+2021-01-07,desktop,Referral,new,252,30,5,0,0,0.0
+2021-01-07,tablet,Direct,returning,10,2,1,0,0,0.0
+2021-01-08,mobile,Referral,returning,90,32,7,3,2,79.0
+2021-01-08,desktop,Paid Search,returning,5,2,0,0,0,0.0
+2021-01-08,mobile,Organic Search,new,514,74,9,4,1,30.0
+2021-01-08,tablet,Referral,returning,15,0,0,0,0,0.0
+2021-01-08,desktop,Organic Search,returning,146,33,10,3,2,101.0
+2021-01-08,tablet,Organic Search,new,31,3,0,0,0,0.0
+2021-01-08,tablet,Obfuscated,new,10,3,0,0,0,0.0
+2021-01-08,tablet,Organic Search,returning,6,2,1,1,1,0.0
+2021-01-08,mobile,Referral,new,194,19,6,1,1,13.0
+2021-01-08,desktop,Direct,returning,131,26,5,6,5,205.0
+2021-01-08,mobile,Direct,returning,89,17,8,1,1,55.0
+2021-01-08,desktop,Paid Search,new,106,19,5,3,3,50.0
+2021-01-08,tablet,Direct,new,20,2,0,0,0,0.0
+2021-01-08,mobile,Paid Search,returning,8,2,0,0,0,0.0
+2021-01-08,tablet,Direct,returning,8,1,1,1,0,0.0
+2021-01-08,tablet,Obfuscated,returning,10,3,1,1,0,0.0
+2021-01-08,mobile,Obfuscated,new,207,25,3,2,1,60.0
+2021-01-08,mobile,Obfuscated,returning,110,23,8,4,2,113.0
+2021-01-08,desktop,Organic Search,new,688,101,19,4,1,32.0
+2021-01-08,desktop,Referral,returning,152,31,13,5,1,51.0
+2021-01-08,desktop,Direct,new,437,56,15,6,4,132.0
+2021-01-08,desktop,Obfuscated,new,344,48,6,4,3,153.0
+2021-01-08,desktop,Referral,new,270,39,6,5,1,221.0
+2021-01-08,mobile,Paid Search,new,58,12,3,0,0,0.0
+2021-01-08,mobile,Direct,new,330,39,9,5,3,321.0
+2021-01-08,mobile,Organic Search,returning,99,16,5,0,0,0.0
+2021-01-08,tablet,Paid Search,new,6,0,0,0,0,0.0
+2021-01-08,tablet,Referral,new,8,3,0,0,0,0.0
+2021-01-08,desktop,Obfuscated,returning,170,40,16,3,1,55.0
+2021-01-09,mobile,Obfuscated,returning,74,12,5,2,2,8.0
+2021-01-09,mobile,Obfuscated,new,191,26,6,1,0,0.0
+2021-01-09,desktop,Direct,new,342,50,10,5,1,322.0
+2021-01-09,tablet,Direct,returning,1,0,0,0,0,0.0
+2021-01-09,desktop,Obfuscated,new,246,39,8,3,1,57.0
+2021-01-09,tablet,Paid Search,new,3,0,0,0,0,0.0
+2021-01-09,tablet,Referral,new,9,2,0,0,0,0.0
+2021-01-09,desktop,Organic Search,new,584,93,8,3,2,224.0
+2021-01-09,desktop,Referral,new,224,37,7,3,0,0.0
+2021-01-09,desktop,Obfuscated,returning,108,24,9,2,1,85.0
+2021-01-09,mobile,Paid Search,returning,3,3,0,0,0,0.0
+2021-01-09,tablet,Obfuscated,returning,4,0,0,0,0,0.0
+2021-01-09,mobile,Referral,new,141,26,3,5,3,213.0
+2021-01-09,tablet,Referral,returning,1,0,0,0,0,0.0
+2021-01-09,mobile,Direct,new,248,35,8,2,1,24.0
+2021-01-09,desktop,Paid Search,returning,4,2,0,0,0,0.0
+2021-01-09,tablet,Organic Search,new,17,4,1,0,0,0.0
+2021-01-09,desktop,Referral,returning,94,16,2,3,2,111.0
+2021-01-09,mobile,Organic Search,returning,66,18,8,3,1,101.0
+2021-01-09,desktop,Paid Search,new,73,13,3,1,1,40.0
+2021-01-09,tablet,Obfuscated,new,13,1,0,0,0,0.0
+2021-01-09,mobile,Direct,returning,67,14,3,0,0,0.0
+2021-01-09,desktop,Organic Search,returning,95,24,6,2,1,79.0
+2021-01-09,tablet,Direct,new,15,3,1,0,0,0.0
+2021-01-09,mobile,Paid Search,new,52,4,1,1,0,0.0
+2021-01-09,mobile,Referral,returning,84,16,7,2,2,99.0
+2021-01-09,desktop,Direct,returning,88,18,6,1,0,0.0
+2021-01-09,mobile,Organic Search,new,409,39,7,0,0,0.0
+2021-01-09,tablet,Organic Search,returning,2,1,0,0,0,0.0
+2021-01-10,desktop,Paid Search,returning,5,0,0,0,0,0.0
+2021-01-10,mobile,Organic Search,new,363,44,9,3,2,116.0
+2021-01-10,mobile,Obfuscated,new,211,30,4,3,2,40.0
+2021-01-10,tablet,Obfuscated,returning,2,1,0,0,0,0.0
+2021-01-10,mobile,Direct,new,258,41,7,3,2,135.0
+2021-01-10,tablet,Obfuscated,new,11,0,0,0,0,0.0
+2021-01-10,desktop,Referral,new,170,28,7,3,0,0.0
+2021-01-10,desktop,Organic Search,new,536,67,7,3,1,214.0
+2021-01-10,desktop,Referral,returning,86,13,5,4,3,189.0
+2021-01-10,desktop,Direct,new,329,44,3,2,1,37.0
+2021-01-10,desktop,Obfuscated,new,237,40,8,3,1,39.0
+2021-01-10,mobile,Referral,new,122,22,3,0,0,0.0
+2021-01-10,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2021-01-10,desktop,Paid Search,new,86,12,1,0,0,0.0
+2021-01-10,mobile,Direct,returning,36,5,1,0,0,0.0
+2021-01-10,mobile,Obfuscated,returning,72,10,1,1,0,0.0
+2021-01-10,tablet,Referral,returning,5,1,1,0,0,0.0
+2021-01-10,mobile,Paid Search,returning,3,0,0,0,0,0.0
+2021-01-10,mobile,Organic Search,returning,69,17,4,1,0,0.0
+2021-01-10,tablet,Organic Search,new,21,7,3,1,0,0.0
+2021-01-10,tablet,Organic Search,returning,4,1,0,0,0,0.0
+2021-01-10,tablet,Direct,returning,2,1,0,0,0,0.0
+2021-01-10,tablet,Direct,new,9,2,0,0,0,0.0
+2021-01-10,desktop,Direct,returning,70,10,5,2,2,194.0
+2021-01-10,desktop,Organic Search,returning,82,13,3,1,0,0.0
+2021-01-10,tablet,Paid Search,new,6,2,1,0,0,0.0
+2021-01-10,tablet,Referral,new,3,0,0,0,0,0.0
+2021-01-10,mobile,Referral,returning,65,11,4,1,0,0.0
+2021-01-10,desktop,Obfuscated,returning,86,18,7,2,1,48.0
+2021-01-10,mobile,Paid Search,new,52,9,0,0,0,0.0
+2021-01-11,tablet,Obfuscated,new,8,3,2,2,1,13.0
+2021-01-11,desktop,Paid Search,new,77,15,2,2,1,99.0
+2021-01-11,desktop,Organic Search,new,659,82,17,6,3,50.0
+2021-01-11,tablet,Obfuscated,returning,11,2,0,0,0,0.0
+2021-01-11,mobile,Organic Search,new,465,68,13,4,0,0.0
+2021-01-11,tablet,Paid Search,new,5,0,0,0,0,0.0
+2021-01-11,tablet,Direct,new,16,1,0,0,0,0.0
+2021-01-11,mobile,Direct,returning,77,21,8,1,1,11.0
+2021-01-11,tablet,Referral,new,11,0,0,0,0,0.0
+2021-01-11,mobile,Paid Search,new,65,12,2,1,0,0.0
+2021-01-11,mobile,Paid Search,returning,7,0,0,0,0,0.0
+2021-01-11,tablet,Organic Search,new,29,5,0,0,0,0.0
+2021-01-11,desktop,Direct,new,400,59,10,4,0,0.0
+2021-01-11,desktop,Direct,returning,114,26,9,5,5,223.0
+2021-01-11,tablet,Referral,returning,5,2,0,0,0,0.0
+2021-01-11,tablet,Organic Search,returning,5,1,0,0,0,0.0
+2021-01-11,mobile,Obfuscated,returning,104,19,9,5,2,103.0
+2021-01-11,desktop,Obfuscated,returning,149,28,6,5,1,46.0
+2021-01-11,desktop,Referral,new,229,44,9,2,1,98.0
+2021-01-11,desktop,Paid Search,returning,9,4,2,1,1,60.0
+2021-01-11,mobile,Referral,returning,96,20,10,3,1,19.0
+2021-01-11,mobile,Obfuscated,new,227,45,10,0,0,0.0
+2021-01-11,mobile,Organic Search,returning,102,28,10,1,1,158.0
+2021-01-11,desktop,Organic Search,returning,134,30,12,3,2,175.0
+2021-01-11,mobile,Direct,new,291,42,5,2,2,236.0
+2021-01-11,desktop,Obfuscated,new,340,60,10,4,1,79.0
+2021-01-11,desktop,Referral,returning,128,32,12,4,3,88.0
+2021-01-11,mobile,Referral,new,186,33,3,1,0,0.0
+2021-01-11,tablet,Direct,returning,4,1,0,0,0,0.0
+2021-01-12,tablet,Organic Search,new,28,5,1,1,1,101.0
+2021-01-12,tablet,Direct,new,19,5,1,0,0,0.0
+2021-01-12,mobile,Paid Search,new,77,10,0,1,1,42.0
+2021-01-12,mobile,Direct,returning,106,21,6,3,3,85.0
+2021-01-12,desktop,Paid Search,new,107,16,1,1,0,0.0
+2021-01-12,tablet,Paid Search,new,4,0,0,0,0,0.0
+2021-01-12,tablet,Obfuscated,new,12,1,0,0,0,0.0
+2021-01-12,tablet,Direct,returning,8,1,1,0,0,0.0
+2021-01-12,mobile,Paid Search,returning,8,2,1,0,0,0.0
+2021-01-12,desktop,Obfuscated,new,371,55,9,3,2,73.0
+2021-01-12,desktop,Paid Search,returning,6,1,0,0,0,0.0
+2021-01-12,desktop,Organic Search,new,767,129,21,6,1,11.0
+2021-01-12,mobile,Organic Search,returning,106,26,10,6,3,212.0
+2021-01-12,desktop,Referral,new,273,52,16,3,3,68.0
+2021-01-12,mobile,Referral,returning,132,27,6,3,1,65.0
+2021-01-12,tablet,Referral,returning,7,3,2,2,1,71.0
+2021-01-12,mobile,Direct,new,333,45,6,4,3,179.0
+2021-01-12,mobile,Obfuscated,new,259,43,7,3,1,37.0
+2021-01-12,desktop,Referral,returning,172,39,7,4,2,58.0
+2021-01-12,tablet,Obfuscated,returning,8,3,0,0,0,0.0
+2021-01-12,desktop,Direct,new,477,74,12,3,2,55.0
+2021-01-12,tablet,Referral,new,13,1,0,0,0,0.0
+2021-01-12,mobile,Organic Search,new,563,90,11,6,2,154.0
+2021-01-12,mobile,Obfuscated,returning,134,27,7,4,1,14.0
+2021-01-12,mobile,Referral,new,216,39,4,1,1,130.0
+2021-01-12,desktop,Organic Search,returning,157,46,19,9,4,121.0
+2021-01-12,desktop,Obfuscated,returning,207,42,13,10,7,833.0
+2021-01-12,tablet,Organic Search,returning,4,0,0,0,0,0.0
+2021-01-12,desktop,Direct,returning,147,43,9,6,4,238.0
+2021-01-13,mobile,Referral,returning,94,21,4,3,2,67.0
+2021-01-13,tablet,Direct,returning,7,0,0,0,0,0.0
+2021-01-13,mobile,Obfuscated,returning,125,27,12,7,3,169.0
+2021-01-13,desktop,Referral,returning,131,32,13,9,4,226.0
+2021-01-13,tablet,Obfuscated,returning,9,1,0,0,0,0.0
+2021-01-13,mobile,Paid Search,new,73,12,0,0,0,0.0
+2021-01-13,mobile,Referral,new,212,40,5,2,1,173.0
+2021-01-13,desktop,Direct,returning,150,33,6,4,2,110.0
+2021-01-13,desktop,Direct,new,478,60,15,1,0,0.0
+2021-01-13,desktop,Paid Search,new,121,22,5,2,2,42.0
+2021-01-13,tablet,Organic Search,returning,4,0,0,0,0,0.0
+2021-01-13,desktop,Referral,new,315,45,5,2,1,24.0
+2021-01-13,desktop,Organic Search,new,728,120,19,9,2,125.0
+2021-01-13,desktop,Obfuscated,new,363,64,13,4,1,133.0
+2021-01-13,mobile,Direct,new,344,53,9,4,2,31.0
+2021-01-13,tablet,Organic Search,new,21,2,0,0,0,0.0
+2021-01-13,desktop,Organic Search,returning,156,33,19,8,2,133.0
+2021-01-13,tablet,Direct,new,18,3,1,0,0,0.0
+2021-01-13,mobile,Organic Search,new,549,81,17,12,2,152.0
+2021-01-13,mobile,Paid Search,returning,4,0,0,0,0,0.0
+2021-01-13,tablet,Referral,returning,2,0,0,0,0,0.0
+2021-01-13,tablet,Referral,new,12,2,0,0,0,0.0
+2021-01-13,mobile,Obfuscated,new,271,37,5,3,2,110.0
+2021-01-13,tablet,Paid Search,new,4,0,0,0,0,0.0
+2021-01-13,desktop,Obfuscated,returning,164,43,12,8,6,286.0
+2021-01-13,mobile,Organic Search,returning,87,18,10,5,2,42.0
+2021-01-13,desktop,Paid Search,returning,14,3,1,0,0,0.0
+2021-01-13,mobile,Direct,returning,103,19,8,2,1,35.0
+2021-01-13,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2021-01-13,tablet,Obfuscated,new,10,1,0,0,0,0.0
+2021-01-14,tablet,Obfuscated,new,10,2,0,0,0,0.0
+2021-01-14,desktop,Obfuscated,new,335,54,10,2,2,87.0
+2021-01-14,mobile,Paid Search,returning,4,1,1,0,0,0.0
+2021-01-14,tablet,Organic Search,new,30,5,2,0,0,0.0
+2021-01-14,desktop,Paid Search,returning,4,3,3,0,0,0.0
+2021-01-14,desktop,Referral,returning,167,42,17,6,6,348.0
+2021-01-14,mobile,Organic Search,returning,102,29,7,2,2,110.0
+2021-01-14,desktop,Paid Search,new,104,19,4,0,0,0.0
+2021-01-14,mobile,Obfuscated,new,221,34,4,2,1,55.0
+2021-01-14,mobile,Direct,returning,88,16,8,5,2,865.0
+2021-01-14,tablet,Organic Search,returning,6,3,1,0,0,0.0
+2021-01-14,mobile,Paid Search,new,73,9,0,0,0,0.0
+2021-01-14,tablet,Referral,returning,7,1,0,0,0,0.0
+2021-01-14,tablet,Referral,new,11,3,0,0,0,0.0
+2021-01-14,tablet,Direct,new,19,7,0,0,0,0.0
+2021-01-14,desktop,Referral,new,243,57,9,4,2,70.0
+2021-01-14,mobile,Obfuscated,returning,123,25,5,3,2,298.0
+2021-01-14,tablet,Paid Search,new,3,0,0,0,0,0.0
+2021-01-14,tablet,Direct,returning,4,1,0,0,0,0.0
+2021-01-14,mobile,Organic Search,new,474,74,20,9,6,213.0
+2021-01-14,desktop,Organic Search,new,734,133,22,9,2,134.0
+2021-01-14,mobile,Direct,new,331,60,11,5,1,140.0
+2021-01-14,tablet,Obfuscated,returning,12,2,2,0,0,0.0
+2021-01-14,desktop,Direct,new,482,89,26,7,1,41.0
+2021-01-14,mobile,Referral,new,213,39,7,2,2,56.0
+2021-01-14,mobile,Referral,returning,111,29,13,9,5,267.0
+2021-01-14,desktop,Direct,returning,123,28,7,5,5,195.0
+2021-01-14,desktop,Organic Search,returning,163,31,10,5,3,91.0
+2021-01-14,desktop,Obfuscated,returning,166,50,14,8,5,304.0
+2021-01-15,desktop,Organic Search,returning,128,25,5,5,2,3.0
+2021-01-15,mobile,Direct,new,283,42,11,4,2,70.0
+2021-01-15,mobile,Organic Search,new,457,84,20,8,5,525.0
+2021-01-15,tablet,Direct,returning,3,1,0,0,0,0.0
+2021-01-15,mobile,Obfuscated,new,244,41,5,2,1,26.0
+2021-01-15,mobile,Referral,new,181,23,7,2,0,0.0
+2021-01-15,desktop,Organic Search,new,649,107,22,8,4,205.0
+2021-01-15,desktop,Referral,new,239,42,6,0,0,0.0
+2021-01-15,desktop,Direct,new,449,69,9,3,2,12.0
+2021-01-15,mobile,Obfuscated,returning,87,19,1,0,0,0.0
+2021-01-15,tablet,Obfuscated,new,9,1,0,0,0,0.0
+2021-01-15,tablet,Obfuscated,returning,6,3,1,1,1,55.0
+2021-01-15,desktop,Direct,returning,128,33,11,5,3,91.0
+2021-01-15,tablet,Organic Search,returning,5,3,0,0,0,0.0
+2021-01-15,mobile,Direct,returning,69,20,4,4,3,83.0
+2021-01-15,mobile,Paid Search,returning,5,2,0,0,0,0.0
+2021-01-15,mobile,Referral,returning,88,29,11,4,1,78.0
+2021-01-15,tablet,Direct,new,17,4,0,1,0,0.0
+2021-01-15,desktop,Referral,returning,138,30,10,4,3,402.0
+2021-01-15,tablet,Organic Search,new,27,5,0,0,0,0.0
+2021-01-15,tablet,Paid Search,new,3,1,0,0,0,0.0
+2021-01-15,mobile,Organic Search,returning,99,29,10,6,4,162.0
+2021-01-15,tablet,Referral,new,10,1,0,0,0,0.0
+2021-01-15,mobile,Paid Search,new,60,8,3,1,1,80.0
+2021-01-15,desktop,Paid Search,returning,13,6,2,1,0,0.0
+2021-01-15,desktop,Paid Search,new,79,14,3,0,0,0.0
+2021-01-15,desktop,Obfuscated,returning,159,30,13,4,3,115.0
+2021-01-15,tablet,Referral,returning,4,1,1,1,1,15.0
+2021-01-15,desktop,Obfuscated,new,296,43,11,6,2,149.0
+2021-01-16,mobile,Referral,new,163,30,5,2,0,0.0
+2021-01-16,tablet,Direct,new,14,3,0,0,0,0.0
+2021-01-16,tablet,Referral,new,7,1,0,0,0,0.0
+2021-01-16,tablet,Obfuscated,returning,2,0,0,0,0,0.0
+2021-01-16,tablet,Obfuscated,new,18,2,1,0,0,0.0
+2021-01-16,tablet,Organic Search,returning,5,0,0,0,0,0.0
+2021-01-16,tablet,Paid Search,new,4,0,0,0,0,0.0
+2021-01-16,desktop,Paid Search,returning,5,1,0,0,0,0.0
+2021-01-16,mobile,Organic Search,new,401,60,11,6,4,99.0
+2021-01-16,desktop,Paid Search,new,62,11,3,2,1,0.0
+2021-01-16,mobile,Direct,new,256,44,8,3,2,81.0
+2021-01-16,mobile,Paid Search,new,45,7,2,0,0,0.0
+2021-01-16,desktop,Direct,new,348,59,15,5,1,14.0
+2021-01-16,tablet,Organic Search,new,24,3,0,0,0,0.0
+2021-01-16,mobile,Referral,returning,61,12,2,2,2,219.0
+2021-01-16,mobile,Obfuscated,new,193,29,6,0,0,0.0
+2021-01-16,desktop,Obfuscated,new,248,38,9,1,1,10.0
+2021-01-16,desktop,Obfuscated,returning,98,21,6,4,1,16.0
+2021-01-16,desktop,Referral,new,220,32,3,0,0,0.0
+2021-01-16,desktop,Organic Search,returning,77,9,3,1,1,0.0
+2021-01-16,tablet,Direct,returning,4,2,0,0,0,0.0
+2021-01-16,mobile,Organic Search,returning,59,14,3,3,2,194.0
+2021-01-16,desktop,Organic Search,new,536,85,16,7,2,164.0
+2021-01-16,mobile,Paid Search,returning,1,1,1,0,0,0.0
+2021-01-16,mobile,Direct,returning,60,9,3,1,0,0.0
+2021-01-16,tablet,Referral,returning,8,1,0,0,0,0.0
+2021-01-16,desktop,Direct,returning,92,18,7,6,1,65.0
+2021-01-16,mobile,Obfuscated,returning,69,23,10,4,3,357.0
+2021-01-16,desktop,Referral,returning,97,17,6,4,3,242.0
+2021-01-17,desktop,Obfuscated,returning,104,15,5,4,1,55.0
+2021-01-17,desktop,Direct,returning,88,9,1,1,0,0.0
+2021-01-17,mobile,Referral,returning,49,11,2,1,1,69.0
+2021-01-17,tablet,Referral,new,7,1,0,0,0,0.0
+2021-01-17,mobile,Paid Search,returning,4,1,0,0,0,0.0
+2021-01-17,desktop,Paid Search,new,66,5,1,0,0,0.0
+2021-01-17,desktop,Organic Search,returning,80,19,4,3,1,66.0
+2021-01-17,tablet,Referral,returning,4,1,1,0,0,0.0
+2021-01-17,mobile,Organic Search,new,357,61,13,1,0,0.0
+2021-01-17,mobile,Obfuscated,new,161,21,8,3,1,32.0
+2021-01-17,mobile,Direct,returning,47,2,0,0,0,0.0
+2021-01-17,tablet,Organic Search,new,26,9,3,0,0,0.0
+2021-01-17,tablet,Direct,returning,3,0,0,0,0,0.0
+2021-01-17,desktop,Referral,new,215,29,9,5,2,48.0
+2021-01-17,mobile,Organic Search,returning,54,12,3,1,1,11.0
+2021-01-17,desktop,Obfuscated,new,245,36,5,3,2,35.0
+2021-01-17,mobile,Direct,new,214,34,6,0,0,0.0
+2021-01-17,desktop,Direct,new,328,60,9,6,0,0.0
+2021-01-17,desktop,Referral,returning,80,13,4,0,0,0.0
+2021-01-17,desktop,Organic Search,new,575,76,8,6,4,122.0
+2021-01-17,tablet,Direct,new,11,3,0,0,0,0.0
+2021-01-17,mobile,Referral,new,132,22,4,0,0,0.0
+2021-01-17,mobile,Paid Search,new,49,6,2,0,0,0.0
+2021-01-17,tablet,Obfuscated,new,5,1,0,0,0,0.0
+2021-01-17,desktop,Paid Search,returning,4,0,0,0,0,0.0
+2021-01-17,mobile,Obfuscated,returning,74,7,2,1,1,43.0
+2021-01-17,tablet,Paid Search,new,6,1,0,0,0,0.0
+2021-01-18,mobile,Paid Search,new,51,13,4,2,0,0.0
+2021-01-18,tablet,Organic Search,new,18,2,1,0,0,0.0
+2021-01-18,tablet,Direct,new,14,0,0,0,0,0.0
+2021-01-18,mobile,Obfuscated,returning,73,9,1,1,0,0.0
+2021-01-18,mobile,Obfuscated,new,219,37,10,3,2,240.0
+2021-01-18,tablet,Referral,new,8,2,0,0,0,0.0
+2021-01-18,mobile,Paid Search,returning,6,0,0,0,0,0.0
+2021-01-18,mobile,Referral,returning,86,20,5,4,1,122.0
+2021-01-18,desktop,Direct,new,371,49,10,3,0,0.0
+2021-01-18,tablet,Referral,returning,3,0,0,0,0,0.0
+2021-01-18,desktop,Organic Search,returning,132,18,8,6,1,0.0
+2021-01-18,tablet,Organic Search,returning,2,0,0,0,0,0.0
+2021-01-18,desktop,Obfuscated,returning,148,30,13,5,2,59.0
+2021-01-18,tablet,Direct,returning,9,3,0,0,0,0.0
+2021-01-18,desktop,Obfuscated,new,304,44,5,0,0,0.0
+2021-01-18,desktop,Paid Search,returning,3,0,0,0,0,0.0
+2021-01-18,mobile,Organic Search,returning,86,12,6,3,3,144.0
+2021-01-18,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2021-01-18,mobile,Referral,new,168,21,4,3,1,13.0
+2021-01-18,desktop,Referral,returning,138,22,4,2,2,51.0
+2021-01-18,mobile,Direct,new,269,31,5,3,2,127.0
+2021-01-18,desktop,Paid Search,new,93,8,0,1,0,0.0
+2021-01-18,tablet,Paid Search,new,3,0,0,0,0,0.0
+2021-01-18,mobile,Direct,returning,56,9,2,2,0,0.0
+2021-01-18,desktop,Referral,new,194,34,5,1,0,0.0
+2021-01-18,mobile,Organic Search,new,414,50,10,3,1,15.0
+2021-01-18,tablet,Obfuscated,returning,6,3,1,0,0,0.0
+2021-01-18,tablet,Obfuscated,new,9,0,0,0,0,0.0
+2021-01-18,desktop,Direct,returning,99,18,6,1,1,32.0
+2021-01-18,desktop,Organic Search,new,627,82,12,4,2,420.0
+2021-01-19,mobile,Direct,new,286,44,8,2,1,44.0
+2021-01-19,tablet,Organic Search,new,30,12,3,1,1,20.0
+2021-01-19,tablet,Direct,returning,5,0,0,0,0,0.0
+2021-01-19,tablet,Referral,returning,9,1,0,0,0,0.0
+2021-01-19,desktop,Direct,new,413,71,16,7,3,95.0
+2021-01-19,tablet,Obfuscated,new,14,1,0,0,0,0.0
+2021-01-19,mobile,Referral,returning,141,31,7,4,3,1321.0
+2021-01-19,mobile,Obfuscated,returning,118,38,12,6,3,97.0
+2021-01-19,tablet,Obfuscated,returning,9,4,1,1,1,88.0
+2021-01-19,tablet,Paid Search,new,2,0,0,0,0,0.0
+2021-01-19,tablet,Direct,new,18,3,0,0,0,0.0
+2021-01-19,desktop,Paid Search,returning,12,2,0,0,0,0.0
+2021-01-19,desktop,Referral,new,248,52,6,2,0,0.0
+2021-01-19,mobile,Direct,returning,96,22,11,6,4,360.0
+2021-01-19,mobile,Paid Search,returning,9,2,0,0,0,0.0
+2021-01-19,desktop,Obfuscated,returning,144,28,8,5,4,231.0
+2021-01-19,desktop,Referral,returning,167,36,13,4,3,264.0
+2021-01-19,desktop,Paid Search,new,100,16,2,0,0,0.0
+2021-01-19,tablet,Organic Search,returning,6,2,0,0,0,0.0
+2021-01-19,desktop,Organic Search,returning,146,32,10,8,3,132.0
+2021-01-19,mobile,Organic Search,returning,104,25,8,3,3,110.0
+2021-01-19,mobile,Organic Search,new,456,101,16,9,3,287.0
+2021-01-19,mobile,Paid Search,new,54,7,0,0,0,0.0
+2021-01-19,mobile,Obfuscated,new,232,47,11,2,1,80.0
+2021-01-19,tablet,Referral,new,8,6,3,2,2,157.0
+2021-01-19,desktop,Obfuscated,new,319,59,6,4,2,186.0
+2021-01-19,desktop,Organic Search,new,719,138,24,11,4,211.0
+2021-01-19,mobile,Referral,new,185,30,4,1,1,0.0
+2021-01-19,desktop,Direct,returning,137,28,10,7,5,73.0
+2021-01-20,desktop,Referral,new,293,77,11,4,1,230.0
+2021-01-20,mobile,Direct,returning,111,38,10,7,6,789.0
+2021-01-20,tablet,Organic Search,returning,8,1,1,1,1,93.0
+2021-01-20,tablet,Paid Search,new,5,0,0,0,0,0.0
+2021-01-20,desktop,Organic Search,returning,189,60,19,15,8,554.0
+2021-01-20,tablet,Direct,returning,5,2,0,1,0,0.0
+2021-01-20,desktop,Referral,returning,183,54,18,13,11,439.0
+2021-01-20,mobile,Referral,new,194,44,5,3,2,86.0
+2021-01-20,mobile,Obfuscated,returning,144,47,11,10,7,201.0
+2021-01-20,desktop,Direct,returning,156,33,12,7,5,195.0
+2021-01-20,mobile,Organic Search,new,545,122,18,5,2,164.0
+2021-01-20,mobile,Obfuscated,new,249,64,7,6,5,256.0
+2021-01-20,desktop,Obfuscated,new,399,90,19,10,7,576.0
+2021-01-20,mobile,Referral,returning,150,44,16,9,7,784.0
+2021-01-20,mobile,Paid Search,returning,8,0,0,0,0,0.0
+2021-01-20,desktop,Organic Search,new,760,190,33,14,10,680.0
+2021-01-20,tablet,Organic Search,new,32,5,1,1,0,0.0
+2021-01-20,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2021-01-20,desktop,Paid Search,returning,11,3,1,0,0,0.0
+2021-01-20,mobile,Organic Search,returning,113,36,10,6,5,467.0
+2021-01-20,mobile,Paid Search,new,71,15,2,2,1,96.0
+2021-01-20,mobile,Direct,new,328,70,14,7,3,312.0
+2021-01-20,tablet,Obfuscated,new,10,6,0,0,0,0.0
+2021-01-20,tablet,Obfuscated,returning,5,1,0,0,0,0.0
+2021-01-20,tablet,Referral,returning,5,3,0,0,0,0.0
+2021-01-20,desktop,Direct,new,498,110,15,9,4,191.0
+2021-01-20,tablet,Referral,new,8,1,0,0,0,0.0
+2021-01-20,tablet,Direct,new,19,4,0,0,0,0.0
+2021-01-20,desktop,Paid Search,new,103,22,1,1,1,110.0
+2021-01-20,desktop,Obfuscated,returning,202,51,19,12,9,586.0
+2021-01-21,mobile,Organic Search,returning,146,43,11,6,5,290.0
+2021-01-21,tablet,Obfuscated,returning,5,3,2,1,0,0.0
+2021-01-21,mobile,Referral,new,200,61,8,4,1,162.0
+2021-01-21,desktop,Organic Search,new,751,219,24,12,6,381.0
+2021-01-21,desktop,Organic Search,returning,148,38,9,5,5,604.0
+2021-01-21,desktop,Paid Search,returning,14,5,0,0,0,0.0
+2021-01-21,tablet,Paid Search,new,3,1,0,0,0,0.0
+2021-01-21,tablet,Organic Search,new,33,8,2,1,0,0.0
+2021-01-21,mobile,Paid Search,returning,15,6,2,0,0,0.0
+2021-01-21,mobile,Referral,returning,129,34,6,3,1,96.0
+2021-01-21,desktop,Direct,returning,148,50,17,7,4,400.0
+2021-01-21,desktop,Obfuscated,returning,197,58,12,7,4,284.0
+2021-01-21,mobile,Direct,new,314,89,11,4,2,474.0
+2021-01-21,tablet,Direct,new,20,2,0,0,0,0.0
+2021-01-21,desktop,Obfuscated,new,365,123,15,9,2,98.0
+2021-01-21,tablet,Referral,returning,7,1,0,1,1,44.0
+2021-01-21,desktop,Paid Search,new,121,35,1,0,0,0.0
+2021-01-21,mobile,Organic Search,new,516,156,10,5,0,0.0
+2021-01-21,desktop,Direct,new,470,142,25,7,2,145.0
+2021-01-21,mobile,Paid Search,new,72,21,3,1,1,16.0
+2021-01-21,mobile,Obfuscated,new,242,73,2,3,0,0.0
+2021-01-21,desktop,Referral,new,297,91,13,7,2,80.0
+2021-01-21,desktop,Referral,returning,182,62,24,15,9,912.0
+2021-01-21,mobile,Direct,returning,103,33,6,1,1,47.0
+2021-01-21,mobile,Obfuscated,returning,142,44,14,8,4,192.0
+2021-01-21,tablet,Obfuscated,new,17,1,0,0,0,0.0
+2021-01-21,tablet,Organic Search,returning,8,2,0,0,0,0.0
+2021-01-21,tablet,Referral,new,14,4,0,0,0,0.0
+2021-01-21,tablet,Direct,returning,8,4,1,0,0,0.0
+2021-01-22,mobile,Obfuscated,returning,106,36,6,6,3,169.0
+2021-01-22,tablet,Paid Search,new,3,1,1,0,0,0.0
+2021-01-22,desktop,Direct,new,425,119,14,5,2,184.0
+2021-01-22,mobile,Referral,new,189,43,8,4,3,235.0
+2021-01-22,tablet,Referral,new,6,1,0,0,0,0.0
+2021-01-22,mobile,Direct,returning,95,22,8,4,4,189.0
+2021-01-22,tablet,Obfuscated,new,18,4,0,0,0,0.0
+2021-01-22,mobile,Paid Search,returning,8,2,1,1,1,24.0
+2021-01-22,tablet,Organic Search,new,18,4,0,0,0,0.0
+2021-01-22,desktop,Obfuscated,returning,194,60,14,12,9,488.0
+2021-01-22,mobile,Organic Search,returning,108,33,14,13,8,573.0
+2021-01-22,mobile,Referral,returning,128,44,13,9,6,234.0
+2021-01-22,mobile,Obfuscated,new,204,45,10,7,4,263.0
+2021-01-22,tablet,Referral,returning,2,0,0,0,0,0.0
+2021-01-22,mobile,Organic Search,new,405,114,12,10,6,309.0
+2021-01-22,desktop,Referral,new,254,68,7,4,2,38.0
+2021-01-22,desktop,Direct,returning,131,37,13,12,5,297.0
+2021-01-22,desktop,Obfuscated,new,299,85,13,4,1,52.0
+2021-01-22,desktop,Organic Search,returning,162,61,23,19,12,837.0
+2021-01-22,desktop,Organic Search,new,661,181,20,15,5,241.0
+2021-01-22,mobile,Paid Search,new,64,17,4,2,0,0.0
+2021-01-22,mobile,Direct,new,285,78,7,5,2,112.0
+2021-01-22,tablet,Direct,new,14,4,0,0,0,0.0
+2021-01-22,tablet,Organic Search,returning,2,0,0,0,0,0.0
+2021-01-22,tablet,Direct,returning,7,3,2,1,1,130.0
+2021-01-22,tablet,Obfuscated,returning,3,2,0,0,0,0.0
+2021-01-22,desktop,Paid Search,returning,16,8,5,5,4,228.0
+2021-01-22,desktop,Referral,returning,175,44,14,13,8,850.0
+2021-01-22,desktop,Paid Search,new,107,31,5,4,3,168.0
+2021-01-23,desktop,Obfuscated,new,271,66,9,5,3,406.0
+2021-01-23,desktop,Direct,new,335,58,9,4,0,0.0
+2021-01-23,desktop,Direct,returning,79,22,6,5,1,81.0
+2021-01-23,tablet,Referral,returning,3,1,1,0,0,0.0
+2021-01-23,mobile,Obfuscated,returning,80,17,3,4,3,207.0
+2021-01-23,tablet,Obfuscated,new,12,5,2,0,0,0.0
+2021-01-23,mobile,Paid Search,returning,2,0,0,0,0,0.0
+2021-01-23,tablet,Direct,new,10,2,0,1,1,40.0
+2021-01-23,mobile,Direct,new,233,57,10,7,4,198.0
+2021-01-23,desktop,Organic Search,new,519,120,13,10,6,251.0
+2021-01-23,tablet,Organic Search,new,24,5,0,1,0,0.0
+2021-01-23,desktop,Referral,returning,114,27,8,7,5,119.0
+2021-01-23,tablet,Direct,returning,3,1,1,1,1,102.0
+2021-01-23,desktop,Organic Search,returning,99,27,9,4,3,386.0
+2021-01-23,tablet,Obfuscated,returning,5,1,0,0,0,0.0
+2021-01-23,tablet,Paid Search,new,4,4,0,0,0,0.0
+2021-01-23,tablet,Referral,new,6,1,0,0,0,0.0
+2021-01-23,mobile,Direct,returning,67,18,6,3,2,99.0
+2021-01-23,mobile,Organic Search,returning,59,16,6,2,2,184.0
+2021-01-23,mobile,Obfuscated,new,196,54,8,2,0,0.0
+2021-01-23,desktop,Paid Search,new,80,18,0,0,0,0.0
+2021-01-23,desktop,Paid Search,returning,3,1,0,0,0,0.0
+2021-01-23,mobile,Referral,new,153,38,3,2,1,30.0
+2021-01-23,desktop,Referral,new,188,47,8,3,1,0.0
+2021-01-23,mobile,Referral,returning,88,25,9,6,3,101.0
+2021-01-23,desktop,Obfuscated,returning,99,28,12,7,4,358.0
+2021-01-23,mobile,Organic Search,new,339,70,3,4,1,38.0
+2021-01-23,tablet,Organic Search,returning,3,2,1,0,0,0.0
+2021-01-23,mobile,Paid Search,new,58,8,1,0,0,0.0
+2021-01-24,mobile,Obfuscated,new,153,25,3,1,0,0.0
+2021-01-24,desktop,Obfuscated,returning,118,30,9,3,2,120.0
+2021-01-24,mobile,Paid Search,returning,2,0,0,0,0,0.0
+2021-01-24,desktop,Referral,new,219,56,10,9,4,374.0
+2021-01-24,mobile,Organic Search,returning,55,19,6,7,5,356.0
+2021-01-24,mobile,Referral,new,129,21,8,0,0,0.0
+2021-01-24,mobile,Direct,returning,44,7,1,1,1,85.0
+2021-01-24,mobile,Organic Search,new,329,64,9,4,1,48.0
+2021-01-24,tablet,Paid Search,new,1,0,0,0,0,0.0
+2021-01-24,desktop,Paid Search,new,81,11,0,0,0,0.0
+2021-01-24,tablet,Referral,returning,4,1,0,0,0,0.0
+2021-01-24,mobile,Paid Search,new,55,18,3,3,2,291.0
+2021-01-24,tablet,Referral,new,9,4,1,0,0,0.0
+2021-01-24,mobile,Obfuscated,returning,65,12,3,3,1,13.0
+2021-01-24,tablet,Obfuscated,new,12,5,1,0,0,0.0
+2021-01-24,tablet,Direct,new,14,2,0,0,0,0.0
+2021-01-24,desktop,Obfuscated,new,225,48,8,4,3,60.0
+2021-01-24,tablet,Direct,returning,4,1,0,0,0,0.0
+2021-01-24,desktop,Paid Search,returning,4,0,0,0,0,0.0
+2021-01-24,tablet,Organic Search,new,19,1,0,0,0,0.0
+2021-01-24,desktop,Referral,returning,97,28,3,4,3,565.0
+2021-01-24,mobile,Direct,new,210,45,11,8,4,172.0
+2021-01-24,desktop,Organic Search,new,514,114,12,7,3,124.0
+2021-01-24,tablet,Obfuscated,returning,2,2,0,0,0,0.0
+2021-01-24,tablet,Paid Search,returning,1,1,0,0,0,0.0
+2021-01-24,desktop,Organic Search,returning,98,18,5,5,3,446.0
+2021-01-24,mobile,Referral,returning,77,20,7,6,2,56.0
+2021-01-24,tablet,Organic Search,returning,4,2,1,0,0,0.0
+2021-01-24,desktop,Direct,returning,82,17,4,1,0,0.0
+2021-01-24,desktop,Direct,new,341,69,9,3,1,22.0
+2021-01-25,desktop,Obfuscated,returning,163,47,14,9,4,199.0
+2021-01-25,tablet,Referral,new,8,3,1,1,0,0.0
+2021-01-25,mobile,Paid Search,new,60,17,0,1,1,52.0
+2021-01-25,desktop,Paid Search,new,98,30,3,0,0,0.0
+2021-01-25,mobile,Direct,returning,71,12,3,2,1,51.0
+2021-01-25,mobile,Organic Search,new,460,103,9,2,0,0.0
+2021-01-25,tablet,Obfuscated,new,11,2,0,0,0,0.0
+2021-01-25,desktop,Referral,new,227,52,4,3,3,204.0
+2021-01-25,mobile,Organic Search,returning,103,35,14,9,8,362.0
+2021-01-25,mobile,Obfuscated,new,196,44,5,2,1,17.0
+2021-01-25,desktop,Direct,returning,121,25,9,4,4,217.0
+2021-01-25,mobile,Direct,new,267,72,9,4,3,40.0
+2021-01-25,desktop,Obfuscated,new,318,75,10,4,2,189.0
+2021-01-25,mobile,Obfuscated,returning,119,28,8,7,5,200.0
+2021-01-25,tablet,Direct,new,19,1,0,0,0,0.0
+2021-01-25,tablet,Referral,returning,4,0,0,0,0,0.0
+2021-01-25,mobile,Referral,returning,106,26,8,4,3,323.0
+2021-01-25,mobile,Paid Search,returning,4,3,0,2,2,17.0
+2021-01-25,tablet,Organic Search,new,28,6,0,0,0,0.0
+2021-01-25,tablet,Obfuscated,returning,8,0,0,0,0,0.0
+2021-01-25,tablet,Organic Search,returning,1,0,0,0,0,0.0
+2021-01-25,desktop,Organic Search,returning,157,31,6,3,2,22.0
+2021-01-25,tablet,Paid Search,new,6,3,1,0,0,0.0
+2021-01-25,desktop,Paid Search,returning,6,1,1,1,1,162.0
+2021-01-25,tablet,Direct,returning,4,2,2,2,2,132.0
+2021-01-25,mobile,Referral,new,152,42,3,1,0,0.0
+2021-01-25,desktop,Organic Search,new,618,144,18,9,6,237.0
+2021-01-25,desktop,Referral,returning,162,45,9,9,8,435.0
+2021-01-25,desktop,Direct,new,409,95,11,5,2,168.0
+2021-01-26,desktop,Direct,new,402,93,11,9,2,0.0
+2021-01-26,tablet,Direct,new,13,2,0,0,0,0.0
+2021-01-26,mobile,Paid Search,returning,7,3,1,1,1,26.0
+2021-01-26,mobile,Obfuscated,returning,133,27,5,4,4,123.0
+2021-01-26,mobile,Organic Search,new,440,109,18,4,3,0.0
+2021-01-26,mobile,Referral,new,173,46,2,2,1,10.0
+2021-01-26,desktop,Organic Search,new,645,147,17,6,1,24.0
+2021-01-26,tablet,Referral,new,6,1,0,0,0,0.0
+2021-01-26,desktop,Direct,returning,138,24,7,5,4,21.0
+2021-01-26,tablet,Paid Search,returning,1,0,0,0,0,0.0
+2021-01-26,tablet,Organic Search,returning,5,1,0,0,0,0.0
+2021-01-26,tablet,Obfuscated,new,14,2,0,0,0,0.0
+2021-01-26,desktop,Paid Search,new,90,13,2,1,0,0.0
+2021-01-26,desktop,Paid Search,returning,11,1,0,0,0,0.0
+2021-01-26,mobile,Paid Search,new,78,21,2,2,0,0.0
+2021-01-26,tablet,Obfuscated,returning,6,1,0,1,1,0.0
+2021-01-26,desktop,Referral,returning,187,42,14,8,5,286.0
+2021-01-26,desktop,Obfuscated,new,332,73,7,3,0,0.0
+2021-01-26,mobile,Direct,new,258,68,8,9,3,68.0
+2021-01-26,desktop,Referral,new,230,48,4,1,0,0.0
+2021-01-26,mobile,Organic Search,returning,119,32,7,4,4,242.0
+2021-01-26,desktop,Obfuscated,returning,189,47,11,9,6,82.0
+2021-01-26,tablet,Direct,returning,7,2,0,0,0,0.0
+2021-01-26,mobile,Referral,returning,109,30,5,4,4,82.0
+2021-01-26,tablet,Organic Search,new,28,10,1,0,0,0.0
+2021-01-26,mobile,Direct,returning,85,26,7,5,4,177.0
+2021-01-26,desktop,Organic Search,returning,167,44,7,8,5,76.0
+2021-01-26,tablet,Paid Search,new,5,1,0,0,0,0.0
+2021-01-26,tablet,Referral,returning,6,3,0,0,0,0.0
+2021-01-26,mobile,Obfuscated,new,205,46,7,1,1,0.0
+2021-01-27,tablet,Referral,new,14,4,0,1,1,0.0
+2021-01-27,desktop,Organic Search,returning,183,57,12,7,1,16.0
+2021-01-27,mobile,Obfuscated,new,245,78,17,5,2,29.0
+2021-01-27,mobile,Referral,new,200,51,12,6,4,5.0
+2021-01-27,mobile,Organic Search,new,489,124,15,6,1,17.0
+2021-01-27,mobile,Obfuscated,returning,137,34,8,10,8,10.0
+2021-01-27,desktop,Obfuscated,returning,239,67,16,10,2,0.0
+2021-01-27,desktop,Organic Search,new,730,166,25,7,3,0.0
+2021-01-27,mobile,Direct,returning,96,30,12,6,3,19.0
+2021-01-27,desktop,Obfuscated,new,354,102,14,8,1,16.0
+2021-01-27,desktop,Direct,new,451,117,18,8,5,86.0
+2021-01-27,desktop,Referral,new,285,79,7,2,0,0.0
+2021-01-27,mobile,Paid Search,new,62,20,3,0,0,0.0
+2021-01-27,mobile,Referral,returning,138,39,17,14,7,0.0
+2021-01-27,desktop,Referral,returning,200,41,16,5,2,0.0
+2021-01-27,desktop,Paid Search,new,100,17,2,1,1,0.0
+2021-01-27,tablet,Obfuscated,new,5,2,0,0,0,0.0
+2021-01-27,desktop,Paid Search,returning,10,1,1,0,0,0.0
+2021-01-27,tablet,Organic Search,new,35,5,2,0,0,0.0
+2021-01-27,tablet,Paid Search,new,4,2,1,1,0,0.0
+2021-01-27,tablet,Direct,new,20,3,1,0,0,0.0
+2021-01-27,tablet,Organic Search,returning,8,2,1,0,0,0.0
+2021-01-27,mobile,Organic Search,returning,121,31,7,6,4,189.0
+2021-01-27,tablet,Referral,returning,5,3,0,0,0,0.0
+2021-01-27,tablet,Obfuscated,returning,9,2,0,0,0,0.0
+2021-01-27,desktop,Direct,returning,162,41,13,9,4,70.0
+2021-01-27,mobile,Paid Search,returning,7,1,0,0,0,0.0
+2021-01-27,tablet,Direct,returning,2,1,0,0,0,0.0
+2021-01-27,mobile,Direct,new,288,71,15,8,2,0.0
+2021-01-28,desktop,Direct,returning,159,41,12,5,5,14.0
+2021-01-28,tablet,Obfuscated,returning,3,2,1,1,1,0.0
+2021-01-28,desktop,Paid Search,returning,5,1,1,0,0,0.0
+2021-01-28,desktop,Referral,returning,202,43,10,6,3,0.0
+2021-01-28,tablet,Paid Search,new,2,1,0,0,0,0.0
+2021-01-28,desktop,Obfuscated,new,315,76,11,2,1,0.0
+2021-01-28,desktop,Organic Search,returning,137,32,12,4,2,78.0
+2021-01-28,mobile,Organic Search,returning,106,27,6,6,4,0.0
+2021-01-28,tablet,Referral,returning,8,3,1,0,0,0.0
+2021-01-28,tablet,Organic Search,new,20,4,0,0,0,0.0
+2021-01-28,desktop,Referral,new,261,66,9,1,1,0.0
+2021-01-28,tablet,Referral,new,10,3,0,0,0,0.0
+2021-01-28,desktop,Paid Search,new,91,24,3,2,0,0.0
+2021-01-28,desktop,Organic Search,new,642,150,11,4,2,13.0
+2021-01-28,mobile,Direct,new,284,73,7,2,2,4.0
+2021-01-28,mobile,Direct,returning,109,27,10,8,4,0.0
+2021-01-28,mobile,Obfuscated,returning,129,37,15,6,5,19.0
+2021-01-28,tablet,Direct,returning,2,1,1,1,1,0.0
+2021-01-28,mobile,Organic Search,new,450,91,7,4,3,0.0
+2021-01-28,tablet,Obfuscated,new,10,4,0,0,0,0.0
+2021-01-28,mobile,Referral,new,174,44,6,3,0,0.0
+2021-01-28,mobile,Paid Search,new,63,15,5,4,1,0.0
+2021-01-28,desktop,Direct,new,450,110,18,6,2,0.0
+2021-01-28,desktop,Obfuscated,returning,196,61,23,12,11,0.0
+2021-01-28,mobile,Obfuscated,new,228,49,4,1,0,0.0
+2021-01-28,tablet,Direct,new,14,6,0,0,0,0.0
+2021-01-28,mobile,Paid Search,returning,10,1,0,0,0,0.0
+2021-01-28,mobile,Referral,returning,130,37,15,10,7,0.0
+2021-01-28,tablet,Organic Search,returning,6,2,1,1,0,0.0
+2021-01-29,tablet,Referral,new,6,3,0,0,0,0.0
+2021-01-29,desktop,Direct,returning,119,33,11,8,5,0.0
+2021-01-29,tablet,Obfuscated,new,11,4,0,0,0,0.0
+2021-01-29,mobile,Organic Search,new,433,88,8,3,3,37.0
+2021-01-29,desktop,Organic Search,new,614,146,20,6,3,0.0
+2021-01-29,desktop,Obfuscated,new,257,49,6,4,1,0.0
+2021-01-29,mobile,Direct,new,253,42,10,4,1,0.0
+2021-01-29,desktop,Direct,new,406,98,14,7,4,5.0
+2021-01-29,mobile,Obfuscated,new,224,42,9,2,2,0.0
+2021-01-29,tablet,Organic Search,new,29,7,0,1,1,0.0
+2021-01-29,desktop,Organic Search,returning,147,47,12,7,3,0.0
+2021-01-29,tablet,Direct,returning,3,0,0,0,0,0.0
+2021-01-29,tablet,Direct,new,18,5,1,2,1,0.0
+2021-01-29,tablet,Paid Search,new,3,2,1,1,1,0.0
+2021-01-29,mobile,Obfuscated,returning,100,31,12,9,6,0.0
+2021-01-29,desktop,Referral,new,237,45,7,4,3,48.0
+2021-01-29,mobile,Referral,returning,114,27,7,5,3,0.0
+2021-01-29,mobile,Paid Search,returning,6,2,1,1,0,0.0
+2021-01-29,mobile,Paid Search,new,43,10,2,0,0,0.0
+2021-01-29,tablet,Referral,returning,5,2,0,0,0,0.0
+2021-01-29,mobile,Organic Search,returning,88,17,2,2,1,30.0
+2021-01-29,tablet,Organic Search,returning,7,4,0,0,0,0.0
+2021-01-29,desktop,Referral,returning,141,45,14,11,10,70.0
+2021-01-29,mobile,Direct,returning,92,28,5,7,5,0.0
+2021-01-29,desktop,Paid Search,new,91,24,4,1,0,0.0
+2021-01-29,mobile,Referral,new,146,32,1,2,0,0.0
+2021-01-29,tablet,Obfuscated,returning,6,0,0,0,0,0.0
+2021-01-29,desktop,Paid Search,returning,14,6,2,1,0,0.0
+2021-01-29,desktop,Obfuscated,returning,178,45,12,5,0,0.0
+2021-01-30,mobile,Organic Search,new,330,70,9,2,1,0.0
+2021-01-30,desktop,Direct,returning,84,21,8,7,4,0.0
+2021-01-30,desktop,Referral,new,211,33,4,0,0,0.0
+2021-01-30,desktop,Obfuscated,new,223,47,7,1,0,0.0
+2021-01-30,tablet,Organic Search,returning,7,1,0,0,0,0.0
+2021-01-30,desktop,Organic Search,new,457,91,12,5,1,0.0
+2021-01-30,tablet,Direct,returning,4,2,1,0,0,0.0
+2021-01-30,tablet,Obfuscated,returning,4,1,0,0,0,0.0
+2021-01-30,desktop,Paid Search,new,74,19,3,0,0,0.0
+2021-01-30,mobile,Paid Search,new,43,8,1,0,0,0.0
+2021-01-30,mobile,Referral,returning,65,17,5,3,2,28.0
+2021-01-30,mobile,Paid Search,returning,5,1,0,0,0,0.0
+2021-01-30,tablet,Paid Search,new,1,0,0,0,0,0.0
+2021-01-30,desktop,Referral,returning,92,18,5,3,2,16.0
+2021-01-30,mobile,Direct,new,209,41,6,2,1,0.0
+2021-01-30,mobile,Obfuscated,new,160,36,4,2,1,70.0
+2021-01-30,desktop,Paid Search,returning,6,0,0,0,0,0.0
+2021-01-30,tablet,Referral,returning,3,0,0,0,0,0.0
+2021-01-30,mobile,Referral,new,141,21,5,2,2,0.0
+2021-01-30,tablet,Organic Search,new,22,4,1,0,0,0.0
+2021-01-30,desktop,Obfuscated,returning,124,31,7,5,3,0.0
+2021-01-30,tablet,Direct,new,13,2,1,0,0,0.0
+2021-01-30,mobile,Organic Search,returning,67,18,2,2,1,0.0
+2021-01-30,mobile,Obfuscated,returning,68,10,3,3,1,0.0
+2021-01-30,tablet,Obfuscated,new,12,6,2,2,0,0.0
+2021-01-30,mobile,Direct,returning,68,15,4,1,1,28.0
+2021-01-30,desktop,Organic Search,returning,91,28,8,8,4,0.0
+2021-01-30,tablet,Referral,new,3,0,0,0,0,0.0
+2021-01-30,desktop,Direct,new,313,64,11,3,2,17.0
+2021-01-31,tablet,Organic Search,returning,4,0,0,0,0,0.0
+2021-01-31,tablet,Referral,returning,3,0,0,0,0,0.0
+2021-01-31,tablet,Obfuscated,returning,3,0,0,0,0,0.0
+2021-01-31,desktop,Paid Search,returning,10,3,1,1,0,0.0
+2021-01-31,desktop,Organic Search,new,483,98,14,7,0,0.0
+2021-01-31,mobile,Paid Search,returning,3,0,0,0,0,0.0
+2021-01-31,desktop,Referral,new,175,36,2,2,0,0.0
+2021-01-31,desktop,Direct,returning,85,23,13,9,5,0.0
+2021-01-31,mobile,Obfuscated,new,148,29,5,4,2,0.0
+2021-01-31,desktop,Obfuscated,new,231,43,11,4,1,0.0
+2021-01-31,mobile,Direct,returning,58,13,4,0,0,0.0
+2021-01-31,desktop,Organic Search,returning,73,16,4,3,2,0.0
+2021-01-31,tablet,Paid Search,new,4,0,0,0,0,0.0
+2021-01-31,tablet,Direct,returning,4,1,0,0,0,0.0
+2021-01-31,tablet,Direct,new,9,1,0,0,0,0.0
+2021-01-31,mobile,Direct,new,206,41,8,2,0,0.0
+2021-01-31,tablet,Referral,new,14,3,1,1,0,0.0
+2021-01-31,mobile,Paid Search,new,56,8,0,0,0,0.0
+2021-01-31,mobile,Organic Search,returning,56,13,2,1,0,0.0
+2021-01-31,desktop,Obfuscated,returning,108,23,5,1,1,0.0
+2021-01-31,mobile,Obfuscated,returning,73,17,5,4,1,0.0
+2021-01-31,desktop,Referral,returning,94,14,3,2,0,0.0
+2021-01-31,mobile,Referral,new,133,27,1,0,0,0.0
+2021-01-31,desktop,Paid Search,new,81,16,0,0,0,0.0
+2021-01-31,mobile,Organic Search,new,334,60,12,5,2,0.0
+2021-01-31,desktop,Direct,new,285,59,6,4,2,0.0
+2021-01-31,mobile,Referral,returning,75,20,5,5,1,0.0
+2021-01-31,tablet,Obfuscated,new,9,3,1,1,1,0.0
+2021-01-31,tablet,Organic Search,new,24,2,0,0,0,0.0
